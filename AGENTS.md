@@ -1,18 +1,20 @@
 # AGENTS.md
 
-## Estado del repositorio
-- Proyecto nuevo (greenfield): sin manifiestos, código, configuración ni tests. No asumir estructura, dependencias ni comandos; verificar siempre el manifiesto antes de ejecutarlos.
-- Remoto: `diegocambiaso/agencia-noticias` (privado). La carpeta local `news` y el repo no comparten nombre; rama principal `main`.
+## Estado y remoto
+- Portal estático inicial sin dependencias ni build: HTML/CSS/JS + script Python de librería estándar. No añadir frameworks ni gestores de paquetes sin acordarlo.
+- Remoto: `diegocambiaso/agencia-noticias` (privado), rama `main`. La carpeta local `news` y el repo no comparten nombre.
+- GitHub Pages gratis exige repo **público**; con el repo privado hay que usar otro hosting estático gratuito o hacerlo público.
 
-## Producto y flujo editorial
-- Portal para **buscar, proponer, seleccionar, curar y publicar** noticias.
-- Ciclo de vida acordado de cada noticia: `propuesta` → `selección` → `curaduría` → `publicada` (la búsqueda alimenta las propuestas). Nada se publica sin pasar por esos estados.
-- Idioma del portal y de la comunicación del proyecto: español.
+## Arquitectura
+- `index.html`, `styles.css`, `app.js`: panel editorial (candidatas → editor 5W → en curación → publicadas → directrices), sin framework.
+- `data/sources.json`: fuentes RSS en español (`enabled` activa/desactiva cada una). Fuentes iniciales verificadas: BBC Mundo, El País, 20minutos, Europa Press, Clarín.
+- `data/candidates.json`: generado por `scripts/fetch_sources.py`; **no editar a mano** (lo sobrescribe el workflow cada 6 h).
+- `.github/workflows/update-candidates.yml`: cron `0 */6 * * *` + `workflow_dispatch`; commitea `data/candidates.json` si cambió.
+- `docs/directrices-curacion.md`: estados, criterios de selección, plantilla 5W y checklist de publicación.
 
-## Restricciones técnicas
-- Tecnologías simples: la prioridad inicial es probar el flujo editorial completo de extremo a extremo, no montar una plataforma compleja.
-- Debe poder correrse en un **servidor gratuito** durante la prueba: evitar infraestructura de pago y servicios que exijan plan superior o proceso siempre encendido.
-
-## Comandos y verificación
-- Aún no hay comandos definidos. Al crear el primer scaffold, documentar aquí los comandos exactos de arranque, verificación y build (y su orden si importa), además de cómo ejecutar una sola prueba o un solo módulo.
-- Tras cualquier cambio, verificar con los comandos del manifiesto y comprobar el recorrido `propuesta` → `publicada`.
+## Datos y verificación
+- Los cambios editoriales viven en `localStorage` (`agencia-noticias:v1`, mapa `id → {status, adaptation, updatedAt}`) y se sacan con **Exportar publicadas (.json)**; no hay base de datos ni backend.
+- Servir siempre por HTTP (`python -m http.server 8000`): abrir `index.html` con `file://` bloquea `fetch('data/candidates.json')`.
+- Comandos: `python -m http.server 8000` (panel) · `python scripts/fetch_sources.py` (refrescar candidatas; `--limit N --dry-run` para probar sin escribir).
+- Sin build, lint ni tests: tras un cambio, comprobar en el navegador el recorrido `propuesta` → `selección` → `curaduría` → `publicada` y que el script de fuentes no reporte errores.
+- Español en interfaz, documentación y mensajes; toda pieza sigue las directrices 5W (titular propio, entradilla, qué/quién/cuándo/dónde/por qué, cuerpo, fuente + enlace; dato ausente = «No especificado»).

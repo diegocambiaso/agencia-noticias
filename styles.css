@@ -1,0 +1,103 @@
+:root {
+  --bg: #f6f6f3;
+  --surface: #fff;
+  --ink: #1c1e21;
+  --muted: #5c636d;
+  --line: #dcdfd8;
+  --accent: #1d5c46;
+  --accent-soft: #e5f1eb;
+  --danger: #9b2c2c;
+}
+
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font: 16px/1.5 system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+h1, h2, h3 { line-height: 1.25; margin: 0 0 .4rem; }
+h1 { font-size: 1.35rem; }
+h2 { font-size: 1.2rem; }
+a { color: var(--accent); }
+
+.topbar {
+  background: var(--surface);
+  border-bottom: 1px solid var(--line);
+  padding: 1rem 1.5rem 0;
+}
+.brand p { margin: 0 0 .8rem; color: var(--muted); font-size: .9rem; }
+.tabs { display: flex; gap: .3rem; flex-wrap: wrap; }
+.tab {
+  border: 0; border-bottom: 3px solid transparent; background: none;
+  padding: .6rem .9rem; cursor: pointer; font: inherit; color: var(--muted);
+}
+.tab.is-active { color: var(--accent); border-bottom-color: var(--accent); font-weight: 600; }
+.badge {
+  display: inline-block; margin-left: .3rem; padding: 0 .4rem;
+  border-radius: 999px; background: var(--accent-soft); color: var(--accent);
+  font-size: .8rem;
+}
+
+main { max-width: 960px; margin: 0 auto; padding: 1.5rem; }
+.view { display: none; }
+.view.is-active { display: block; }
+.meta { color: var(--muted); font-size: .88rem; }
+.section-head, .editor-head, .toolbar {
+  display: flex; gap: .8rem; align-items: flex-end; flex-wrap: wrap;
+  justify-content: space-between; margin-bottom: 1rem;
+}
+.toolbar { justify-content: flex-start; }
+.toolbar .search { flex: 1 1 260px; }
+
+.field { display: flex; flex-direction: column; gap: .25rem; margin-bottom: .9rem; }
+.field span { font-size: .85rem; font-weight: 600; }
+input, textarea, select {
+  font: inherit; padding: .5rem .65rem; border: 1px solid var(--line);
+  border-radius: 6px; background: var(--surface); color: var(--ink); width: 100%;
+}
+textarea { resize: vertical; }
+.grid-2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 0 1rem; }
+
+.btn {
+  font: inherit; cursor: pointer; padding: .5rem .9rem; border-radius: 6px;
+  border: 1px solid var(--accent); background: var(--accent); color: #fff;
+}
+.btn-ghost { background: var(--surface); color: var(--accent); }
+.btn-primary { font-weight: 600; }
+.btn-danger { background: var(--surface); color: var(--danger); border-color: var(--danger); }
+.btn:disabled { opacity: .5; cursor: not-allowed; }
+
+.cards { display: grid; gap: .8rem; }
+.card {
+  background: var(--surface); border: 1px solid var(--line);
+  border-radius: 8px; padding: 1rem;
+}
+.card-head { display: flex; gap: .6rem; align-items: center; flex-wrap: wrap; margin-bottom: .4rem; }
+.card-title { font-size: 1.05rem; font-weight: 600; margin: 0 0 .35rem; }
+.card-summary { margin: 0 0 .6rem; color: var(--muted); font-size: .92rem; }
+.card-actions { display: flex; gap: .5rem; flex-wrap: wrap; }
+.card-actions a { font-size: .9rem; align-self: center; }
+.pill {
+  display: inline-block; padding: .1rem .5rem; border-radius: 999px;
+  background: var(--accent-soft); color: var(--accent); font-size: .78rem; font-weight: 600;
+}
+.pill.selección { background: #fff2d6; color: #8a5a00; }
+.pill.curaduría { background: #e4e9ff; color: #2b4599; }
+.pill.publicada { background: #dff3e4; color: #1b6b34; }
+.pill.descartada { background: #eee; color: #666; }
+.source-tag { font-size: .8rem; color: var(--muted); }
+
+.reference {
+  background: var(--surface); border: 1px solid var(--line); border-left: 4px solid var(--accent);
+  border-radius: 6px; padding: .9rem 1rem; margin-bottom: 1.2rem;
+}
+.ref-title { font-weight: 600; margin: 0 0 .3rem; }
+.form { background: var(--surface); border: 1px solid var(--line); border-radius: 8px; padding: 1.2rem; }
+.checklist { font-size: .85rem; color: var(--muted); background: var(--bg); padding: .7rem .9rem; border-radius: 6px; }
+.actions { display: flex; gap: .6rem; flex-wrap: wrap; }
+.notice { background: #fff2d6; color: #6b4500; padding: .7rem .9rem; border-radius: 6px; }
+.prose ol { padding-left: 1.3rem; }
+.prose li { margin-bottom: .7rem; }
+.w5 { margin: .5rem 0; font-size: .92rem; }
+.w5 strong { color: var(--accent); }

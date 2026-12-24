@@ -1,0 +1,472 @@
+{
+  "generated_at": "2026-12-24T20:07:51.703843+00:00",
+  "sources": [
+    {
+      "id": "bbc-mundo",
+      "name": "BBC Mundo",
+      "category": "Internacional"
+    },
+    {
+      "id": "elpais",
+      "name": "El País",
+      "category": "General"
+    },
+    {
+      "id": "20minutos",
+      "name": "20minutos",
+      "category": "General"
+    },
+    {
+      "id": "europa-press",
+      "name": "Europa Press",
+      "category": "Actualidad"
+    },
+    {
+      "id": "clarin",
+      "name": "Clarín",
+      "category": "Actualidad"
+    }
+  ],
+  "items": [
+    {
+      "id": "a8ad74756e8cdc6b",
+      "title": "El mensaje de Navidad del Rey Felipe VI, en directo: El Rey llama a “superar las divisiones” frente a posiciones contrapuestas: “En eso consiste la democracia y así se refleja en nuestra Constitución”",
+      "link": "https://elpais.com/espana/2026-12-24/el-mensaje-de-navidad-del-rey-felipe-vi.html",
+      "summary": "Felipe VI pronuncia su decimotercer discurso de Nochebuena en pleno traspaso de poderes de un gobierno a otro de distinto signo político",
+      "source_id": "elpais",
+      "source_name": "El País",
+      "category": "General",
+      "published": "2026-12-24T20:05:09+00:00",
+      "status": "propuesta"
+    },
+    {
+      "id": "b89ebc377567943d",
+      "title": "Decimotercer discurso de Navidad de Felipe VI, el primero en pleno traspaso de poderes",
+      "link": "https://www.20minutos.es/nacional/discurso-navidad-rey-directo_7077346_0.html",
+      "summary": "El monarca protagoniza este jueves una de las intervenciones institucionales más esperadas del año, en la que hace balance de los acontecimientos que han marcado la agenda de los españoles en los últimos 12 meses.",
+      "source_id": "20minutos",
+      "source_name": "20minutos",
+      "category": "General",
+      "published": "2026-12-24T19:11:42+00:00",
+      "status": "propuesta"
+    },
+    {
+      "id": "52740dda557421bb",
+      "title": "Navidad bajo el agua en Asunción: el río Paraguay igualó la marca de 1983 y avanza sobre el centro histórico",
+      "link": "https://www.clarin.com/mundo/navidad-agua-asuncion-rio-paraguay-igualo-marca-1983-avanza-centro-historico_0_truVCoMner.html",
+      "summary": "La crecida extraordinaria obligó a evacuar a miles de familias y dejó un saldo de 27 personas muertas. El gobierno declaró la catástrofe climática y movilizó a las Fuerzas Armadas ante la previsión de que el nivel del agua alcance los 10 metros en enero.",
+      "source_id": "clarin",
+      "source_name": "Clarín",
+      "category": "Actualidad",
+      "published": "2026-12-24T19:00:12+00:00",
+      "status": "propuesta"
+    },
+    {
+      "id": "0f4640497c795aad",
+      "title": "Saray Freijeiro, la española de 23 años que se instaló en Laponia para trabajar como elfa de Papá Noel: \"Hay que venir con ahorros\"",
+      "link": "https://www.clarin.com/internacional/saray-freijeiro-espanola-23-anos-instalo-laponia-trabajar-elfa-papa-noel-venir-ahorros_0_bNXZRMG5nJ.html",
+      "summary": "La joven gallega consiguió el empleo a través de las redes sociales y trabaja junto a otros 119 elfos. Contó qué tareas realiza y cuánto dinero necesita para vivir en el norte de Finlandia durante la temporada navideña.",
+      "source_id": "clarin",
+      "source_name": "Clarín",
+      "category": "Actualidad",
+      "published": "2026-12-24T19:00:12+00:00",
+      "status": "propuesta"
+    },
+    {
+      "id": "9b85dbbab2c4e5fd",
+      "title": "Últimos trenes, colectivos y subtes del 24 de diciembre: horarios y cómo funcionarán en Navidad",
+      "link": "https://www.clarin.com/informacion-general/ultimos-trenes-colectivos-subtes-24-diciembre-horarios-funcionaran-navidad_0_zvA0hAhaaG.html",
+      "summary": "",
+      "source_id": "clarin",
+      "source_name": "Clarín",
+      "category": "Actualidad",
+      "published": "2026-12-24T18:50:07+00:00",
+      "status": "propuesta"
+    },
+    {
+      "id": "94536708e8259d35",
+      "title": "En un mensaje de Navidad, Andy Burnham reivindicó la autodeterminación de los isleños en Malvinas: “Sus islas seguirán siendo británicas el tiempo que ustedes quieran”",
+      "link": "https://www.clarin.com/politica/mensaje-navidad-primer-ministro-andy-burnham-reivindico-autodeterminacion-islenos-malvinas-islas-seguiran-britanicas-tiempo-ustedes-quieran_0_QTSrYPgcCw.html",
+      "summary": "El primer ministro británico grabó desde Londres un video que replicó la administración de las Islas Malvinas en la víspera de Nochebuena. Dijo que fue un año difícil y prometió nueva infraestructura para el archipiélago y \"un puerto nuevo en Puerto Argentino\".",
+      "source_id": "clarin",
+      "source_name": "Clarín",
+      "category": "Actualidad",
+      "published": "2026-12-24T18:37:10+00:00",
+      "status": "propuesta"
+    },
+    {
+      "id": "97f834a9adadd947",
+      "title": "Estados Unidos quiere el negocio del gas ruso en Europa y se abren oportunidades para Vaca Muerta en Argentina",
+      "link": "https://www.clarin.com/mundo/estados-unidos-quiere-negocio-gas-ruso-europa-abren-oportunidades-vaca-muerta-argentina_0_LBdIdKzTbl.html",
+      "summary": "El bloqueo definitivo a las importaciones de combustible ruso a partir del 1 de enero abre una disputa comercial multimillonaria en la que Washington busca expandir su dominio. Frente al riesgo de quedar atados a las petroleras norteamericanas, los países del bloque comenzaron a explorar alternativas en plazas emergentes como la Argentina.",
+      "source_id": "clarin",
+      "source_name": "Clarín",
+      "category": "Actualidad",
+      "published": "2026-12-24T18:30:12+00:00",
+      "status": "propuesta"
+    },
+    {
+      "id": "87b3c3e1ded454b3",
+      "title": "Christian Horner a Ferrari: los detalles de la negociación y la condición innegociable del exjefe de Red Bull",
+      "link": "https://www.clarin.com/deportes/christian-horner-ferrari-detalles-negociacion-condicion-innegociable-exjefe-red-bull_0_kl8YmLTCuR.html",
+      "summary": "El británico negocia su llegada a Maranello con la condición de tener autonomía total para reestructurar el área técnica y las decisiones estratégicas. La resolución se postergaría para enero, mientras la conducción analiza también alternativas como Massimo Rivola o Antonello Coletta.",
+      "source_id": "clarin",
+      "source_name": "Clarín",
+      "category": "Actualidad",
+      "published": "2026-12-24T18:28:56+00:00",
+      "status": "propuesta"
+    },
+    {
+      "id": "e6d31a4181a92936",
+      "title": "Mientras rige el alto el fuego por Navidad, Putin dice que Zelenski no tiene legitimidad para firmar un acuerdo de paz",
+      "link": "https://www.clarin.com/mundo/rige-alto-fuego-navidad-putin-dice-zelenski-legitimidad-firmar-acuerdo-paz_0_QYlx0tuwmu.html",
+      "summary": "El líder ruso cuestiona que el mandato del ucraniano se terminó en 2024. Esta es la primera jornada de una tregua de 48 horas entre los Rusia y Ucrania.",
+      "source_id": "clarin",
+      "source_name": "Clarín",
+      "category": "Actualidad",
+      "published": "2026-12-24T18:27:31+00:00",
+      "status": "propuesta"
+    },
+    {
+      "id": "9ade24b88059dee7",
+      "title": "El mal trago de Mastantuono en Italia: disconformidad con sus minutos y una posible salida anticipada de Fiorentina",
+      "link": "https://www.clarin.com/deportes/mal-trago-mastantuono-italia-disconformidad-minutos-posible-salida-anticipada-fiorentina_0_ZtozQCRDuu.html",
+      "summary": "La dirigencia de la institución italiana se comunicará con Real Madrid para evaluar una posible interrupción anticipada de la cesión. El ex River de 19 años manifestó su disconformidad por la pérdida de minutos y el rol táctico que ocupa en el equipo.",
+      "source_id": "clarin",
+      "source_name": "Clarín",
+      "category": "Actualidad",
+      "published": "2026-12-24T18:20:29+00:00",
+      "status": "propuesta"
+    },
+    {
+      "id": "48c28cc62759102a",
+      "title": "Las espectaculares imágenes de la última superluna de 2026 que iluminó el cielo nocturno en todo el mundo",
+      "link": "https://www.bbc.com/mundo/articles/cke88yg2ld7yo?at_medium=RSS&at_campaign=rss",
+      "summary": "La superluna de diciembre, conocida como la Luna Fría, fue la más grande del año y la mayor desde 2018.",
+      "source_id": "bbc-mundo",
+      "source_name": "BBC Mundo",
+      "category": "Internacional",
+      "published": "2026-12-24T17:52:38+00:00",
+      "status": "propuesta"
+    },
+    {
+      "id": "3ae1278b05066964",
+      "title": "El \"detective\" Dumbledore y lugares nunca antes vistos de Hogwarts: qué sorpresas trae la nueva serie de Harry Potter",
+      "link": "https://www.bbc.com/mundo/articles/c615ejvw1x05o?at_medium=RSS&at_campaign=rss",
+      "summary": "Los dos primeros capítulos de la nueva versión de la saga se estrenarán el día de Navidad.",
+      "source_id": "bbc-mundo",
+      "source_name": "BBC Mundo",
+      "category": "Internacional",
+      "published": "2026-12-24T15:43:56+00:00",
+      "status": "propuesta"
+    },
+    {
+      "id": "67f35e7f9db02808",
+      "title": "Rubio rebaja las expectativas sobre una operación inminente en Cuba y Trump asegura: “No tiene petróleo”",
+      "link": "https://elpais.com/us/2026-12-24/rubio-rebaja-las-expectativas-sobre-una-operacion-inminente-en-cuba-y-trump-asegura-no-tiene-petroleo.html",
+      "summary": "El presidente de Estados Unidos sopesa nuevas opciones diversas para forzar el cambio político en la isla, según ‘The Wall Street Journal’",
+      "source_id": "elpais",
+      "source_name": "El País",
+      "category": "General",
+      "published": "2026-12-24T15:02:58+00:00",
+      "status": "propuesta"
+    },
+    {
+      "id": "5f3201eccf5f954c",
+      "title": "El Gobierno de Ayuso aprueba 426 millones más para Quirón y Ribera Salud y su portavoz lo omite en la última rueda de prensa del año",
+      "link": "https://elpais.com/espana/madrid/2026-12-24/el-gobierno-de-ayuso-aprueba-426-millones-mas-para-quiron-y-ribera-salud-y-su-portavoz-lo-omite-en-la-ultima-rueda-de-prensa-del-ano.html",
+      "summary": "La Comunidad de Madrid celebró el miércoles el último Consejo de Gobierno de 2026, tras el que destacó ante los periodistas gastos menores, como una rotonda en Aranjuez, pero no mencionó los pagos millonarios a varios hospitales privados",
+      "source_id": "elpais",
+      "source_name": "El País",
+      "category": "General",
+      "published": "2026-12-24T14:06:46+00:00",
+      "status": "propuesta"
+    },
+    {
+      "id": "879a8f0eeea76bef",
+      "title": "Adelante Andalucía no irá a la ronda de consultas con el Rey al ser una \"fuerza andalucista y republicana\"",
+      "link": "https://www.20minutos.es/nacional/adelante-andalucia-descarta-acudir-ronda-consultas-con-rey-definirse-como-una-fuerza-andalucista-republicana_7077585_0.html",
+      "summary": "Para la formación, según ha indicado en una nota, \"una auténtica democracia debe elegir democráticamente al Jefe o Jefa del Estado, no por herencia, hecho que no ocurre en España\"",
+      "source_id": "20minutos",
+      "source_name": "20minutos",
+      "category": "General",
+      "published": "2026-12-24T13:16:53+00:00",
+      "status": "propuesta"
+    },
+    {
+      "id": "c35deafd87fbf72a",
+      "title": "\"Quizá celebremos que estamos vivos\": la Navidad en La Guaira, la zona devastada por dos terremotos en Venezuela",
+      "link": "https://www.bbc.com/mundo/articles/cqp833lknnkmo?at_medium=RSS&at_campaign=rss",
+      "summary": "BBC Mundo visita La Guaira seis meses después de los devastadores terremotos que dejaron miles de muertos. En algunas zonas, todavía se recuperan cuerpos de los escombros.",
+      "source_id": "bbc-mundo",
+      "source_name": "BBC Mundo",
+      "category": "Internacional",
+      "published": "2026-12-24T13:06:52+00:00",
+      "status": "propuesta"
+    },
+    {
+      "id": "7fd2d6f09d091dda",
+      "title": "El \"divorcio del siglo\" en Corea del Sur llega a su fin tras la confirmación judicial de un acuerdo de US$700 millones",
+      "link": "https://www.bbc.com/mundo/articles/cqz00m8npv77o?at_medium=RSS&at_campaign=rss",
+      "summary": "El fallo pone fin a la batalla legal de nueve años que el presidente del Grupo SK mantenía con su exesposa.",
+      "source_id": "bbc-mundo",
+      "source_name": "BBC Mundo",
+      "category": "Internacional",
+      "published": "2026-12-24T12:28:58+00:00",
+      "status": "propuesta"
+    },
+    {
+      "id": "ae8463115b69747b",
+      "title": "Álvarez de Toledo viajará a Ucrania para trasladar el apoyo de España tras hablar con el presidente de su Parlamento",
+      "link": "https://www.20minutos.es/nacional/alvarez-toledo-viajara-ucrania-para-trasladar-apoyo-espana-tras-hablar-con-presidente-su-parlamento_7077571_0.html",
+      "summary": "La presidenta del Congreso reivindica el respaldo a Kiev y advierte: \"Si caen las fronteras de Ucrania, ninguna frontera europea estará segura\".",
+      "source_id": "20minutos",
+      "source_name": "20minutos",
+      "category": "General",
+      "published": "2026-12-24T12:24:39+00:00",
+      "status": "propuesta"
+    },
+    {
+      "id": "8671728b716bc26c",
+      "title": "Álvarez de Toledo traslada su apoyo al presidente del Parlamento de Ucrania y asegura que viajará al país cuanto antes",
+      "link": "https://www.europapress.es/nacional/noticia-alvarez-toledo-traslada-apoyo-presidente-parlamento-ucrania-asegura-viajara-pais-cuanto-antes-20261224131808.html",
+      "summary": "La nueva presidenta del Congreso, Cayetana Álvarez de Toledo, ha mantenido este jueves una conversación telefónica con el presidente del Parlamento de Ucrania, Ruslán Stefanchuk, a quien ha expresado su apoyo al pueblo ucraniano ante la invasión rusa, y se ha comprometido a visitar cuanto antes el país.",
+      "source_id": "europa-press",
+      "source_name": "Europa Press",
+      "category": "Actualidad",
+      "published": "2026-12-24T12:18:08+00:00",
+      "status": "propuesta"
+    },
+    {
+      "id": "86842b0838352950",
+      "title": "El PSOE estudiará acudir al Tribunal Constitucional si el Congreso prohíbe el uso de las lenguas cooficiales",
+      "link": "https://elpais.com/espana/2026-12-24/el-psoe-estudiara-acudir-al-tribunal-constitucional-si-el-congreso-prohibe-el-uso-de-las-lenguas-cooficiales.html",
+      "summary": "Los socialistas consideran “muy grave” que la mayoría del PP y Vox revierta el uso del catalán, gallego y euskera en las Cortes",
+      "source_id": "elpais",
+      "source_name": "El País",
+      "category": "General",
+      "published": "2026-12-24T11:46:06+00:00",
+      "status": "propuesta"
+    },
+    {
+      "id": "f2bbe72721f68c4f",
+      "title": "Endesa reporta un incidente de seguridad que compromete datos personales de clientes",
+      "link": "https://www.europapress.es/economia/energia-00341/noticia-endesa-reporta-incidente-seguridad-compromete-datos-personales-clientes-20261224123342.html",
+      "summary": "Endesa ha informado a sus clientes de que uno de los proveedores tecnológicos que presta servicios a la compañía ha sufrido \"un incidente de seguridad\" que ha comprometido determinados datos personales de los usuarios, pero no la información bancaria.",
+      "source_id": "europa-press",
+      "source_name": "Europa Press",
+      "category": "Actualidad",
+      "published": "2026-12-24T11:33:42+00:00",
+      "status": "propuesta"
+    },
+    {
+      "id": "d6b66b7d52c7167d",
+      "title": "Feijóo felicita la Navidad y subraya que \"lo mejor esté siempre por llegar\"",
+      "link": "https://www.europapress.es/nacional/noticia-feijoo-felicita-navidad-subraya-mejor-siempre-llegar-20261224121004.html",
+      "summary": "El presidente del PP, Alberto Núñez Feijóo, ha deseado este jueves, 24 de diciembre, una feliz Navidad a los ciudadanos, recalcando que \"la esperanza de estos días ilumine cada hogar\" y \"que lo mejor esté siempre por llegar\".",
+      "source_id": "europa-press",
+      "source_name": "Europa Press",
+      "category": "Actualidad",
+      "published": "2026-12-24T11:10:04+00:00",
+      "status": "propuesta"
+    },
+    {
+      "id": "0c35ce11acc5817f",
+      "title": "Francisco de Asís, el santo que quiso recrear la primera Navidad y terminó inventando el pesebre",
+      "link": "https://www.bbc.com/mundo/articles/crgqq2d7k7edo?at_medium=RSS&at_campaign=rss",
+      "summary": "Según los expertos, la intención del santo no era crear un adorno, sino celebrar la misa de Nochebuena de una forma distinta.",
+      "source_id": "bbc-mundo",
+      "source_name": "BBC Mundo",
+      "category": "Internacional",
+      "published": "2026-12-24T11:08:33+00:00",
+      "status": "propuesta"
+    },
+    {
+      "id": "ad82cd1185bca003",
+      "title": "La Guardia Civil desarticula en Valencia una red vinculada con la financiación de Hamás",
+      "link": "https://www.europapress.es/nacional/noticia-guardia-civil-desarticula-valencia-red-vinculada-financiacion-hamas-20261224103620.html",
+      "summary": "La Guardia Civil ha detenido a cuatro personas, tres en Valencia y una en Paterna (Valencia), relacionadas con la organización Hermanos Musulmanes por presunta financiación del grupo terrorista palestino Hamás y de su brazo armado, las brigadas de Ezzeldine al-Qassam.",
+      "source_id": "europa-press",
+      "source_name": "Europa Press",
+      "category": "Actualidad",
+      "published": "2026-12-24T09:36:20+00:00",
+      "status": "propuesta"
+    },
+    {
+      "id": "aace88a77e0601d2",
+      "title": "Sánchez se despide de las tropas militares en el extranjero en su último mensaje navideño: \"Ha sido un inmenso honor\"",
+      "link": "https://www.europapress.es/seguridad-y-defensa/noticia-sanchez-despide-tropas-militares-extranjero-ultimo-mensaje-navideno-sido-inmenso-honor-20261224101731.html",
+      "summary": "Afirma que el contexto internacional obliga a España a \"redoblar\" su compromiso en defensa de la democracia y el derecho internacional",
+      "source_id": "europa-press",
+      "source_name": "Europa Press",
+      "category": "Actualidad",
+      "published": "2026-12-24T09:17:31+00:00",
+      "status": "propuesta"
+    },
+    {
+      "id": "619475211d548b46",
+      "title": "Escucha BBC Mundo | La familia que invitó a un extraño a su casa para Navidad y lo acogió por 45 años",
+      "link": "https://www.bbc.com/mundo/watch/cwzdd1dzdlzjo?at_medium=RSS&at_campaign=rss",
+      "summary": "¿Te imaginas invitar a un desconocido a pasar la Navidad en tu casa y que nunca más se vaya? Eso le pasó a una joven pareja británica. No te pierdas el primer episodio de nuestro video podcast Escucha BBC Mundo.",
+      "source_id": "bbc-mundo",
+      "source_name": "BBC Mundo",
+      "category": "Internacional",
+      "published": "2026-12-24T09:13:33+00:00",
+      "status": "propuesta"
+    },
+    {
+      "id": "18e8dad8c099d15a",
+      "title": "Malestar en la izquierda con Rufián por decir que no hay \"nada votable\" más allá del PSOE: \"No engañas a nadie...\"",
+      "link": "https://www.20minutos.es/nacional/malestar-izquierda-con-gabriel-rufian-por-decir-que-no-hay-nada-votable-izquierda-psoe-ya-no-enganas-nadie_7077466_0.html",
+      "summary": "\"¿Decides tú lo que es o no votable, Gabriel?\", le pregunta Maíllo.",
+      "source_id": "20minutos",
+      "source_name": "20minutos",
+      "category": "General",
+      "published": "2026-12-24T09:06:43+00:00",
+      "status": "propuesta"
+    },
+    {
+      "id": "eb77f52525419084",
+      "title": "El PSOE estudiará acudir al TC si se prohíben las lenguas en el Congreso: \"Las nacionalidades se tienen que ver reflejadas\"",
+      "link": "https://www.20minutos.es/nacional/psoe-estudiara-acudir-constitucional-si-se-prohiben-las-lenguas-congreso_7077456_0.html",
+      "summary": "El vicepresidente primero del Congreso en la pasada legislatura, Alfonso Rodríguez Gómez de Celis, ha avanzado que su partido analizará esa posibilidad por tratarse de un derecho fundamental.",
+      "source_id": "20minutos",
+      "source_name": "20minutos",
+      "category": "General",
+      "published": "2026-12-24T08:41:34+00:00",
+      "status": "propuesta"
+    },
+    {
+      "id": "bc6f607fae7e7f28",
+      "title": "La primera renovación en 600 años de la Gruta de la Natividad, el lugar donde se cree que nació Jesús",
+      "link": "https://www.bbc.com/mundo/articles/cj2006kgvg1qo?at_medium=RSS&at_campaign=rss",
+      "summary": "Se prevé que las obras de restauración en uno de los lugares más sagrados del cristianismo finalicen a mediados de 2027.",
+      "source_id": "bbc-mundo",
+      "source_name": "BBC Mundo",
+      "category": "Internacional",
+      "published": "2026-12-24T08:33:33+00:00",
+      "status": "propuesta"
+    },
+    {
+      "id": "c8110ac0f23f89a9",
+      "title": "El PSOE estudiará acudir al Tribunal Constitucional si se prohíben las lenguas cooficiales en el Congreso",
+      "link": "https://www.europapress.es/nacional/noticia-psoe-critica-alvarez-toledo-actuar-buena-marquesa-reducir-asignaciones-partidos-congreso-20261224091407.html",
+      "summary": "El secretario adjunto y diputado del PSOE por Sevilla, Alfonso Rodríguez Gómez de Celis, ha avanzado que desde su formación ya estudian recurrir al Tribunal Constitucional (TC) si finalmente el Congreso elimina la traducción simultánea de lenguas cooficiales mediante 'pinganillos' como pretende la nueva presidenta de la institución, Cayetana Álvarez de Toledo.",
+      "source_id": "europa-press",
+      "source_name": "Europa Press",
+      "category": "Actualidad",
+      "published": "2026-12-24T08:14:07+00:00",
+      "status": "propuesta"
+    },
+    {
+      "id": "86cbba430710e30e",
+      "title": "\"Bajo la atenta mirada de Isabel y Fernando\": a qué se refería Alberto Asarta en su discurso al citar a los Reyes Católicos en el Congreso",
+      "link": "https://www.20minutos.es/nacional/bajo-atenta-mirada-isabel-fernando-que-se-referia-alberto-asarta-su-discurso-citar-los-reyes-catolicos-congreso_7077322_0.html",
+      "summary": "Las esculturas, colocadas por encima de la tribuna, están situadas a ambos lados del dosel con el escudo de España, detrás de la Mesa del Congreso.",
+      "source_id": "20minutos",
+      "source_name": "20minutos",
+      "category": "General",
+      "published": "2026-12-24T06:24:33+00:00",
+      "status": "propuesta"
+    },
+    {
+      "id": "ae81b2daf724a733",
+      "title": "Qué es la Cámara de los Lores y por qué el gobierno de Reino Unido quiere abolirla tras casi 7 siglos de historia",
+      "link": "https://www.bbc.com/mundo/articles/cm4ggd4wll0go?at_medium=RSS&at_campaign=rss",
+      "summary": "Sobrevivió a una revolución y vio salir a sus aristócratas hereditarios. Ahora, la pregunta de quién debe hacer las leyes en una democracia la pone otra vez contra las cuerdas",
+      "source_id": "bbc-mundo",
+      "source_name": "BBC Mundo",
+      "category": "Internacional",
+      "published": "2026-12-24T04:43:24+00:00",
+      "status": "propuesta"
+    },
+    {
+      "id": "fdf52262e0513992",
+      "title": "PP y Vox abren su primer frente en el Congreso: el uso de las lenguas cooficiales",
+      "link": "https://elpais.com/espana/2026-12-24/pp-y-vox-abren-su-primer-frente-en-el-congreso-el-uso-de-las-lenguas-cooficiales.html",
+      "summary": "La sesión constitutiva de las Cortes exhibe la sintonía entre ambas formaciones y el cambio de Feijóo, que en 2022 presumía del “bilingüismo cordial” para diferenciarse de la extrema derecha",
+      "source_id": "elpais",
+      "source_name": "El País",
+      "category": "General",
+      "published": "2026-12-24T04:30:01+00:00",
+      "status": "propuesta"
+    },
+    {
+      "id": "fb67b6350e3e41a1",
+      "title": "Miguel Calleja: “Los agentes del CNI fueron asesinados por temor a que encontrasen a Sadam Husein”",
+      "link": "https://elpais.com/espana/2026-12-24/los-agentes-del-cni-fueron-asesinados-por-temor-a-que-encontrasen-a-sadam-husein.html",
+      "summary": "El coordinador de los espías abatidos en 2003 en Irak rememora la mayor tragedia del servicio secreto español",
+      "source_id": "elpais",
+      "source_name": "El País",
+      "category": "General",
+      "published": "2026-12-24T04:30:01+00:00",
+      "status": "propuesta"
+    },
+    {
+      "id": "98b4b97c64303833",
+      "title": "“Vomitivo y asqueroso”, o sea, ‘En boca de todos’",
+      "link": "https://elpais.com/television/2026-12-24/vomitivo-y-asqueroso-o-sea-en-boca-de-todos.html",
+      "summary": "No puede sorprendernos que en un programa que pone alfombra roja a los que llaman a “cazar inmigrantes” un individuo cuente ufano que ha intentado asesinar a uno de esos inmigrantes",
+      "source_id": "elpais",
+      "source_name": "El País",
+      "category": "General",
+      "published": "2026-12-24T04:30:01+00:00",
+      "status": "propuesta"
+    },
+    {
+      "id": "6b692ec4baf0dfe0",
+      "title": "De villana a icono: por qué ahora todos le dan la razón a Britney Spears",
+      "link": "https://elpais.com/smoda/feminismo/2026-12-24/de-villana-a-icono-por-que-ahora-todos-le-dan-la-razon-a-britney-spears.html",
+      "summary": "La negativa de Justin Timberlake a pedir perdón en su documental ha reavivado el apoyo de la gente a la cantante, a la que antes repudió",
+      "source_id": "elpais",
+      "source_name": "El País",
+      "category": "General",
+      "published": "2026-12-24T04:30:01+00:00",
+      "status": "propuesta"
+    },
+    {
+      "id": "4518ed92240dbbec",
+      "title": "El Rey, ante su primer mensaje de Navidad con un Gobierno en funciones y otro distinto en camino",
+      "link": "https://www.europapress.es/nacional/noticia-rey-primer-mensaje-navidad-gobierno-funciones-otro-distinto-camino-20261223182308.html",
+      "summary": "El Rey Felipe VI pronunciará este jueves el que será su decimotercer mensaje de Navidad y, si todos los años es el más esperado al repasar en él los doce meses anteriores y trasladar sus expectativas para el año siguiente, con palabras dirigidas tanto a los españoles como a la clase política, en esta ocasión despierta particular interés al producirse en pleno traspaso de poderes y en transición de un Gobierno a otro de distinto color.",
+      "source_id": "europa-press",
+      "source_name": "Europa Press",
+      "category": "Actualidad",
+      "published": "2026-12-23T17:23:08+00:00",
+      "status": "propuesta"
+    },
+    {
+      "id": "1cab055877cc7d16",
+      "title": "Última hora de la actualidad política, en directo: constitución del Congreso y del Senado y negociaciones PP-Vox",
+      "link": "https://www.europapress.es/nacional/noticia-ultima-hora-actualidad-politica-directo-constitucion-congreso-senado-negociaciones-pp-vox-20261223075950.html",
+      "summary": "El líder del PP y candidato a la Presidencia del Gobierno, Alberto Núñez Feijóo, ha situado este miércoles su investidura y toma de posesión la semana que arranca el lunes 11 de enero, poco antes del Consejo Europeo que se celebrará en Bruselas el 21 de enero para debatir el Marco Financiero Plurianual.",
+      "source_id": "europa-press",
+      "source_name": "Europa Press",
+      "category": "Actualidad",
+      "published": "2026-12-23T06:59:50+00:00",
+      "status": "propuesta"
+    },
+    {
+      "id": "369e2ef73a4d5fe4",
+      "title": "La inolvidable despedida a lo 'Love Actually': el 'shock' de Jorge Martín, las lágrimas de su hermano Álex...",
+      "link": "https://www.20minutos.es/deportes/deportes_motor/motogp/inolvidable-despedida-marc-marquez-love-actually-las-lagrimas-su-hermano-shock-jorge-martin_7066662_0.html",
+      "summary": "El piloto español pone fin a su carrera casi una semana después de coronarse como campeón del mundo por décima vez.",
+      "source_id": "20minutos",
+      "source_name": "20minutos",
+      "category": "General",
+      "published": "2026-11-27T14:15:45+00:00",
+      "status": "propuesta"
+    },
+    {
+      "id": "9ec330eea83f58d5",
+      "title": "Del shock y las lágrimas a una oleada de mensajes: el día que Marc Márquez sorprendió con su retirada",
+      "link": "https://www.20minutos.es/deportes/deportes_motor/motogp/retirada-marc-marquez-reacciones-ultima-hora-directo_7066610_6.html",
+      "summary": "El de Cervera comunicó su retirada este viernes antes de arrancar los entrenamientos libres en el GP Valencia.",
+      "source_id": "20minutos",
+      "source_name": "20minutos",
+      "category": "General",
+      "published": "2026-11-27T10:09:42+00:00",
+      "status": "propuesta"
+    }
+  ]
+}

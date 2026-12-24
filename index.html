@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Agencia de Noticias · Panel editorial</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <h1>Agencia de Noticias</h1>
+      <p>Panel editorial · propuesta → selección → curaduría → publicación</p>
+    </div>
+    <nav class="tabs" aria-label="Vistas del panel">
+      <button type="button" data-view="candidatas" class="tab is-active">Candidatas <span id="count-candidatas" class="badge">0</span></button>
+      <button type="button" data-view="curacion" class="tab">En curación <span id="count-curacion" class="badge">0</span></button>
+      <button type="button" data-view="publicadas" class="tab">Publicadas <span id="count-publicadas" class="badge">0</span></button>
+      <button type="button" data-view="directrices" class="tab">Directrices</button>
+    </nav>
+  </header>
+
+  <main>
+    <section id="view-candidatas" class="view is-active">
+      <div class="toolbar">
+        <label class="field search">
+          <span>Buscar</span>
+          <input id="search" type="search" placeholder="Título, resumen o fuente">
+        </label>
+        <label class="field">
+          <span>Fuente</span>
+          <select id="filter-source"><option value="">Todas</option></select>
+        </label>
+        <button id="reload" type="button" class="btn btn-ghost">Recargar candidatas</button>
+      </div>
+      <p id="load-error" class="notice" hidden></p>
+      <p id="candidates-meta" class="meta"></p>
+      <div id="candidates-list" class="cards"></div>
+    </section>
+
+    <section id="view-curacion" class="view">
+      <h2>En curación</h2>
+      <p class="meta">Noticias seleccionadas o en borrador, pendientes de publicación.</p>
+      <div id="curacion-list" class="cards"></div>
+    </section>
+
+    <section id="view-publicadas" class="view">
+      <div class="section-head">
+        <div>
+          <h2>Publicadas</h2>
+          <p class="meta">Piezas adaptadas al formato 5W, listas para difundir.</p>
+        </div>
+        <button id="export" type="button" class="btn">Exportar publicadas (.json)</button>
+      </div>
+      <div id="publicadas-list" class="cards"></div>
+    </section>
+
+    <section id="view-editor" class="view">
+      <button id="editor-back" type="button" class="btn btn-ghost">← Volver a candidatas</button>
+      <div class="editor-head">
+        <h2>Adaptar al formato 5W</h2>
+        <span id="editor-status" class="pill"></span>
+      </div>
+      <div class="reference">
+        <h3>Noticia original (solo referencia)</h3>
+        <p id="ref-title" class="ref-title"></p>
+        <p id="ref-summary" class="meta"></p>
+        <p id="ref-link" class="meta"></p>
+      </div>
+      <form id="adapt-form" class="form">
+        <label class="field"><span>Titular propio *</span><input name="titular" required placeholder="No copies el titular de la fuente"></label>
+        <label class="field"><span>Entradilla * (1–2 frases)</span><textarea name="entradilla" rows="2" required></textarea></label>
+        <div class="grid-2">
+          <label class="field"><span>Qué * (hecho central)</span><textarea name="que" rows="2" required></textarea></label>
+          <label class="field"><span>Quién * (protagonistas)</span><textarea name="quien" rows="2" required></textarea></label>
+          <label class="field"><span>Cuándo * (fecha y hora si aplica)</span><textarea name="cuando" rows="2" required></textarea></label>
+          <label class="field"><span>Dónde * (lugar)</span><textarea name="donde" rows="2" required></textarea></label>
+        </div>
+        <label class="field"><span>Por qué * (contexto y causa)</span><textarea name="por_que" rows="2" required></textarea></label>
+        <label class="field"><span>Cuerpo * (2–4 párrafos redactados propios)</span><textarea name="cuerpo" rows="6" required></textarea></label>
+        <label class="field"><span>Nota interna (opcional, no se publica)</span><textarea name="nota" rows="2"></textarea></label>
+        <p class="checklist">Antes de publicar: he redactado con palabras propias · los datos coinciden con la fuente · todos los 5W están completos o marcados como «No especificado» · el enlace original abre correctamente.</p>
+        <div class="actions">
+          <button type="submit" data-action="borrador" class="btn btn-ghost">Guardar borrador</button>
+          <button type="submit" data-action="publicar" class="btn btn-primary">Marcar como publicada</button>
+          <button type="button" id="editor-discard" class="btn btn-danger">Descartar</button>
+        </div>
+        <p id="form-msg" class="notice" hidden></p>
+      </form>
+    </section>
+
+    <section id="view-directrices" class="view prose">
+      <h2>Directrices de curación</h2>
+      <ol>
+        <li><strong>Selección:</strong> fuente identificable y enlace original, fecha reciente, relevancia y no duplicar una noticia ya en curso.</li>
+        <li><strong>Adaptación:</strong> titular propio, entradilla y los cinco W (<em>qué, quién, cuándo, dónde, por qué</em>) + cuerpo de 2–4 párrafos. Si un dato no aparece en la fuente, escribí «No especificado»; nunca lo inventes.</li>
+        <li><strong>Estilo:</strong> español neutro, tono informativo, sin opinión ni titulares sensacionalistas; citá y atribuí siempre la fuente con su enlace.</li>
+        <li><strong>Publicación:</strong> nadie publica sin revisar que el enlace abre, los datos coinciden y no hay texto copiado.</li>
+      </ol>
+      <p>Detalle completo y checklist: <a href="docs/directrices-curacion.md">docs/directrices-curacion.md</a>.</p>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>

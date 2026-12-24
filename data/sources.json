@@ -1,0 +1,39 @@
+{
+  "sources": [
+    {
+      "id": "bbc-mundo",
+      "name": "BBC Mundo",
+      "url": "https://feeds.bbci.co.uk/mundo/rss.xml",
+      "category": "Internacional",
+      "enabled": true
+    },
+    {
+      "id": "elpais",
+      "name": "El País",
+      "url": "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/portada",
+      "category": "General",
+      "enabled": true
+    },
+    {
+      "id": "20minutos",
+      "name": "20minutos",
+      "url": "https://www.20minutos.es/rss/",
+      "category": "General",
+      "enabled": true
+    },
+    {
+      "id": "europa-press",
+      "name": "Europa Press",
+      "url": "https://www.europapress.es/rss/rss.aspx",
+      "category": "Actualidad",
+      "enabled": true
+    },
+    {
+      "id": "clarin",
+      "name": "Clarín",
+      "url": "https://www.clarin.com/rss/lo-ultimo/",
+      "category": "Actualidad",
+      "enabled": true
+    }
+  ]
+}
