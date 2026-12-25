@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T04:13:43.550430+00:00",
+  "generated_at": "2026-12-25T12:56:29.008558+00:00",
   "sources": [
     {
       "id": "bbc-mundo",
@@ -29,102 +29,300 @@
   ],
   "items": [
     {
-      "id": "11f649a6b93734ed",
-      "title": "“Que la paz de la Navidad crezca y se extienda por todo el mundo”: el mensaje de León XIV en la misa de Nochebuena",
-      "link": "https://www.clarin.com/mundo/paz-navidad-crezca-extienda-mundo-mensaje-leon-xiv-misa-nochebuena_0_jNcubihMi9.html",
-      "summary": "Unos 6000 feligreses y religiosos colmaron la Basílica de San Pedro, en el Vaticano. Previo a la celebración de la misa, el Papa salió a saludar a la plaza: “El camino de la vida se encuentra en la caridad, la humildad y la entrega”, dijo.",
-      "source_id": "clarin",
-      "source_name": "Clarín",
-      "category": "Actualidad",
-      "published": "2026-12-25T03:01:53+00:00",
-      "status": "propuesta"
-    },
-    {
-      "id": "5f4865e57f30a680",
-      "title": "Adiós a ICE: Yeshua, el niño de siete años que pidió al Congreso cerrar el centro Dilley en Texas",
-      "link": "https://www.clarin.com/estados-unidos/adios-ice-yeshua-nino-anos-pidio-congreso-cerrar-centro-dilley-texas_0_aFDiFzzKvX.html",
-      "summary": "Estuvo detenido durante más de 70 días junto con su hermano de 15 años. Su madre y otra hermana, de 10 años, también permanecieron en esas instalaciones.",
-      "source_id": "clarin",
-      "source_name": "Clarín",
-      "category": "Actualidad",
-      "published": "2026-12-25T02:10:14+00:00",
-      "status": "propuesta"
-    },
-    {
-      "id": "d640bd6aa7dac93a",
-      "title": "Estados Unidos con problemas por las tormentas: Nochebuena con retrasos, cancelaciones y carreteras inundadas",
-      "link": "https://www.clarin.com/mundo/estados-unidos-problemas-tormentas-nochebuena-retrasos-cancelaciones-carreteras-inundadas_0_m7mQxggvy6.html",
-      "summary": "En las últimas 48 horas, se retrasaron más de 16.000 vuelos y se cancelaron más de 1.100 en todo el país. La nieve y las lluvias anegaron varias carreteras principales lo que retrasó al viajante por ruta.",
-      "source_id": "clarin",
-      "source_name": "Clarín",
-      "category": "Actualidad",
-      "published": "2026-12-25T01:56:27+00:00",
-      "status": "propuesta"
-    },
-    {
-      "id": "ccea9478483a7dc3",
-      "title": "Un arroyo dividía su propiedad y encontró una solución ingeniosa: construyó un puente con seis durmientes de ferrocarril",
-      "link": "https://www.clarin.com/estados-unidos/arroyo-dividia-propiedad-encontro-solucion-ingeniosa-construyo-puente-durmientes-ferrocarril_0_ei5rGZCDu3.html",
-      "summary": "El proyecto utilizó seis durmientes ferroviarios y tablas de madera para atravesar un curso de agua. Qué riesgos deben evaluarse antes de replicar la obra y qué advierte la Agencia de Protección Ambiental de Estados Unidos sobre estos materiales.",
-      "source_id": "clarin",
-      "source_name": "Clarín",
-      "category": "Actualidad",
-      "published": "2026-12-25T01:18:14+00:00",
-      "status": "propuesta"
-    },
-    {
-      "id": "5dc4e335ef1b1864",
-      "title": "Horóscopo de hoy, viernes 25 de diciembre: las predicciones para la salud, el amor y el dinero",
-      "link": "https://www.clarin.com/astrologia/horoscopo-hoy-viernes-25-diciembre-predicciones-salud-amor-dinero_0_3n824suxJO.html",
-      "summary": "Conocé qué dice el horóscopo hoy para los signos del zodiaco en este día de la semana.",
-      "source_id": "clarin",
-      "source_name": "Clarín",
-      "category": "Actualidad",
-      "published": "2026-12-25T01:05:14+00:00",
-      "status": "propuesta"
-    },
-    {
-      "id": "62a58eb3fbef70ec",
-      "title": "Mercurio entra en Capricornio: por qué será un buen momento para tomar decisiones y qué le espera a cada signo",
-      "link": "https://www.clarin.com/astrologia/mercurio-entra-capricornio-buen-momento-tomar-decisiones-espera-signo_0_t0rjvLHMVr.html",
-      "summary": "El planeta de la comunicación ingresa en Capricornio el 25 de diciembre y permanecerá allí hasta el 13 de enero de 2027. Qué propone este tránsito para cada signo del zodiaco, según la astróloga Lourdes Ferro.",
-      "source_id": "clarin",
-      "source_name": "Clarín",
-      "category": "Actualidad",
-      "published": "2026-12-25T01:00:14+00:00",
-      "status": "propuesta"
-    },
-    {
-      "id": "3c006b97417db411",
-      "title": "Horóscopo Piscis de hoy, 25 de diciembre de 2026: las predicciones para la salud, el amor y el dinero",
-      "link": "https://www.clarin.com/astrologia/horoscopo-piscis-hoy-25-diciembre-2026-predicciones-salud-amor-dinero_0_llwbA1UZZn.html",
-      "summary": "Enterate qué dice el horóscopo de hoy para los nacidos entre el 20 de febrero y el 20 de marzo en este día de la semana.",
-      "source_id": "clarin",
-      "source_name": "Clarín",
-      "category": "Actualidad",
-      "published": "2026-12-25T01:00:08+00:00",
-      "status": "propuesta"
-    },
-    {
-      "id": "6ece7d912826c758",
-      "title": "Horóscopo Capricornio de hoy, 25 de diciembre de 2026: las predicciones para la salud, el amor y el dinero",
-      "link": "https://www.clarin.com/astrologia/horoscopo-capricornio-hoy-25-diciembre-2026-predicciones-salud-amor-dinero_0_eNh8pglCjq.html",
-      "summary": "Enterate qué dice el horóscopo de hoy para los nacidos entre el 23 de diciembre y el 20 de enero en este día de la semana.",
-      "source_id": "clarin",
-      "source_name": "Clarín",
-      "category": "Actualidad",
-      "published": "2026-12-25T01:00:07+00:00",
-      "status": "propuesta"
-    },
-    {
-      "id": "1add965ce51936f3",
-      "title": "La NASA comparte una exclusiva imagen del cúmulo estelar \"Árbol de Navidad\" en vísperas de las fiestas",
-      "link": "https://www.bbc.com/mundo/articles/cm9337e67dy1o?at_medium=RSS&at_campaign=rss",
-      "summary": "El Observatorio Chandra detectó las estrellas, que parecían adornos centelleantes de colores, brillando a través de una nube de gas y polvo.",
+      "id": "71f1c9c2afbf7db2",
+      "title": "La verdadera historia de Nicolas Flamel y la piedra filosofal, una de las mayores leyendas de la química",
+      "link": "https://www.bbc.com/mundo/articles/c39wzq97grnjo?at_medium=RSS&at_campaign=rss",
+      "summary": "El mito de Nicolás y Pernelle Flamel, parisinos medievales que supuestamente fabricaron oro con una «piedra filosofal», desató una obsesión que duró siglos.",
       "source_id": "bbc-mundo",
       "source_name": "BBC Mundo",
       "category": "Internacional",
-      "published": "2026-12-24T21:30:13+00:00",
+      "published": "2026-12-25T12:31:34+00:00",
+      "status": "propuesta"
+    },
+    {
+      "id": "38c930a6fda024eb",
+      "title": "La niña de 8 años que hace más de un siglo logró que un diario de EE.UU. afirmara que Papá Noel existe",
+      "link": "https://www.bbc.com/mundo/articles/ck987z0m3ejeo?at_medium=RSS&at_campaign=rss",
+      "summary": "En 1897 un periódico de Nueva York recibió una carta con una pregunta comprometedora. La respuesta que publicó fue mucho más allá de alimentar un mito: ofreció razones para seguir creyendo.",
+      "source_id": "bbc-mundo",
+      "source_name": "BBC Mundo",
+      "category": "Internacional",
+      "published": "2026-12-25T12:03:36+00:00",
+      "status": "propuesta"
+    },
+    {
+      "id": "e43b9ba9a6d26e04",
+      "title": "León XIV denuncia las violaciones del derecho humanitario y el sufrimiento de los niños en Ucrania, Gaza y Sudán",
+      "link": "https://elpais.com/internacional/2026-12-25/leon-xiv-denuncia-las-violaciones-del-derecho-humanitario-y-el-sufrimiento-de-los-ninos-en-ucrania-gaza-y-sudan.html",
+      "summary": "El Papa llama a “despertar” de las conciencias en su mensaje de Navidad y reivindica “el poder del derecho y no el derecho de la fuerza”",
+      "source_id": "elpais",
+      "source_name": "El País",
+      "category": "General",
+      "published": "2026-12-25T11:52:04+00:00",
+      "status": "propuesta"
+    },
+    {
+      "id": "b82954943593ac48",
+      "title": "El Papa llama al \"despertar de las conciencias\" ante la \"oscuridad\" de \"tragedias\" como las guerras de Ucrania y Gaza",
+      "link": "https://www.europapress.es/sociedad/noticia-papa-llama-despertar-conciencias-oscuridad-tragedias-guerras-ucrania-gaza-20261225124826.html",
+      "summary": "El Papa León XIV ha llamado al \"despertar de las conciencias\" ante la \"oscuridad\" de \"tragedias\" como las guerras de Ucrania y Gaza, a lo que ha instado durante su mensaje navideño y bendición 'Urbi et Orbi' realizada este viernes, 25 de diciembre, Día de Navidad.",
+      "source_id": "europa-press",
+      "source_name": "Europa Press",
+      "category": "Actualidad",
+      "published": "2026-12-25T11:48:26+00:00",
+      "status": "propuesta"
+    },
+    {
+      "id": "4025b55c3cbab7c0",
+      "title": "Finlandia identifica la incursión del 23 de diciembre como un posible misil crucero ruso Kh-101",
+      "link": "https://www.europapress.es/internacional/noticia-finlandia-identifica-incursion-23-diciembre-posible-misil-crucero-ruso-kh-101-20261225124719.html",
+      "summary": "El presidente finlandés no percibe un acto deliberado pero lamenta otro peligro más derivado de \"la guerra ilegal\" de Rusia en Ucrania",
+      "source_id": "europa-press",
+      "source_name": "Europa Press",
+      "category": "Actualidad",
+      "published": "2026-12-25T11:47:19+00:00",
+      "status": "propuesta"
+    },
+    {
+      "id": "0048f86ff605fbad",
+      "title": "El PP y el PSOE cierran filas con el discurso del Rey",
+      "link": "https://elpais.com/espana/2026-12-25/feijoo-y-sus-barones-cierran-filas-con-el-discurso-del-rey.html",
+      "summary": "Los socialistas se adhieren a las “reflexiones bienintencionadas” de Felipe VI, pero recuerdan también a los migrantes fallecidos “intentando llegar a nuestras costas” y a las víctimas de la violencia de género. Las izquierdas cargan contra la “falsa equidistancia” del monarca",
+      "source_id": "elpais",
+      "source_name": "El País",
+      "category": "General",
+      "published": "2026-12-25T11:42:07+00:00",
+      "status": "propuesta"
+    },
+    {
+      "id": "df3394f02588deb3",
+      "title": "El PSOE valora positivamente el discurso del Rey y se suma a su deseo de \"avanzar en democracia\"",
+      "link": "https://www.europapress.es/nacional/noticia-psoe-valora-positivamente-discurso-rey-suma-deseo-avanzar-democracia-20261225123816.html",
+      "summary": "El portavoz del PSOE en el Senado, Juan Espadas, ha valorado \"positivamente\" las reflexiones \"siempre bien intencionadas\" del Rey Felipe VI en su discurso de Navidad, del que ha destacado el especial foco puesto en los valores del \"respeto\" y la \"tolerancia\".",
+      "source_id": "europa-press",
+      "source_name": "Europa Press",
+      "category": "Actualidad",
+      "published": "2026-12-25T11:38:16+00:00",
+      "status": "propuesta"
+    },
+    {
+      "id": "5790bca25b518b0f",
+      "title": "El PP manifiesta \"plena sintonía\" con el discurso del Rey: \"Compartimos este mensaje de concordia y unidad\"",
+      "link": "https://www.europapress.es/nacional/noticia-pp-manifiesta-plena-sintonia-discurso-rey-compartimos-mensaje-concordia-unidad-20261225121033.html",
+      "summary": "El secretario general del Partido Popular, Miguel Tellado, ha trasladado la \"plena sintonía\" de los populares con el discurso de Navidad del Rey Felipe VI, señalando que comparten el mensaje \"de concordia y unidad\" del Jefe del Estado.",
+      "source_id": "europa-press",
+      "source_name": "Europa Press",
+      "category": "Actualidad",
+      "published": "2026-12-25T11:10:33+00:00",
+      "status": "propuesta"
+    },
+    {
+      "id": "0fd398f6f9e221db",
+      "title": "El guiño del monarca al Mundial que ganó España: \"Podemos llegar a todas las finales y podemos ganarlas\"",
+      "link": "https://www.20minutos.es/deportes/futbol/guino-felipe-vi-mundial-espana-su-discurso-navidad-podemos-llegar-todas-las-finales-podemos-ganarlas_7077696_0.html",
+      "summary": "El rey se acordó de la selección española campeona del mundo para mandar un mensaje de unidad.",
+      "source_id": "20minutos",
+      "source_name": "20minutos",
+      "category": "General",
+      "published": "2026-12-25T10:44:35+00:00",
+      "status": "propuesta"
+    },
+    {
+      "id": "a15fb78862d0fb84",
+      "title": "El abusador detenido después de que la víctima hiciera señales a un extraño mientras hacía compras",
+      "link": "https://www.bbc.com/mundo/articles/cmz99xdq2dewo?at_medium=RSS&at_campaign=rss",
+      "summary": "Georgiev controlaba la vida de la mujer hasta tal punto que le decía la cantidad de champú que podía usar.",
+      "source_id": "bbc-mundo",
+      "source_name": "BBC Mundo",
+      "category": "Internacional",
+      "published": "2026-12-25T10:10:32+00:00",
+      "status": "propuesta"
+    },
+    {
+      "id": "031c47e5576cff27",
+      "title": "Un detenido y un herido tras un tiroteo a causa de una pelea multitudinaria en Padre Pío-Palmete, en Sevilla capital",
+      "link": "https://www.europapress.es/andalucia/sevilla-00357/noticia-detenido-herido-tiroteo-causa-pelea-multitudinaria-padre-pio-palmete-sevilla-capital-20261225110155.html",
+      "summary": "La Policía Nacional ha detenido a una persona durante la madrugada de Navidad, 25 de diciembre, tras protagonizar un tiroteo a causa de una pelea multitudinaria en la barriada sevillana de Padre Pío-Palmete y que se ha saldado con un herido.",
+      "source_id": "europa-press",
+      "source_name": "Europa Press",
+      "category": "Actualidad",
+      "published": "2026-12-25T10:01:55+00:00",
+      "status": "propuesta"
+    },
+    {
+      "id": "1e51ff6fd7aeee21",
+      "title": "El año 2026 deja más de 1.000 fallecidos en las carreteras",
+      "link": "https://www.europapress.es/sociedad/noticia-ano-2026-deja-mas-1000-fallecidos-carreteras-20261225104450.html",
+      "summary": "El año 2026 ha registrado al menos 1.015 fallecidos en vías interurbanas a fecha 16 de diciembre, cuando en el mismo periodo de hace justo un año (del 1 de enero al 16 de diciembre de 2025) el número de muertos en las carreteras se situaba en un total de 1.089 muertes, lo que supone un 7% menos que en la misma fecha de 2025.",
+      "source_id": "europa-press",
+      "source_name": "Europa Press",
+      "category": "Actualidad",
+      "published": "2026-12-25T09:44:50+00:00",
+      "status": "propuesta"
+    },
+    {
+      "id": "869e501adeb8b86d",
+      "title": "Zenón de Citio, filósofo griego del siglo IV a. C. y fundador del estoicismo: \"El bien se produce poco a poco, mas no es cosa pequeña\"",
+      "link": "https://www.clarin.com/internacional/zenon-citio-filosofo-griego-siglo-iv-c-fundador-estoicismo-bien-produce-cosa-pequena_0_6dD9CTM7zC.html",
+      "summary": "El fundador del estoicismo dejó una reflexión sobre el valor de los avances pequeños y constantes. La frase, conservada por Diógenes Laercio, resume una idea central de esta corriente filosófica: construir una buena vida requiere tiempo, práctica y perseverancia.",
+      "source_id": "clarin",
+      "source_name": "Clarín",
+      "category": "Actualidad",
+      "published": "2026-12-25T09:34:21+00:00",
+      "status": "propuesta"
+    },
+    {
+      "id": "c707bc0ff127f894",
+      "title": "Ucrania y Rusia se acusan mutuamente de romper el alto el fuego navideño en cientos de ocasiones",
+      "link": "https://www.europapress.es/internacional/noticia-ucrania-rusia-acusan-mutuamente-romper-alto-fuego-navideno-cientos-ocasiones-20261225102811.html",
+      "summary": "Rusia y Ucrania se han acusado este viernes de romper el alto el fuego de Nochebuena, el primero de los tres ceses de hostilidades acordados estas Navidades, en centenares de ocasiones a lo largo especialmente de esta pasada noche.",
+      "source_id": "europa-press",
+      "source_name": "Europa Press",
+      "category": "Actualidad",
+      "published": "2026-12-25T09:28:11+00:00",
+      "status": "propuesta"
+    },
+    {
+      "id": "5f713d35abb86625",
+      "title": "Selva Almada, Emmanuel Carrère, Martín Kohan, Siri Hustvedt: Quiénes son y qué piensan los autores de los mejores libros de 2026",
+      "link": "https://www.clarin.com/cultura/selva-almada-emmanuel-carrere-martin-kohan-siri-hustvedt-piensan-autores-mejores-libros-2026_0_MVTzRL0TBn.html",
+      "summary": "Selva Almada, Emmanuel Carrère y Alan Pauls figuran entre los autores que marcaron el año literario. También Betina González, Julián López, Martín Kohan, Siri Hustvedt y Patricio Pron. Sus libros aparecieron entre las preferencias de lectores y críticos, y ocuparon un lugar destacado en los rankings de ventas. Clarín conversó con todos ellos durante 2026 y aquí recuperamos esos diálogos.",
+      "source_id": "clarin",
+      "source_name": "Clarín",
+      "category": "Actualidad",
+      "published": "2026-12-25T09:16:21+00:00",
+      "status": "propuesta"
+    },
+    {
+      "id": "08c614f09a293a76",
+      "title": "Hervé Mazurel, autor francés: “Las emociones están entrelazadas con lo social y lo biológico”",
+      "link": "https://www.clarin.com/cultura/herve-mazurel-autor-frances-emociones-entrelazadas-social-biologico_0_VCW3ogIUgh.html",
+      "summary": "El historiador francés presenta Historia de las sensibilidades, un libro escrito junto a Alain Corbin que explora cómo cambian las emociones a través del tiempo. En diálogo con Clarín , analiza la relación entre biología, cultura y sentimientos. También explica qué transformaciones dejaron la pandemia, el movimiento Me Too y las nuevas formas de protesta.",
+      "source_id": "clarin",
+      "source_name": "Clarín",
+      "category": "Actualidad",
+      "published": "2026-12-25T09:12:21+00:00",
+      "status": "propuesta"
+    },
+    {
+      "id": "bb51ca2378e132cb",
+      "title": "Sangría en Nochebuena: Las plataformas confirman 16 series canceladas en una sola noche",
+      "link": "https://elpais.com/television/series/2026-12-25/las-plataformas-confirman-16-series-canceladas-en-una-sola-noche.html",
+      "summary": "Apple TV, Netflix o Amazon Prime Video resuelven el futuro de varias producciones cuyo destino no era muy halagüeño y que ahora quedarán a medias",
+      "source_id": "elpais",
+      "source_name": "El País",
+      "category": "General",
+      "published": "2026-12-25T09:10:58+00:00",
+      "status": "propuesta"
+    },
+    {
+      "id": "a93f9966d80793a1",
+      "title": "La reina Camila del Reino Unido alertó sobre la pérdida del hábito de la lectura entre los chicos",
+      "link": "https://www.clarin.com/cultura/reina-camila-reino-unido-alerto-perdida-habito-lectura-chicos_0_240o2XVJZ5.html",
+      "summary": "En una carta abierta, la esposa del rey Carlos III advirtió que muchos chicos se están perdiendo el placer de leer y las oportunidades que ofrece la literatura. Un estudio reveló que uno de cada once niños y jóvenes del Reino Unido no tiene un libro propio en su casa.",
+      "source_id": "clarin",
+      "source_name": "Clarín",
+      "category": "Actualidad",
+      "published": "2026-12-25T09:10:21+00:00",
+      "status": "propuesta"
+    },
+    {
+      "id": "a0540ef7f501a498",
+      "title": "Es surfista, comenzó a recoger plástico de las playas y desarrolló un emprendimiento para fabricar muebles con los residuos del mar",
+      "link": "https://www.clarin.com/estados-unidos/surfista-comenzo-recoger-plastico-playas-desarrollo-emprendimiento-fabricar-muebles-residuos-mar_0_OKlcUPjV4U.html",
+      "summary": "La historia de un hombre que ideó una tendencia en Instagram que derivó en un programa de conservación a los mares y océanos. La iniciativa incorporó un taller en Miami donde los residuos plásticos recolectados en las costas se procesan para fabricar bancos y sillas.",
+      "source_id": "clarin",
+      "source_name": "Clarín",
+      "category": "Actualidad",
+      "published": "2026-12-25T09:08:21+00:00",
+      "status": "propuesta"
+    },
+    {
+      "id": "aa923423825681ab",
+      "title": "“Nos hizo felices”: el periodista Luciano Wernicke revela las historias que hicieron de Messi una leyenda",
+      "link": "https://www.clarin.com/cultura/hizo-felices-periodista-luciano-wernicke-revela-historias-hicieron-messi-leyenda_0_JSz6Olm1Tu.html",
+      "summary": "Desde sus comienzos en Rosario hasta la consagración en el Mundial de Qatar 2022, el libro recorre la carrera de Lionel Messi. Su autor reúne estadísticas, récords, anécdotas y momentos decisivos de su trayectoria. En diálogo con Clarín , explicó por qué considera que el capitán argentino es un prócer y un héroe humano.",
+      "source_id": "clarin",
+      "source_name": "Clarín",
+      "category": "Actualidad",
+      "published": "2026-12-25T09:04:20+00:00",
+      "status": "propuesta"
+    },
+    {
+      "id": "fb492b3344080d9d",
+      "title": "Consumo masivo: la \"sintonía fina\" que preparan las empresas para recuperar rentabilidad en 2027, sin boom de ventas",
+      "link": "https://www.clarin.com/economia/consumo-masivo-sintonia-fina-preparan-empresas-recuperar-rentabilidad-2027-boom-ventas_0_DRzPvyY3go.html",
+      "summary": "Hoy esa cifra se mueve entre 3% y 5% y pretenden estar lo más cerca posible de un 10%. Los movimientos que harán para mejorar el rendimiento, sin achicar personal.",
+      "source_id": "clarin",
+      "source_name": "Clarín",
+      "category": "Actualidad",
+      "published": "2026-12-25T09:00:24+00:00",
+      "status": "propuesta"
+    },
+    {
+      "id": "49886cf893e96dd4",
+      "title": "El tráiler de \"Bridgerton\" ya da que hablar: cuándo se estrena la nueva temporada",
+      "link": "https://www.clarin.com/espectaculos/trailer-bridgerton-da-hablar-estrena-nueva-temporada_0_n681Cq4tpm.html",
+      "summary": "",
+      "source_id": "clarin",
+      "source_name": "Clarín",
+      "category": "Actualidad",
+      "published": "2026-12-25T09:00:24+00:00",
+      "status": "propuesta"
+    },
+    {
+      "id": "e90713ce022692be",
+      "title": "El PP califica de \"reconfortante\" el discurso de Navidad del Rey mientras Frente Amplio felicita a \"Steven Spielberg por la dirección\"",
+      "link": "https://www.20minutos.es/nacional/elogio-pp-critica-izquierda-las-reacciones-politicas-discurso-navidad-rey-felipe-vi_7077678_0.html",
+      "summary": "El discurso del monarca se produce a tan solo tres días de las consultas con los partidos políticos de cara a la eventual investidura del líder del PP, Alberto Núñez Feijóo, como nuevo presidente del Gobierno.",
+      "source_id": "20minutos",
+      "source_name": "20minutos",
+      "category": "General",
+      "published": "2026-12-25T08:15:57+00:00",
+      "status": "propuesta"
+    },
+    {
+      "id": "14d405f7e333ab83",
+      "title": "Taybeh, el último pueblo enteramente cristiano de Cisjordania que vive bajo los ataques de colonos judíos",
+      "link": "https://www.bbc.com/mundo/articles/c6jeqjzv0k2no?at_medium=RSS&at_campaign=rss",
+      "summary": "\"Queremos permanecer en nuestra tierra y practicar nuestra fe sin miedo\", dice a BBC Mundo el sacerdote Bashar Fawadleh desde Taybeh, el pueblo en el que, según expertos bíblicos, se refugió Jesús con sus discípulos.",
+      "source_id": "bbc-mundo",
+      "source_name": "BBC Mundo",
+      "category": "Internacional",
+      "published": "2026-12-25T04:58:43+00:00",
+      "status": "propuesta"
+    },
+    {
+      "id": "0064e46041612dd6",
+      "title": "Nuevo jarro de agua fría para los profesores en huelga de Madrid: Ayuso les obliga a poner las notas antes del 12 de enero",
+      "link": "https://elpais.com/espana/madrid/2026-12-25/nuevo-jarro-de-agua-fria-para-los-profesores-en-huelga-de-madrid-ayuso-les-obliga-a-poner-las-notas-antes-del-12-de-enero.html",
+      "summary": "Un nuevo requerimiento, al que ha tenido acceso EL PAÍS, llegó a los centros educativos el martes para que sus profesores, sobre todo de Segundo de Bachillerato, evalúen a sus alumnos: “Es obligarme a trabajar”",
+      "source_id": "elpais",
+      "source_name": "El País",
+      "category": "General",
+      "published": "2026-12-25T04:30:01+00:00",
+      "status": "propuesta"
+    },
+    {
+      "id": "1f69b6f6c0953f06",
+      "title": "Así funcionan las jerarquías invisibles dentro de los grupos de amigos",
+      "link": "https://elpais.com/estilo-de-vida/2026-12-25/asi-funcionan-las-jerarquias-invisibles-dentro-de-los-grupos-de-amigos.html",
+      "summary": "Compañeros, pero no iguales: están los que aglutinan, los emocionalmente dependientes, los que proponen o los que aportan mayor capital social. No todos ocupamos el mismo lugar dentro de estas estructuras informales",
+      "source_id": "elpais",
+      "source_name": "El País",
+      "category": "General",
+      "published": "2026-12-25T04:30:00+00:00",
+      "status": "propuesta"
+    },
+    {
+      "id": "b2408bb9d4d01f23",
+      "title": "Las narrativas televisivas del mensaje de Felipe VI: del dron entrando a Palacio a la reivindicación del abrazo",
+      "link": "https://www.20minutos.es/television/las-narrativas-televisivas-mensaje-navidad-felipe-vi-dron-entrando-palacio-reivindicacion-abrazo_7077664_3.html",
+      "summary": "El discurso de Navidad lleva dos años innovando visualmente.",
+      "source_id": "20minutos",
+      "source_name": "20minutos",
+      "category": "General",
+      "published": "2026-12-24T20:58:10+00:00",
       "status": "propuesta"
     },
     {
@@ -150,41 +348,8 @@
       "status": "propuesta"
     },
     {
-      "id": "d130d8f5cbdb6141",
-      "title": "Lea aquí el discurso íntegro de Navidad de Felipe VI",
-      "link": "https://elpais.com/espana/2026-12-24/lea-aqui-el-discurso-integro-de-navidad-de-felipe-vi.html",
-      "summary": "Texto completo del mensaje pronunciado por el Rey desde el Palacio Real de Madrid",
-      "source_id": "elpais",
-      "source_name": "El País",
-      "category": "General",
-      "published": "2026-12-24T20:15:30+00:00",
-      "status": "propuesta"
-    },
-    {
-      "id": "0539ab246b48f686",
-      "title": "El discurso de Navidad de Felipe VI en ocho claves",
-      "link": "https://elpais.com/espana/2026-12-24/el-discurso-de-navidad-de-felipe-vi-en-ocho-claves.html",
-      "summary": "El Rey destaca la idea de caminar juntos para seguir adelante con un país próspero, democrático y sin enfrentamientos",
-      "source_id": "elpais",
-      "source_name": "El País",
-      "category": "General",
-      "published": "2026-12-24T20:13:59+00:00",
-      "status": "propuesta"
-    },
-    {
-      "id": "4161c093c26917dc",
-      "title": "Un discurso que pone el énfasis en el “todos”",
-      "link": "https://elpais.com/espana/2026-12-24/un-discurso-que-pone-el-enfasis-en-el-todos.html",
-      "summary": "El Rey hace equilibrios en su mensaje de Navidad entre el gobierno saliente y el que está por llegar",
-      "source_id": "elpais",
-      "source_name": "El País",
-      "category": "General",
-      "published": "2026-12-24T20:12:41+00:00",
-      "status": "propuesta"
-    },
-    {
       "id": "24e0f5822b7274dc",
-      "title": "El Rey llama a los españoles a cuidar la convivencia e ir \"todos a una\" para no dejar a los jóvenes \"un país enfadado\"",
+      "title": "Felipe VI llama a los españoles a cuidar la convivencia e ir \"todos a una\" para no dejar a los jóvenes \"un país enfadado y dividido\"",
       "link": "https://www.20minutos.es/nacional/rey-llama-los-espanoles-cuidar-convivencia-ir-todos-una-para-no-dejar-los-jovenes-un-pais-enfadado-dividido_7077582_0.html",
       "summary": "El monarca recuerda a las víctimas de Adamuz y Urda, a los ciudadanos de Ceuta y pide abordar la crisis de precios, de la vivienda y conservar los servicios públicos. Aboga por la integración y la protección de derechos de los inmigrantes sin dejar de escuchar el \"sentir de la ciudadanía\".",
       "source_id": "20minutos",
@@ -195,7 +360,7 @@
     },
     {
       "id": "e170d11fa2b90dac",
-      "title": "Las diez frases clave que ha dejado Felipe VI",
+      "title": "Las diez frases clave del discurso de Navidad de Felipe VI",
       "link": "https://www.20minutos.es/nacional/las-diez-frases-clave-discurso-navidad-felipe-vi_7077566_0.html",
       "summary": "El Rey recuerda a los accidentes de Adamuz y Urda, así como la crisis de Ceuta y los incendios forestales, a la par que pide que en la nueva legislatura prevalezcan \"el respeto y la concordia\".",
       "source_id": "20minutos",
@@ -227,28 +392,6 @@
       "status": "propuesta"
     },
     {
-      "id": "88944d5a0edd1b3e",
-      "title": "El Rey llama a no normalizar \"el clima de división\" y pide respeto en \"la contienda política\" en la nueva Legislatura",
-      "link": "https://www.europapress.es/nacional/noticia-rey-llama-no-normalizar-clima-division-pide-respeto-contienda-politica-nueva-legislatura-20261224211042.html",
-      "summary": "Defiende \"profundidad y sosiego\" en el debate sobre la inmigración y reconoce la inquietud por la vivienda entre los españoles",
-      "source_id": "europa-press",
-      "source_name": "Europa Press",
-      "category": "Actualidad",
-      "published": "2026-12-24T20:10:42+00:00",
-      "status": "propuesta"
-    },
-    {
-      "id": "ea5964ae0b708432",
-      "title": "El recuerdo de Adamuz y Urda, la crisis de la vivienda y la llamada a la concordia: lee íntegro el texto",
-      "link": "https://www.20minutos.es/nacional/recuerdo-adamuz-urda-crisis-vivienda-una-llamada-concordia-lee-integro-discurso-navidad-felipe-vi_7077596_0.html",
-      "summary": "El monarca reivindica el respeto y el diálogo en su tradicional mensaje, en el que aborda la pérdida de poder adquisitivo y la crisis de la vivienda, y llama a superar el clima de enfrentamiento y división política.",
-      "source_id": "20minutos",
-      "source_name": "20minutos",
-      "category": "General",
-      "published": "2026-12-24T20:10:34+00:00",
-      "status": "propuesta"
-    },
-    {
       "id": "72be77fc77656cc9",
       "title": "El Rey insta en su mensaje de Navidad a superar el clima de división en la nueva etapa política",
       "link": "https://elpais.com/espana/2026-12-24/el-rey-insta-en-su-mensaje-de-navidad-a-superar-el-clima-de-division-en-la-nueva-etapa-politica.html",
@@ -257,28 +400,6 @@
       "source_name": "El País",
       "category": "General",
       "published": "2026-12-24T20:10:19+00:00",
-      "status": "propuesta"
-    },
-    {
-      "id": "48c28cc62759102a",
-      "title": "Las espectaculares imágenes de la última superluna de 2026 que iluminó el cielo nocturno en todo el mundo",
-      "link": "https://www.bbc.com/mundo/articles/cke88yg2ld7yo?at_medium=RSS&at_campaign=rss",
-      "summary": "La superluna de diciembre, conocida como la Luna Fría, fue la más grande del año y la mayor desde 2018.",
-      "source_id": "bbc-mundo",
-      "source_name": "BBC Mundo",
-      "category": "Internacional",
-      "published": "2026-12-24T17:52:38+00:00",
-      "status": "propuesta"
-    },
-    {
-      "id": "c35deafd87fbf72a",
-      "title": "\"Quizá celebremos que estamos vivos\": la Navidad en La Guaira, la zona devastada por dos terremotos en Venezuela",
-      "link": "https://www.bbc.com/mundo/articles/cqp833lknnkmo?at_medium=RSS&at_campaign=rss",
-      "summary": "BBC Mundo visita La Guaira seis meses después de los devastadores terremotos que dejaron miles de muertos. En algunas zonas, todavía se recuperan cuerpos de los escombros.",
-      "source_id": "bbc-mundo",
-      "source_name": "BBC Mundo",
-      "category": "Internacional",
-      "published": "2026-12-24T13:06:52+00:00",
       "status": "propuesta"
     },
     {
@@ -293,72 +414,6 @@
       "status": "propuesta"
     },
     {
-      "id": "8671728b716bc26c",
-      "title": "Álvarez de Toledo traslada su apoyo al presidente del Parlamento de Ucrania y asegura que viajará al país cuanto antes",
-      "link": "https://www.europapress.es/nacional/noticia-alvarez-toledo-traslada-apoyo-presidente-parlamento-ucrania-asegura-viajara-pais-cuanto-antes-20261224131808.html",
-      "summary": "La nueva presidenta del Congreso, Cayetana Álvarez de Toledo, ha mantenido este jueves una conversación telefónica con el presidente del Parlamento de Ucrania, Ruslán Stefanchuk, a quien ha expresado su apoyo al pueblo ucraniano ante la invasión rusa, y se ha comprometido a visitar cuanto antes el país.",
-      "source_id": "europa-press",
-      "source_name": "Europa Press",
-      "category": "Actualidad",
-      "published": "2026-12-24T12:18:08+00:00",
-      "status": "propuesta"
-    },
-    {
-      "id": "f2bbe72721f68c4f",
-      "title": "Endesa reporta un incidente de seguridad que compromete datos personales de clientes",
-      "link": "https://www.europapress.es/economia/energia-00341/noticia-endesa-reporta-incidente-seguridad-compromete-datos-personales-clientes-20261224123342.html",
-      "summary": "Endesa ha informado a sus clientes de que uno de los proveedores tecnológicos que presta servicios a la compañía ha sufrido \"un incidente de seguridad\" que ha comprometido determinados datos personales de los usuarios, pero no la información bancaria.",
-      "source_id": "europa-press",
-      "source_name": "Europa Press",
-      "category": "Actualidad",
-      "published": "2026-12-24T11:33:42+00:00",
-      "status": "propuesta"
-    },
-    {
-      "id": "d6b66b7d52c7167d",
-      "title": "Feijóo felicita la Navidad y subraya que \"lo mejor esté siempre por llegar\"",
-      "link": "https://www.europapress.es/nacional/noticia-feijoo-felicita-navidad-subraya-mejor-siempre-llegar-20261224121004.html",
-      "summary": "El presidente del PP, Alberto Núñez Feijóo, ha deseado este jueves, 24 de diciembre, una feliz Navidad a los ciudadanos, recalcando que \"la esperanza de estos días ilumine cada hogar\" y \"que lo mejor esté siempre por llegar\".",
-      "source_id": "europa-press",
-      "source_name": "Europa Press",
-      "category": "Actualidad",
-      "published": "2026-12-24T11:10:04+00:00",
-      "status": "propuesta"
-    },
-    {
-      "id": "0c35ce11acc5817f",
-      "title": "Francisco de Asís, el santo que quiso recrear la primera Navidad y terminó inventando el pesebre",
-      "link": "https://www.bbc.com/mundo/articles/crgqq2d7k7edo?at_medium=RSS&at_campaign=rss",
-      "summary": "Según los expertos, la intención del santo no era crear un adorno, sino celebrar la misa de Nochebuena de una forma distinta.",
-      "source_id": "bbc-mundo",
-      "source_name": "BBC Mundo",
-      "category": "Internacional",
-      "published": "2026-12-24T11:08:33+00:00",
-      "status": "propuesta"
-    },
-    {
-      "id": "ad82cd1185bca003",
-      "title": "La Guardia Civil desarticula en Valencia una red vinculada con la financiación de Hamás",
-      "link": "https://www.europapress.es/nacional/noticia-guardia-civil-desarticula-valencia-red-vinculada-financiacion-hamas-20261224103620.html",
-      "summary": "La Guardia Civil ha detenido a cuatro personas, tres en Valencia y una en Paterna (Valencia), relacionadas con la organización Hermanos Musulmanes por presunta financiación del grupo terrorista palestino Hamás y de su brazo armado, las brigadas de Ezzeldine al-Qassam.",
-      "source_id": "europa-press",
-      "source_name": "Europa Press",
-      "category": "Actualidad",
-      "published": "2026-12-24T09:36:20+00:00",
-      "status": "propuesta"
-    },
-    {
-      "id": "aace88a77e0601d2",
-      "title": "Sánchez se despide de las tropas militares en el extranjero en su último mensaje navideño: \"Ha sido un inmenso honor\"",
-      "link": "https://www.europapress.es/seguridad-y-defensa/noticia-sanchez-despide-tropas-militares-extranjero-ultimo-mensaje-navideno-sido-inmenso-honor-20261224101731.html",
-      "summary": "Afirma que el contexto internacional obliga a España a \"redoblar\" su compromiso en defensa de la democracia y el derecho internacional",
-      "source_id": "europa-press",
-      "source_name": "Europa Press",
-      "category": "Actualidad",
-      "published": "2026-12-24T09:17:31+00:00",
-      "status": "propuesta"
-    },
-    {
       "id": "619475211d548b46",
       "title": "Escucha BBC Mundo | La familia que invitó a un extraño a su casa para Navidad y lo acogió por 45 años",
       "link": "https://www.bbc.com/mundo/watch/cwzdd1dzdlzjo?at_medium=RSS&at_campaign=rss",
@@ -367,17 +422,6 @@
       "source_name": "BBC Mundo",
       "category": "Internacional",
       "published": "2026-12-24T09:13:33+00:00",
-      "status": "propuesta"
-    },
-    {
-      "id": "eb77f52525419084",
-      "title": "El PSOE estudiará acudir al TC si se prohíben las lenguas en el Congreso: \"Las nacionalidades se tienen que ver reflejadas\"",
-      "link": "https://www.20minutos.es/nacional/psoe-estudiara-acudir-constitucional-si-se-prohiben-las-lenguas-congreso_7077456_0.html",
-      "summary": "El vicepresidente primero del Congreso en la pasada legislatura, Alfonso Rodríguez Gómez de Celis, ha avanzado que su partido analizará esa posibilidad por tratarse de un derecho fundamental.",
-      "source_id": "20minutos",
-      "source_name": "20minutos",
-      "category": "General",
-      "published": "2026-12-24T08:41:34+00:00",
       "status": "propuesta"
     },
     {
@@ -392,17 +436,6 @@
       "status": "propuesta"
     },
     {
-      "id": "c8110ac0f23f89a9",
-      "title": "El PSOE estudiará acudir al Tribunal Constitucional si se prohíben las lenguas cooficiales en el Congreso",
-      "link": "https://www.europapress.es/nacional/noticia-psoe-critica-alvarez-toledo-actuar-buena-marquesa-reducir-asignaciones-partidos-congreso-20261224091407.html",
-      "summary": "El secretario adjunto y diputado del PSOE por Sevilla, Alfonso Rodríguez Gómez de Celis, ha avanzado que desde su formación ya estudian recurrir al Tribunal Constitucional (TC) si finalmente el Congreso elimina la traducción simultánea de lenguas cooficiales mediante 'pinganillos' como pretende la nueva presidenta de la institución, Cayetana Álvarez de Toledo.",
-      "source_id": "europa-press",
-      "source_name": "Europa Press",
-      "category": "Actualidad",
-      "published": "2026-12-24T08:14:07+00:00",
-      "status": "propuesta"
-    },
-    {
       "id": "ae81b2daf724a733",
       "title": "Qué es la Cámara de los Lores y por qué el gobierno de Reino Unido quiere abolirla tras casi 7 siglos de historia",
       "link": "https://www.bbc.com/mundo/articles/cm4ggd4wll0go?at_medium=RSS&at_campaign=rss",
@@ -414,25 +447,14 @@
       "status": "propuesta"
     },
     {
-      "id": "fb67b6350e3e41a1",
-      "title": "Miguel Calleja: “Los agentes del CNI fueron asesinados por temor a que encontrasen a Sadam Husein”",
-      "link": "https://elpais.com/espana/2026-12-24/los-agentes-del-cni-fueron-asesinados-por-temor-a-que-encontrasen-a-sadam-husein.html",
-      "summary": "El coordinador de los espías abatidos en 2003 en Irak rememora la mayor tragedia del servicio secreto español",
-      "source_id": "elpais",
-      "source_name": "El País",
+      "id": "921cd11c63f1a33e",
+      "title": "Desvelan el secreto de la longevidad del intérprete",
+      "link": "https://www.20minutos.es/salud/nutricion/secreto-longevidad-clint-eastwood-brotes-alfalfa-yogur-exoticos_6233857_0.html",
+      "summary": "El actor y director presumía de la constancia que llevaba a apostar por la comida orgánica y el ejercicio físico.",
+      "source_id": "20minutos",
+      "source_name": "20minutos",
       "category": "General",
-      "published": "2026-12-24T04:30:01+00:00",
-      "status": "propuesta"
-    },
-    {
-      "id": "98b4b97c64303833",
-      "title": "“Vomitivo y asqueroso”, o sea, ‘En boca de todos’",
-      "link": "https://elpais.com/television/2026-12-24/vomitivo-y-asqueroso-o-sea-en-boca-de-todos.html",
-      "summary": "No puede sorprendernos que en un programa que pone alfombra roja a los que llaman a “cazar inmigrantes” un individuo cuente ufano que ha intentado asesinar a uno de esos inmigrantes",
-      "source_id": "elpais",
-      "source_name": "El País",
-      "category": "General",
-      "published": "2026-12-24T04:30:01+00:00",
+      "published": "2026-12-23T10:06:16+00:00",
       "status": "propuesta"
     },
     {
@@ -444,28 +466,6 @@
       "source_name": "Europa Press",
       "category": "Actualidad",
       "published": "2026-12-23T06:59:50+00:00",
-      "status": "propuesta"
-    },
-    {
-      "id": "369e2ef73a4d5fe4",
-      "title": "La inolvidable despedida a lo 'Love Actually': el 'shock' de Jorge Martín, las lágrimas de su hermano Álex...",
-      "link": "https://www.20minutos.es/deportes/deportes_motor/motogp/inolvidable-despedida-marc-marquez-love-actually-las-lagrimas-su-hermano-shock-jorge-martin_7066662_0.html",
-      "summary": "El piloto español pone fin a su carrera casi una semana después de coronarse como campeón del mundo por décima vez.",
-      "source_id": "20minutos",
-      "source_name": "20minutos",
-      "category": "General",
-      "published": "2026-11-27T14:15:45+00:00",
-      "status": "propuesta"
-    },
-    {
-      "id": "9ec330eea83f58d5",
-      "title": "Del shock y las lágrimas a una oleada de mensajes: el día que Marc Márquez sorprendió con su retirada",
-      "link": "https://www.20minutos.es/deportes/deportes_motor/motogp/retirada-marc-marquez-reacciones-ultima-hora-directo_7066610_6.html",
-      "summary": "El de Cervera comunicó su retirada este viernes antes de arrancar los entrenamientos libres en el GP Valencia.",
-      "source_id": "20minutos",
-      "source_name": "20minutos",
-      "category": "General",
-      "published": "2026-11-27T10:09:42+00:00",
       "status": "propuesta"
     }
   ]
