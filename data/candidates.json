@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T04:11:37.095802+00:00",
+  "generated_at": "2026-12-26T12:16:49.814076+00:00",
   "sources": [
     {
       "id": "bbc-mundo",
@@ -29,6 +29,314 @@
   ],
   "items": [
     {
+      "id": "dfb296adb362123b",
+      "title": "Al menos 17 muertos en Esmeraldas, Ecuador, tras lluvias intensas vinculadas a El Niño",
+      "link": "https://www.bbc.com/mundo/articles/c9622zv2yyd0o?at_medium=RSS&at_campaign=rss",
+      "summary": "Las lluvias torrenciales se han relacionado al fenómeno climático El Niño que, de acuerdo con los expertos, es el más fuerte desde que comenzaron los registros modernos.",
+      "source_id": "bbc-mundo",
+      "source_name": "BBC Mundo",
+      "category": "Internacional",
+      "published": "2026-12-26T12:06:51+00:00",
+      "status": "propuesta"
+    },
+    {
+      "id": "b464e1e11a4d7112",
+      "title": "Quiniela de Córdoba: resultado del sorteo de la Primera de hoy, sábado 26 de diciembre",
+      "link": "https://www.clarin.com/loterias-y-quinielas/quiniela-cordoba-resultado-sorteo-primera-hoy-sabado-26-diciembre_0_1QkiDEOHtE.html",
+      "summary": "Conocé los números ganadores, cuáles salieron hoy a la cabeza y todo lo que necesitás saber.",
+      "source_id": "clarin",
+      "source_name": "Clarín",
+      "category": "Actualidad",
+      "published": "2026-12-26T12:01:00+00:00",
+      "status": "propuesta"
+    },
+    {
+      "id": "893d1b536f6aa586",
+      "title": "Emprender a los 50: de la multinacional a la Puna salteña y los viñedos imposibles",
+      "link": "https://www.clarin.com/economia/emprender-50-multinacional-puna-saltena-vinedos-imposibles_0_ndzpD0z6Rm.html",
+      "summary": "Francisco Moreno Hueyo de dilatada trayectoria como CEO en varias corporaciones compró casi a ciegas unas 10.000 hectáreas en la precordillera. Sufrió inundaciones que varias veces destrozaron todo. La persistencia y una estrategia frente a la crisis que vive el negocio global del vino.",
+      "source_id": "clarin",
+      "source_name": "Clarín",
+      "category": "Actualidad",
+      "published": "2026-12-26T12:00:38+00:00",
+      "status": "propuesta"
+    },
+    {
+      "id": "42d35d8528d74626",
+      "title": "Javier Cámara, actor español de 59 años y Premio Ondas, sobre su padre: \"Era el mejor padre para todos, excepto para mí\"",
+      "link": "https://www.clarin.com/internacional/javier-camara-actor-espanol-59-anos-premio-ondas-padre-mejor-padre-excepto_0_Va6GTJmEg8.html",
+      "summary": "El actor español recordó las diferencias familiares que marcaron su adolescencia y su decisión de abandonar el campo. A los 59 años, explicó cómo aquella experiencia influyó en la educación de sus propios hijos.",
+      "source_id": "clarin",
+      "source_name": "Clarín",
+      "category": "Actualidad",
+      "published": "2026-12-26T11:34:38+00:00",
+      "status": "propuesta"
+    },
+    {
+      "id": "b449fdf46043578a",
+      "title": "Omar Khayyam, filósofo y poeta persa: \"La vida es un viaje, y el que viaja vive dos veces. Sé feliz por este momento. Este momento es tu vida\"",
+      "link": "https://www.clarin.com/internacional/omar-khayyam-filosofo-poeta-persa-vida-viaje-viaja-vive-veces-feliz-momento-momento-vida_0_xUSzSPifvy.html",
+      "summary": "El matemático, astrónomo y poeta persa es recordado por sus versos sobre el paso del tiempo, la incertidumbre y la fugacidad de la existencia. Una de las máximas que circulan en su nombre invita a valorar el presente, aunque su atribución no está confirmada por los especialistas.",
+      "source_id": "clarin",
+      "source_name": "Clarín",
+      "category": "Actualidad",
+      "published": "2026-12-26T11:30:38+00:00",
+      "status": "propuesta"
+    },
+    {
+      "id": "f1fa2979ada0f158",
+      "title": "Quiniela de la Provincia: resultado del sorteo de la Primera de hoy, sábado 26 de diciembre",
+      "link": "https://www.clarin.com/loterias-y-quinielas/quiniela-provincia-resultado-sorteo-primera-hoy-sabado-26-diciembre_0_aYEHWanNTH.html",
+      "summary": "Conocé qué números salieron hoy a la cabeza y todo lo que necesitás saber. A cruzar los dedos.",
+      "source_id": "clarin",
+      "source_name": "Clarín",
+      "category": "Actualidad",
+      "published": "2026-12-26T11:30:01+00:00",
+      "status": "propuesta"
+    },
+    {
+      "id": "4274e8ed4cd49485",
+      "title": "Milei, EN VIVO: un juez declaró inconstitucional la prohibición de incluir tasas municipales en las facturas de servicios",
+      "link": "https://www.clarin.com/politica/javier-milei-vivo-juez-federal-declaro-inconstitucional-resolucion-prohibe-incluir-tasas-municipales-facturas-servicios_0_VzPh3RrtCs.html",
+      "summary": "Al contrario de la postura del ministro Luis Caputo, el magistrado cordobés Miguel Vaca Narvaja consideró que la Nación no tiene facultades para decirle a una cooperativa sujeta a la jurisdicción provincial cómo debe facturar.",
+      "source_id": "clarin",
+      "source_name": "Clarín",
+      "category": "Actualidad",
+      "published": "2026-12-26T11:24:22+00:00",
+      "status": "propuesta"
+    },
+    {
+      "id": "afb714890295ac8b",
+      "title": "Compró una casa en Miami y una deuda municipal inesperada le impidió remodelarla o venderla",
+      "link": "https://www.clarin.com/estados-unidos/compro-casa-miami-deuda-municipal-inesperada-impidio-remodelarla-venderla_0_hZxxbjE3mr.html",
+      "summary": "Angelica Martinez compró su casa tras una búsqueda de título sin deudas registradas. Años después, la ciudad le atribuyó multas por obras que, según ella, ya estaban antes de la compra.",
+      "source_id": "clarin",
+      "source_name": "Clarín",
+      "category": "Actualidad",
+      "published": "2026-12-26T11:12:38+00:00",
+      "status": "propuesta"
+    },
+    {
+      "id": "f1f3a73177b13202",
+      "title": "Súper Niño en Argentina, EN VIVO: en medio de la inundación en el Litoral, hay alerta roja en otras dos provincias por lluvias",
+      "link": "https://www.clarin.com/sociedad/super-nino-argentina-vivo-medio-inundacion-litoral-alerta-roja-provincias-lluvias_0_8JMMHtnWXk.html",
+      "summary": "El último reporte del Servicio Meteorológico prevé fuertes precipitaciones en Tucumán y Santiago del Estero para las próximas horas. Cómo sigue la situación en Formosa y el avance del agua sobre las costas del río Paraná.",
+      "source_id": "clarin",
+      "source_name": "Clarín",
+      "category": "Actualidad",
+      "published": "2026-12-26T11:08:16+00:00",
+      "status": "propuesta"
+    },
+    {
+      "id": "e0cc7ac4979bc08f",
+      "title": "EH Bildu cree que es \"el enemigo a batir\" de PP y Vox y encara sin miedo la nueva etapa porque \"el muro acabará cayendo\"",
+      "link": "https://www.europapress.es/euskadi/noticia-eh-bildu-cree-enemigo-batir-pp-vox-encara-miedo-nueva-etapa-porque-muro-acabara-cayendo-20261226120202.html",
+      "summary": "El portavoz de EH Bildu en el Congreso de los Diputados, Oskar Matute, cree que la formación soberanista será \"el enemigo a batir\" para PP y Vox, lo que considera \"un honor\", y asegura que no afronta esta nueva etapa en el Estado \"con miedo\", sino desde \"la adversidad de saber que ahora es más difícil avanzar a la velocidad\" que querría. \"Nos costará más o menos, pero el muro acabará cayendo\", confía.",
+      "source_id": "europa-press",
+      "source_name": "Europa Press",
+      "category": "Actualidad",
+      "published": "2026-12-26T11:02:02+00:00",
+      "status": "propuesta"
+    },
+    {
+      "id": "36157e7d4435fc19",
+      "title": "La edad de jubilación alcanza los 67 años en 2027 y culmina la reforma de Zapatero, que partió de 65",
+      "link": "https://www.20minutos.es/lainformacion/economia-y-finanzas/edad-jubilacion-alcanza-los-67-anos-2027-culmina-reforma-zapatero-que-partio-los-65_7077854_0.html",
+      "summary": "La sobrecotización de las nóminas para la ‘hucha’ de las pensiones sube del 0,9% al 1%.",
+      "source_id": "20minutos",
+      "source_name": "20minutos",
+      "category": "General",
+      "published": "2026-12-26T10:43:30+00:00",
+      "status": "propuesta"
+    },
+    {
+      "id": "137591988894a9e9",
+      "title": "\"El hijo del oligarca\": la misteriosa muerte de un joven de 19 años que relata uno de los mejores libros de 2026",
+      "link": "https://www.bbc.com/mundo/articles/cq0llgpy6g00o?at_medium=RSS&at_campaign=rss",
+      "summary": "El fascinante libro del periodista y autor estadounidense Patrick Radden Keefe sobre la muerte verídica de Zac Brettler a los 19 años fue el éxito literario más aclamado del año.",
+      "source_id": "bbc-mundo",
+      "source_name": "BBC Mundo",
+      "category": "Internacional",
+      "published": "2026-12-26T10:25:37+00:00",
+      "status": "propuesta"
+    },
+    {
+      "id": "dc1a274d6bf647e2",
+      "title": "El Supremo critica recursos \"de mala fe\" que buscan \"negocio\" y no el interés del consumidor frente a cláusulas abusivas",
+      "link": "https://www.europapress.es/nacional/noticia-supremo-critica-recursos-mala-fe-buscan-negocio-no-interes-consumidor-frente-clausulas-abusivas-20261226104851.html",
+      "summary": "El Tribunal Supremo ha recriminado que se presenten recursos \"en masa\" en nombre de afectados por cláusulas bancarias abusivas para generar honorarios, desde una \"mala fe\" con la que no se defienden los intereses del consumidor para que por la vía judicial recupere dinero, sino que se busca hacer \"negocio\" a su costa.",
+      "source_id": "europa-press",
+      "source_name": "Europa Press",
+      "category": "Actualidad",
+      "published": "2026-12-26T09:48:51+00:00",
+      "status": "propuesta"
+    },
+    {
+      "id": "970d2bb879a95249",
+      "title": "Los pasajeros de un crucero captan un buque de guerra de EEUU frente a las costas de Cuba",
+      "link": "https://www.20minutos.es/internacional/los-pasajeros-un-crucero-captan-un-buque-guerra-eeuu-frente-las-costas-cuba_7077830_0.html",
+      "summary": "El avistamiento se produce en medio de un repunte de las tensiones entre La Habana y Washington.",
+      "source_id": "20minutos",
+      "source_name": "20minutos",
+      "category": "General",
+      "published": "2026-12-26T09:47:16+00:00",
+      "status": "propuesta"
+    },
+    {
+      "id": "47cd2eb25bf58d5f",
+      "title": "De “tomar Cuba” a decidir “en semanas” si lanzará un ataque militar: un año de amenazas de Trump a la isla",
+      "link": "https://elpais.com/america/2026-12-26/de-tomar-cuba-a-decidir-en-semanas-si-lanzara-un-ataque-militar-un-ano-de-amenazas-de-trump-a-la-isla.html",
+      "summary": "El presidente de Estados Unidos alimenta con su retórica la posibilidad de una intervención en medio de maniobras militares cerca del país, mientras aplica un cerco energético que agudiza la miseria en que vive la población",
+      "source_id": "elpais",
+      "source_name": "El País",
+      "category": "General",
+      "published": "2026-12-26T09:30:00+00:00",
+      "status": "propuesta"
+    },
+    {
+      "id": "d40563a5037ded63",
+      "title": "PP y Vox alargan los plazos para su pacto programático mientras Abascal mantiene la incógnita de si gobernará con Feijóo",
+      "link": "https://www.europapress.es/nacional/noticia-pp-vox-alargan-plazos-pacto-programatico-mientras-abascal-mantiene-incognita-si-gobernara-feijoo-20261226092951.html",
+      "summary": "Reconocen fricciones y altibajos en algunas cuestiones porque son partidos \"distintos\" pero se ven con capacidad de superarlos",
+      "source_id": "europa-press",
+      "source_name": "Europa Press",
+      "category": "Actualidad",
+      "published": "2026-12-26T08:29:51+00:00",
+      "status": "propuesta"
+    },
+    {
+      "id": "434da455ab711ab7",
+      "title": "Las buenas noticias a nivel internacional en un 2026 marcado por los conflictos y la caída de la ayuda humanitaria",
+      "link": "https://www.europapress.es/internacional/noticia-buenas-noticias-nivel-internacional-2026-marcado-conflictos-caida-ayuda-humanitaria-20261226090250.html",
+      "summary": "El año 2026 se acerca a su final tras doce meses marcados por el aumento de los conflictos, alcanzando un año más su máximo desde la Segunda Guerra Mundial, y la continuada bajada de los niveles de ayuda internacional al desarrollo, en un contexto de crecientes necesidades que está acentuando una hiperpriorización ya muy marcada durante el último lustro.",
+      "source_id": "europa-press",
+      "source_name": "Europa Press",
+      "category": "Actualidad",
+      "published": "2026-12-26T08:02:50+00:00",
+      "status": "propuesta"
+    },
+    {
+      "id": "8ce12ca449840339",
+      "title": "La oleada de ciberataques no cesa en España: Iberia e Ikea, últimas víctimas en plena Navidad",
+      "link": "https://www.20minutos.es/tecnologia/actualidad/oleada-ciberataques-no-cesa-espana-iberia-ikea-ultimas-victimas-plena-navidad_7077818_0.html",
+      "summary": "Los incidentes habrían comprometido datos personales de sus clientes.",
+      "source_id": "20minutos",
+      "source_name": "20minutos",
+      "category": "General",
+      "published": "2026-12-26T07:59:26+00:00",
+      "status": "propuesta"
+    },
+    {
+      "id": "0945cc32c0320a2c",
+      "title": "Vox culmina su 'salto' electoral al pasar del vacío institucional... a cuatro 'vices' autonómicos y un posible gobierno con Feijóo",
+      "link": "https://www.20minutos.es/nacional/vox-culmina-2026-su-salto-electoral-pasar-vacio-institucional-cuatro-vices-autonomicos-un-posible-gobierno-con-feijoo_7076317_0.html",
+      "summary": "Los de Abascal han vuelto a tres de los Gobiernos autonómicos en los que rompieron con el PP en 2024 y se han estrenado en el de Andalucía ondeando con más fuerza sus banderas de la prioridad nacional, la desregulación y la remigración.",
+      "source_id": "20minutos",
+      "source_name": "20minutos",
+      "category": "General",
+      "published": "2026-12-26T06:41:02+00:00",
+      "status": "propuesta"
+    },
+    {
+      "id": "4928ed792b2a7c8a",
+      "title": "6 factores que explican el sorpresivo y espectacular colapso de la Unión Soviética hace 35 años (y su impacto hasta nuestros días)",
+      "link": "https://www.bbc.com/mundo/articles/c65y178j7zx5o?at_medium=RSS&at_campaign=rss",
+      "summary": "La Unión de Repúblicas Socialistas Soviéticas (URSS) era un enorme y poderoso Estado integrado por 15 repúblicas, que llegó a tener una enorme influencia política, económica y tecnológica. ¿Cómo se explica su disolución tan rápida e inesperada, que se oficializó en la Navidad de 1991?",
+      "source_id": "bbc-mundo",
+      "source_name": "BBC Mundo",
+      "category": "Internacional",
+      "published": "2026-12-26T04:59:27+00:00",
+      "status": "propuesta"
+    },
+    {
+      "id": "aeadd88820aa178b",
+      "title": "La Audiencia Nacional avala las cartas de perdón de los presos de ETA como prueba de reinserción",
+      "link": "https://elpais.com/espana/2026-12-26/la-audiencia-nacional-avala-las-cartas-de-perdon-de-los-presos-de-eta-como-prueba-de-reinsercion.html",
+      "summary": "Un tribunal confirma la libertad condicional de la etarra Ana Belén Egues tras descartar que sus misivas buscaran solo beneficios penitenciarios",
+      "source_id": "elpais",
+      "source_name": "El País",
+      "category": "General",
+      "published": "2026-12-26T04:30:01+00:00",
+      "status": "propuesta"
+    },
+    {
+      "id": "0893c5acc2cbf784",
+      "title": "EH Bildu aprovecha el éxito electoral para tratar de liderar la batalla contra PP y Vox",
+      "link": "https://elpais.com/espana/2026-12-26/eh-bildu-aprovecha-el-exito-electoral-para-tratar-de-liderar-la-batalla-contra-pp-y-vox.html",
+      "summary": "La reunión de las fuerzas soberanistas el 10 de enero en Gernika será más simbólica que operativa",
+      "source_id": "elpais",
+      "source_name": "El País",
+      "category": "General",
+      "published": "2026-12-26T04:30:01+00:00",
+      "status": "propuesta"
+    },
+    {
+      "id": "996c560cf7c0f596",
+      "title": "Adelante Andalucía se estrena en el Congreso: recoger actas, pillar sitio, dejar huella",
+      "link": "https://elpais.com/espana/2026-12-26/adelante-andalucia-se-estrena-en-el-congreso-recoger-actas-pillar-sitio-dejar-huella.html",
+      "summary": "Los cuatro diputados del único partido nuevo en el Parlamento viven una intensa primera semana: “Esto es una yincana”",
+      "source_id": "elpais",
+      "source_name": "El País",
+      "category": "General",
+      "published": "2026-12-26T04:30:01+00:00",
+      "status": "propuesta"
+    },
+    {
+      "id": "3612133f97b84a31",
+      "title": "Fin de fiesta: por qué los jóvenes ya no salen de madrugada",
+      "link": "https://elpais.com/actualidad/newsletter-kiko-llaneras/2026-12-26/fin-de-fiesta-por-que-los-jovenes-ya-no-salen-de-madrugada.html",
+      "summary": "El porcentaje de jóvenes que están “de ocio fuera de casa” un sábado a la una de la mañana se ha desplomado: era del 48% en 2003 y ahora es del 17%",
+      "source_id": "elpais",
+      "source_name": "El País",
+      "category": "General",
+      "published": "2026-12-26T04:30:01+00:00",
+      "status": "propuesta"
+    },
+    {
+      "id": "bc83037a996b82f2",
+      "title": "Diario de dos hermanos republicanos escondidos 23 años en su casa de Jaén: “Las telarañas me transmiten tranquilidad”",
+      "link": "https://elpais.com/espana/andalucia/2026-12-26/diario-de-dos-hermanos-republicanos-escondidos-23-anos-en-su-casa-de-jaen-las-telaranas-me-transmiten-tranquilidad.html",
+      "summary": "Un libro rescata la historia de dos hermanos que estuvieron ocultos en un zulo bajo el tejado de su vivienda en Bailén desde 1939 hasta la amnistía de 1962",
+      "source_id": "elpais",
+      "source_name": "El País",
+      "category": "General",
+      "published": "2026-12-26T04:30:01+00:00",
+      "status": "propuesta"
+    },
+    {
+      "id": "a4191afee7ee5ef1",
+      "title": "El nuevo canon del Reina Sofía: 40 obras para los 40 años del museo",
+      "link": "https://elpais.com/babelia/2026-12-26/el-nuevo-canon-del-reina-sofia-40-obras-para-los-40-anos-del-museo.html",
+      "summary": "Del ‘Guernica’ a Nan Goldin, artistas, cineastas, comisarios e historiadores del arte nacidos después de su inauguración escogen sus obras favoritas de la colección del museo, que este año ha celebrado su 40º aniversario. El resultado es una selección iconoclasta y paritaria, con ausencias sorprendentes y nombres inesperados, que refleja el cambio generacional en la forma de mirar el arte",
+      "source_id": "elpais",
+      "source_name": "El País",
+      "category": "General",
+      "published": "2026-12-26T04:30:00+00:00",
+      "status": "propuesta"
+    },
+    {
+      "id": "0e3a99b7657f102a",
+      "title": "Así es el BNPL, la práctica habitual navideña que genera una falsa sensación de solvencia: \"Crea microdeudas invisibles\"",
+      "link": "https://www.20minutos.es/lainformacion/economia-y-finanzas/asi-es-bnpl-practica-habitual-navidena-que-genera-una-falsa-sensacion-solvencia-crea-microdeudas-invisibles_7073154_0.html",
+      "summary": "El comercio electrónico y las carteras digitales han reducido a segundos la distancia entre el deseo de compra y la transacción",
+      "source_id": "20minutos",
+      "source_name": "20minutos",
+      "category": "General",
+      "published": "2026-12-26T04:00:00+00:00",
+      "status": "propuesta"
+    },
+    {
+      "id": "42c5091003411756",
+      "title": "Los pasajeros de un crucero avistan un buque de guerra de Estados Unidos frente a la costa de Cuba",
+      "link": "https://elpais.com/us/2026-12-26/los-pasajeros-de-un-crucero-avistan-un-buque-de-guerra-de-estados-unidos-frente-a-la-costa-de-cuba.html",
+      "summary": "Un vídeo verificado por Reuters muestra el barco a 12 kilómetros de Playa Covarrubias, al este de la isla, en medio de una creciente tensión entre Washington y La Habana",
+      "source_id": "elpais",
+      "source_name": "El País",
+      "category": "General",
+      "published": "2026-12-26T03:43:53+00:00",
+      "status": "propuesta"
+    },
+    {
       "id": "4d0caebbd8cdf082",
       "title": "China advierte de un caos económico mundial por la ley estadounidense sobre chips",
       "link": "https://www.bbc.com/mundo/articles/cqd00edzlkgdo?at_medium=RSS&at_campaign=rss",
@@ -40,94 +348,6 @@
       "status": "propuesta"
     },
     {
-      "id": "3c088734a4396ce4",
-      "title": "Las normas de calidad no son patrimonio sólo de las empresas grandes y le abren puertas a las pymes",
-      "link": "https://www.clarin.com/economia/normas-calidad-patrimonio-solo-empresas-grandes-abren-puertas-pymes_0_t9DMRJxOJN.html",
-      "summary": "Son esencialmente acuerdos sobre buenas prácticas y requisitos compartidos. Y ofrecen un lenguaje común entre empresas que no se conocen: un comprador de otro país puede no estar familiarizado con la trayectoria de un proveedor argentino, pero sí reconocer los requisitos internacionales con los que organiza sus procesos.",
-      "source_id": "clarin",
-      "source_name": "Clarín",
-      "category": "Actualidad",
-      "published": "2026-12-26T02:18:43+00:00",
-      "status": "propuesta"
-    },
-    {
-      "id": "24885d0dce2cdaa7",
-      "title": "Adiós al ICE: la familia de un hombre herido en un operativo en San Antonio lleva el caso a la Justicia federal",
-      "link": "https://www.clarin.com/estados-unidos/adios-ice-familia-hombre-herido-operativo-san-antonio-lleva-caso-justicia-federal_0_CSLRrii3ZK.html",
-      "summary": "Demanda al Departamento de Seguridad Nacional por una presunta violación de sus derechos constitucionales. Además, sostiene que un agente incumplió las normas sobre uso de cámaras corporales.",
-      "source_id": "clarin",
-      "source_name": "Clarín",
-      "category": "Actualidad",
-      "published": "2026-12-26T02:10:29+00:00",
-      "status": "propuesta"
-    },
-    {
-      "id": "29b4d911bc506c33",
-      "title": "El Gobierno, sus inconsistencias y su dificultad para alinear a los aliados",
-      "link": "https://www.clarin.com/economia/gobierno-inconsistencias-dificultad-alinear-aliados_0_RpaVkfnLpw.html",
-      "summary": "El fracaso para tratar en el Congreso el acuerdo con Estados Unidos mostró que el oficialismo fue abandonado por sus socios PRO y UCR. Y que vio resentida su capacidad de alinear gobernadores, que dudan de los efectos del nuevo tratado.",
-      "source_id": "clarin",
-      "source_name": "Clarín",
-      "category": "Actualidad",
-      "published": "2026-12-26T01:37:08+00:00",
-      "status": "propuesta"
-    },
-    {
-      "id": "3af88b8d421a9945",
-      "title": "Rusia lanzó un ataque con misiles sobre Kiev tras la tregua de Navidad",
-      "link": "https://www.clarin.com/mundo/rusia-lanzo-ataque-misiles-kiev-tregua-navidad_0_f9c4WQ6lCL.html",
-      "summary": "Las primeras explosiones se escucharon en la capital ucraniana cinco minutos después de la medianoche. Hubo una segunda ronda ofensiva de Moscú. Un edificio residencial de cinco pisos fue afectado.",
-      "source_id": "clarin",
-      "source_name": "Clarín",
-      "category": "Actualidad",
-      "published": "2026-12-26T01:36:02+00:00",
-      "status": "propuesta"
-    },
-    {
-      "id": "1c7b8fd5667901b1",
-      "title": "Plantó un jardín en el patio delantero de su casa como un hobby y terminó creando una comunidad",
-      "link": "https://www.clarin.com/estados-unidos/planto-jardin-patio-delantero-casa-hobby-termino-creando-comunidad_0_vX02690diS.html",
-      "summary": "Kristen Freeland quería disfrutar de más flores frente a su ventana. Las conversaciones con sus vecinos la llevaron a fundar una organización comunitaria en Grand Rapids, Michigan.",
-      "source_id": "clarin",
-      "source_name": "Clarín",
-      "category": "Actualidad",
-      "published": "2026-12-26T01:18:29+00:00",
-      "status": "propuesta"
-    },
-    {
-      "id": "99b031fd9d307ff6",
-      "title": "Horóscopo Capricornio de hoy, 26 de diciembre de 2026: las predicciones para la salud, el amor y el dinero",
-      "link": "https://www.clarin.com/astrologia/horoscopo-capricornio-hoy-26-diciembre-2026-predicciones-salud-amor-dinero_0_1mBmj4hMWl.html",
-      "summary": "Enterate qué dice el horóscopo de hoy para los nacidos entre el 23 de diciembre y el 20 de enero en este día de la semana.",
-      "source_id": "clarin",
-      "source_name": "Clarín",
-      "category": "Actualidad",
-      "published": "2026-12-26T01:00:07+00:00",
-      "status": "propuesta"
-    },
-    {
-      "id": "e71265da93febfb2",
-      "title": "Horóscopo Acuario de hoy, 26 de diciembre de 2026: las predicciones para la salud, el amor y el dinero",
-      "link": "https://www.clarin.com/astrologia/horoscopo-acuario-hoy-26-diciembre-2026-predicciones-salud-amor-dinero_0_fKJszPLuFQ.html",
-      "summary": "Enterate qué dice el horóscopo de hoy para los nacidos entre el 21 de enero y el 19 de febrero en este día de la semana.",
-      "source_id": "clarin",
-      "source_name": "Clarín",
-      "category": "Actualidad",
-      "published": "2026-12-26T01:00:07+00:00",
-      "status": "propuesta"
-    },
-    {
-      "id": "0b85e1e1e523477f",
-      "title": "Horóscopo Piscis de hoy, 26 de diciembre de 2026: las predicciones para la salud, el amor y el dinero",
-      "link": "https://www.clarin.com/astrologia/horoscopo-piscis-hoy-26-diciembre-2026-predicciones-salud-amor-dinero_0_a2FB9r5iSh.html",
-      "summary": "Enterate qué dice el horóscopo de hoy para los nacidos entre el 20 de febrero y el 20 de marzo en este día de la semana.",
-      "source_id": "clarin",
-      "source_name": "Clarín",
-      "category": "Actualidad",
-      "published": "2026-12-26T01:00:07+00:00",
-      "status": "propuesta"
-    },
-    {
       "id": "9b3c1a6c4727060f",
       "title": "Cómo el Imperio romano logró convertir una fiesta pagana en la Navidad",
       "link": "https://www.bbc.com/mundo/watch/cm1dd3evvpx4o?at_medium=RSS&at_campaign=rss",
@@ -136,61 +356,6 @@
       "source_name": "BBC Mundo",
       "category": "Internacional",
       "published": "2026-12-26T00:01:10+00:00",
-      "status": "propuesta"
-    },
-    {
-      "id": "8839c2acdb655fe9",
-      "title": "La historia sobre un acto de bondad que se hizo viral la Navidad pasada (y cómo siguieron sus vidas)",
-      "link": "https://www.bbc.com/mundo/articles/cmy99qd3jznxo?at_medium=RSS&at_campaign=rss",
-      "summary": "Rob y Dianne Parsons invitaron a un hombre a su casa y vivió con ellos durante 45 años.",
-      "source_id": "bbc-mundo",
-      "source_name": "BBC Mundo",
-      "category": "Internacional",
-      "published": "2026-12-25T22:28:14+00:00",
-      "status": "propuesta"
-    },
-    {
-      "id": "4864b9b3cc7b7c50",
-      "title": "Por qué el fenómeno de El Niño se llama así (incluso en inglés) y cuál es su vínculo con la Navidad",
-      "link": "https://www.bbc.com/mundo/articles/c6d00gelp2myo?at_medium=RSS&at_campaign=rss",
-      "summary": "Los cambios observados a finales de año por los pescadores peruanos los llevaron a relacionar dichas alteraciones con el nacimiento del niño Jesús.",
-      "source_id": "bbc-mundo",
-      "source_name": "BBC Mundo",
-      "category": "Internacional",
-      "published": "2026-12-25T16:30:43+00:00",
-      "status": "propuesta"
-    },
-    {
-      "id": "61a45c1b1abe7c4a",
-      "title": "Nuevo 'hackeo', esta vez en Iberia: atacado su sistema de equipajes perdidos",
-      "link": "https://www.20minutos.es/tecnologia/iberia-alerta-sus-clientes-un-ciberataque-su-sistema-equipajes-perdidos_7077748_0.html",
-      "summary": "La compañía ha confirmado que el incidente de seguridad \"no ha sido masivo\" y que el número de clientes afectados ha sido \"muy limitado\", sin comprometer datos bancarios ni accesos a cuentas.",
-      "source_id": "20minutos",
-      "source_name": "20minutos",
-      "category": "General",
-      "published": "2026-12-25T15:09:36+00:00",
-      "status": "propuesta"
-    },
-    {
-      "id": "dea97e9a9cbd73a8",
-      "title": "Las infecciones respiratorias suben en España, con aumentos también en gripe y VRS",
-      "link": "https://www.infosalus.com/actualidad/noticia-infecciones-respiratorias-suben-espana-aumentos-tambien-gripe-vrs-20261225160040.html",
-      "summary": "La tasa de infecciones respiratorias agudas (IRAs) ha subido en España al situarse en 677,4 casos por 100.000 habitantes entre el 14 y el 20 de diciembre, de igual modo que ha crecido la positividad de la gripe y la del virus respiratorio sincitial (VRS).",
-      "source_id": "europa-press",
-      "source_name": "Europa Press",
-      "category": "Actualidad",
-      "published": "2026-12-25T15:00:40+00:00",
-      "status": "propuesta"
-    },
-    {
-      "id": "0048f86ff605fbad",
-      "title": "El PP y el PSOE cierran filas con el discurso del Rey",
-      "link": "https://elpais.com/espana/2026-12-25/feijoo-y-sus-barones-cierran-filas-con-el-discurso-del-rey.html",
-      "summary": "Los socialistas se adhieren a las “reflexiones bienintencionadas” de Felipe VI, pero recuerdan también a los migrantes fallecidos “intentando llegar a nuestras costas” y a las víctimas de la violencia de género. Las izquierdas cargan contra la “falsa equidistancia” del monarca",
-      "source_id": "elpais",
-      "source_name": "El País",
-      "category": "General",
-      "published": "2026-12-25T14:37:56+00:00",
       "status": "propuesta"
     },
     {
@@ -216,17 +381,6 @@
       "status": "propuesta"
     },
     {
-      "id": "e43b9ba9a6d26e04",
-      "title": "León XIV denuncia las violaciones del derecho humanitario y el sufrimiento de los niños en Ucrania, Gaza y Sudán",
-      "link": "https://elpais.com/internacional/2026-12-25/leon-xiv-denuncia-las-violaciones-del-derecho-humanitario-y-el-sufrimiento-de-los-ninos-en-ucrania-gaza-y-sudan.html",
-      "summary": "El Papa llama a “despertar” de las conciencias en su mensaje de Navidad y reivindica “el poder del derecho y no el derecho de la fuerza”",
-      "source_id": "elpais",
-      "source_name": "El País",
-      "category": "General",
-      "published": "2026-12-25T11:52:04+00:00",
-      "status": "propuesta"
-    },
-    {
       "id": "b82954943593ac48",
       "title": "El Papa llama al \"despertar de las conciencias\" ante la \"oscuridad\" de \"tragedias\" como las guerras de Ucrania y Gaza",
       "link": "https://www.europapress.es/sociedad/noticia-papa-llama-despertar-conciencias-oscuridad-tragedias-guerras-ucrania-gaza-20261225124826.html",
@@ -235,17 +389,6 @@
       "source_name": "Europa Press",
       "category": "Actualidad",
       "published": "2026-12-25T11:48:26+00:00",
-      "status": "propuesta"
-    },
-    {
-      "id": "4025b55c3cbab7c0",
-      "title": "Finlandia identifica la incursión del 23 de diciembre como un posible misil crucero ruso Kh-101",
-      "link": "https://www.europapress.es/internacional/noticia-finlandia-identifica-incursion-23-diciembre-posible-misil-crucero-ruso-kh-101-20261225124719.html",
-      "summary": "El presidente finlandés no percibe un acto deliberado pero lamenta otro peligro más derivado de \"la guerra ilegal\" de Rusia en Ucrania",
-      "source_id": "europa-press",
-      "source_name": "Europa Press",
-      "category": "Actualidad",
-      "published": "2026-12-25T11:47:19+00:00",
       "status": "propuesta"
     },
     {
@@ -282,14 +425,14 @@
       "status": "propuesta"
     },
     {
-      "id": "0fd398f6f9e221db",
-      "title": "El guiño de Felipe VI al Mundial de España en su discurso de Navidad: \"Podemos llegar a todas las finales… y podemos ganarlas\"",
-      "link": "https://www.20minutos.es/deportes/futbol/guino-felipe-vi-mundial-espana-su-discurso-navidad-podemos-llegar-todas-las-finales-podemos-ganarlas_7077696_0.html",
-      "summary": "El rey se acordó de la selección española campeona del mundo para mandar un mensaje de unidad.",
+      "id": "fc515de4537b1056",
+      "title": "Un terremoto de magnitud 2,6 sacude el Golfo de Cádiz tres días después del seísmo de Granada",
+      "link": "https://www.20minutos.es/andalucia/registrado-este-viernes-un-terremoto-magnitud-2-6-golfo-cadiz-tres-dias-despues-seismo-granada_7077701_0.html",
+      "summary": "El movimiento sísmico se ha producido a las 05.45 horas con una profundidad de 26 kilómetros y una réplica a las 6.55 horas.",
       "source_id": "20minutos",
       "source_name": "20minutos",
       "category": "General",
-      "published": "2026-12-25T10:44:35+00:00",
+      "published": "2026-12-25T11:01:49+00:00",
       "status": "propuesta"
     },
     {
@@ -304,157 +447,14 @@
       "status": "propuesta"
     },
     {
-      "id": "031c47e5576cff27",
-      "title": "Un detenido y un herido tras un tiroteo a causa de una pelea multitudinaria en Padre Pío-Palmete, en Sevilla capital",
-      "link": "https://www.europapress.es/andalucia/sevilla-00357/noticia-detenido-herido-tiroteo-causa-pelea-multitudinaria-padre-pio-palmete-sevilla-capital-20261225110155.html",
-      "summary": "La Policía Nacional ha detenido a una persona durante la madrugada de Navidad, 25 de diciembre, tras protagonizar un tiroteo a causa de una pelea multitudinaria en la barriada sevillana de Padre Pío-Palmete y que se ha saldado con un herido.",
-      "source_id": "europa-press",
-      "source_name": "Europa Press",
-      "category": "Actualidad",
-      "published": "2026-12-25T10:01:55+00:00",
-      "status": "propuesta"
-    },
-    {
-      "id": "c707bc0ff127f894",
-      "title": "Ucrania y Rusia se acusan mutuamente de romper el alto el fuego navideño en cientos de ocasiones",
-      "link": "https://www.europapress.es/internacional/noticia-ucrania-rusia-acusan-mutuamente-romper-alto-fuego-navideno-cientos-ocasiones-20261225102811.html",
-      "summary": "Rusia y Ucrania se han acusado este viernes de romper el alto el fuego de Nochebuena, el primero de los tres ceses de hostilidades acordados estas Navidades, en centenares de ocasiones a lo largo especialmente de esta pasada noche.",
-      "source_id": "europa-press",
-      "source_name": "Europa Press",
-      "category": "Actualidad",
-      "published": "2026-12-25T09:28:11+00:00",
-      "status": "propuesta"
-    },
-    {
-      "id": "bb51ca2378e132cb",
-      "title": "Sangría en Nochebuena: Las plataformas confirman 16 series canceladas en una sola noche",
-      "link": "https://elpais.com/television/series/2026-12-25/las-plataformas-confirman-16-series-canceladas-en-una-sola-noche.html",
-      "summary": "Apple TV, Netflix o Amazon Prime Video resuelven el futuro de varias producciones cuyo destino no era muy halagüeño y que ahora quedarán a medias",
-      "source_id": "elpais",
-      "source_name": "El País",
-      "category": "General",
-      "published": "2026-12-25T09:10:58+00:00",
-      "status": "propuesta"
-    },
-    {
       "id": "e90713ce022692be",
-      "title": "El PP califica de \"reconfortante\" el discurso de Navidad del Rey mientras Frente Amplio felicita a \"Steven Spielberg por la dirección\"",
+      "title": "Del elogio del PP y PSOE a la crítica de la izquierda: las reacciones políticas del discurso de Navidad del rey Felipe VI",
       "link": "https://www.20minutos.es/nacional/elogio-pp-critica-izquierda-las-reacciones-politicas-discurso-navidad-rey-felipe-vi_7077678_0.html",
       "summary": "El discurso del monarca se produce a tan solo tres días de las consultas con los partidos políticos de cara a la eventual investidura del líder del PP, Alberto Núñez Feijóo, como nuevo presidente del Gobierno.",
       "source_id": "20minutos",
       "source_name": "20minutos",
       "category": "General",
       "published": "2026-12-25T08:15:57+00:00",
-      "status": "propuesta"
-    },
-    {
-      "id": "cb77dde1937ad687",
-      "title": "La izquierda despide el año del naufragio: desaparición de Podemos del Congreso y golpe a Frente Amplio",
-      "link": "https://www.20minutos.es/nacional/izquierda-despide-ano-su-naufragio-desaparicion-podemos-congreso-golpe-los-soberanistas-frente-amplio_7074751_0.html",
-      "summary": "Esta legislatura, los 10 diputados de Frente Amplio aspiran a entenderse con las formaciones territoriales de izquierdas de manera \"leal y fiable\" mientras que Podemos celebrará en marzo una asamblea para su reestructuración.",
-      "source_id": "20minutos",
-      "source_name": "20minutos",
-      "category": "General",
-      "published": "2026-12-25T07:20:32+00:00",
-      "status": "propuesta"
-    },
-    {
-      "id": "14d405f7e333ab83",
-      "title": "Taybeh, el último pueblo enteramente cristiano de Cisjordania que vive bajo los ataques de colonos judíos",
-      "link": "https://www.bbc.com/mundo/articles/c6jeqjzv0k2no?at_medium=RSS&at_campaign=rss",
-      "summary": "\"Queremos permanecer en nuestra tierra y practicar nuestra fe sin miedo\", dice a BBC Mundo el sacerdote Bashar Fawadleh desde Taybeh, el pueblo en el que, según expertos bíblicos, se refugió Jesús con sus discípulos.",
-      "source_id": "bbc-mundo",
-      "source_name": "BBC Mundo",
-      "category": "Internacional",
-      "published": "2026-12-25T04:58:43+00:00",
-      "status": "propuesta"
-    },
-    {
-      "id": "0064e46041612dd6",
-      "title": "Nuevo jarro de agua fría para los profesores en huelga de Madrid: Ayuso les obliga a poner las notas antes del 12 de enero",
-      "link": "https://elpais.com/espana/madrid/2026-12-25/nuevo-jarro-de-agua-fria-para-los-profesores-en-huelga-de-madrid-ayuso-les-obliga-a-poner-las-notas-antes-del-12-de-enero.html",
-      "summary": "Un nuevo requerimiento, al que ha tenido acceso EL PAÍS, llegó a los centros educativos el martes para que sus profesores, sobre todo de Segundo de Bachillerato, evalúen a sus alumnos: “Es obligarme a trabajar”",
-      "source_id": "elpais",
-      "source_name": "El País",
-      "category": "General",
-      "published": "2026-12-25T04:30:01+00:00",
-      "status": "propuesta"
-    },
-    {
-      "id": "1f69b6f6c0953f06",
-      "title": "Así funcionan las jerarquías invisibles dentro de los grupos de amigos",
-      "link": "https://elpais.com/estilo-de-vida/2026-12-25/asi-funcionan-las-jerarquias-invisibles-dentro-de-los-grupos-de-amigos.html",
-      "summary": "Compañeros, pero no iguales: están los que aglutinan, los emocionalmente dependientes, los que proponen o los que aportan mayor capital social. No todos ocupamos el mismo lugar dentro de estas estructuras informales",
-      "source_id": "elpais",
-      "source_name": "El País",
-      "category": "General",
-      "published": "2026-12-25T04:30:00+00:00",
-      "status": "propuesta"
-    },
-    {
-      "id": "81eca78f96942c90",
-      "title": "El Rey nos pide pasar página… Hagámosle caso",
-      "link": "https://www.20minutos.es/nacional/rey-nos-pide-pasar-pagina-hagamosle-caso_7077663_3.html",
-      "summary": "Felipe VI ha llamado a los españoles a cuidar la convivencia e ir \"todos a una\" para no dejar a los jóvenes \"un país enfadado y dividido\" en su tradicional discurso de Nochebuena.",
-      "source_id": "20minutos",
-      "source_name": "20minutos",
-      "category": "General",
-      "published": "2026-12-24T20:28:01+00:00",
-      "status": "propuesta"
-    },
-    {
-      "id": "2e798be27d602ef1",
-      "title": "Espíritu de equipo",
-      "link": "https://elpais.com/opinion/2026-12-24/espiritu-de-equipo.html",
-      "summary": "Felipe VI alerta del peligro de que los jóvenes hereden un “país enfadado y dividido” y llama a la unidad para vencer los desafíos",
-      "source_id": "elpais",
-      "source_name": "El País",
-      "category": "General",
-      "published": "2026-12-24T20:22:26+00:00",
-      "status": "propuesta"
-    },
-    {
-      "id": "24e0f5822b7274dc",
-      "title": "Felipe VI llama a los españoles a cuidar la convivencia e ir \"todos a una\" para no dejar a los jóvenes \"un país enfadado y dividido\"",
-      "link": "https://www.20minutos.es/nacional/rey-llama-los-espanoles-cuidar-convivencia-ir-todos-una-para-no-dejar-los-jovenes-un-pais-enfadado-dividido_7077582_0.html",
-      "summary": "El monarca recuerda a las víctimas de Adamuz y Urda, a los ciudadanos de Ceuta y pide abordar la crisis de precios, de la vivienda y conservar los servicios públicos. Aboga por la integración y la protección de derechos de los inmigrantes sin dejar de escuchar el \"sentir de la ciudadanía\".",
-      "source_id": "20minutos",
-      "source_name": "20minutos",
-      "category": "General",
-      "published": "2026-12-24T20:11:22+00:00",
-      "status": "propuesta"
-    },
-    {
-      "id": "e170d11fa2b90dac",
-      "title": "Las diez frases clave del discurso de Navidad de Felipe VI",
-      "link": "https://www.20minutos.es/nacional/las-diez-frases-clave-discurso-navidad-felipe-vi_7077566_0.html",
-      "summary": "El Rey recuerda a los accidentes de Adamuz y Urda, así como la crisis de Ceuta y los incendios forestales, a la par que pide que en la nueva legislatura prevalezcan \"el respeto y la concordia\".",
-      "source_id": "20minutos",
-      "source_name": "20minutos",
-      "category": "General",
-      "published": "2026-12-24T20:11:19+00:00",
-      "status": "propuesta"
-    },
-    {
-      "id": "e92447b9bbeb9ee8",
-      "title": "De pie, en movimiento y en una sala cargada de historia: la apuesta de La Zarzuela para renovarse",
-      "link": "https://elpais.com/espana/2026-12-24/de-pie-en-movimiento-y-en-una-sala-cargada-de-historia-la-apuesta-de-la-zarzuela-para-renovarse.html",
-      "summary": "La Casa del Rey elige diferentes planos para dinamizar un tradicional mensaje y conectar con las generaciones más jóvenes",
-      "source_id": "elpais",
-      "source_name": "El País",
-      "category": "General",
-      "published": "2026-12-24T20:10:56+00:00",
-      "status": "propuesta"
-    },
-    {
-      "id": "72be77fc77656cc9",
-      "title": "El Rey insta en su mensaje de Navidad a superar el clima de división en la nueva etapa política",
-      "link": "https://elpais.com/espana/2026-12-24/el-rey-insta-en-su-mensaje-de-navidad-a-superar-el-clima-de-division-en-la-nueva-etapa-politica.html",
-      "summary": "Felipe VI pide un debate migratorio “con profundidad y sosiego” y “respeto y concordia” en la legislatura que acaba de arrancar",
-      "source_id": "elpais",
-      "source_name": "El País",
-      "category": "General",
-      "published": "2026-12-24T20:10:19+00:00",
       "status": "propuesta"
     },
     {
