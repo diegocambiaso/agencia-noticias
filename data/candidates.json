@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T12:31:26.305061+00:00",
+  "generated_at": "2026-12-27T21:48:29.700710+00:00",
   "sources": [
     {
       "id": "bbc-mundo",
@@ -29,36 +29,223 @@
   ],
   "items": [
     {
-      "id": "e3cdc41fdaa05ee0",
-      "title": "Javier Milei y sus medidas, EN VIVO: Karina Milei y una comitiva oficial evalúan el impacto de El Niño en Corrientes",
-      "link": "https://www.clarin.com/politica/javier-milei-medidas-vivo-karina-milei-comitiva-oficial-evaluan-impacto-nino-corrientes_0_e7vpk1iVOZ.html",
-      "summary": "La secretaria de la Presidente visita junto a Diego Santilli y los ministros Monteoliva y Presti a las zonas inundadas en medio del fenómeno climático que afecta a toda la región. Todas las novedades del Gobierno, minuto a minuto.",
-      "source_id": "clarin",
-      "source_name": "Clarín",
-      "category": "Actualidad",
-      "published": "2026-12-27T12:05:54+00:00",
+      "id": "5e3048663fe03b7a",
+      "title": "Díaz-Canel dice que no teme a una guerra, mientras Trump habla sobre “la oportunidad de liberar a Cuba”",
+      "link": "https://elpais.com/us/2026-12-27/diaz-canel-ante-la-escalada-de-tension-con-ee-uu-no-queremos-la-guerra-pero-no-la-tememos.html",
+      "summary": "El presidente cubano reiteró que defenderán su soberanía, mientras Washington realiza maniobras cerca de la costa cubana que han agudizado las expectativas de una acción militar",
+      "source_id": "elpais",
+      "source_name": "El País",
+      "category": "General",
+      "published": "2026-12-27T21:21:53+00:00",
       "status": "propuesta"
     },
     {
-      "id": "51babe8f71e23114",
-      "title": "Muere la pianista Rosa Capilla tras ser asaltada en plena calle el día de Navidad en Vilassar de Mar",
-      "link": "https://www.20minutos.es/cataluna/barcelona/muere-pianista-rosa-capilla-93-anos-tras-ser-asaltada-plena-calle-dia-navidad-vilassar-mar_7078040_0.html",
-      "summary": "La pianista, de 93 años y discípula de Alicia de Larrocha, murió en el hospital tras sufrir un fuerte golpe en la cabeza.",
+      "id": "b50034bb17377a15",
+      "title": "El candidato del movimiento estudiantil gana las presidenciales serbias con un 83% de votos",
+      "link": "https://www.europapress.es/internacional/noticia-candidato-movimiento-estudiantil-gana-presidenciales-serbias-83-votos-20261227215538.html",
+      "summary": "El candidato de la Lista Estudiantil, Radomir Saicic, ha ganado con un 83,7% de votos las elecciones presidenciales celebradas este domingo en Serbia, con lo que certifica el cambio político iniciado con la victoria de los estudiantes en las elecciones legislativas del pasado 25 de octubre, cuando la candidatura estudiantil obtuvo un 53% de apoyo.",
+      "source_id": "europa-press",
+      "source_name": "Europa Press",
+      "category": "Actualidad",
+      "published": "2026-12-27T20:55:38+00:00",
+      "status": "propuesta"
+    },
+    {
+      "id": "aba9fe42c965ee26",
+      "title": "Confirmado: el misil interceptado en Finlandia era de Rusia y revelan cuál era su objetivo",
+      "link": "https://www.clarin.com/mundo/confirmado-misil-interceptado-finlandia-rusia-revelan-objetivo_0_YFjvAfHjVU.html",
+      "summary": "Una investigación policial verificó el origen del proyectil, que subió la tensión entre ese país y Moscú. Ahora, Helsinki busca conocer la carga explosiva del Kh-101.",
+      "source_id": "clarin",
+      "source_name": "Clarín",
+      "category": "Actualidad",
+      "published": "2026-12-27T20:53:57+00:00",
+      "status": "propuesta"
+    },
+    {
+      "id": "982f064aeba46f80",
+      "title": "El Gobierno descarta cambios en la comunicación, aunque admiten que faltan \"voceros\" para el año electoral",
+      "link": "https://www.clarin.com/politica/gobierno-descarta-cambios-comunicacion-admiten-faltan-voceros-ano-electoral_0_r9lyTpGdO4.html",
+      "summary": "Tras el impacto por la entrevista de Milei a Rosemblat, en el oficialismo destacan la performance, pero no evalúan dar otras entrevistas a periodistas opositores. En medio de las versiones de un regreso de Adorni, Clarín confirmó que estuvo a en agosto en Olivos.",
+      "source_id": "clarin",
+      "source_name": "Clarín",
+      "category": "Actualidad",
+      "published": "2026-12-27T20:39:26+00:00",
+      "status": "propuesta"
+    },
+    {
+      "id": "475ecce9fd47e247",
+      "title": "Las familias del AMBA aún pagan la mitad del costo de la luz, el gas, agua y transporte",
+      "link": "https://www.clarin.com/economia/familias-amba-pagan-mitad-costo-luz-gas-agua-transporte_0_3Jbmo0fXLe.html",
+      "summary": "Es porque persisten los subsidios a todos los hogares, incluso los de mayores ingresos. En la luz y el gas, la ayuda del Estado es igual para todo el país.",
+      "source_id": "clarin",
+      "source_name": "Clarín",
+      "category": "Actualidad",
+      "published": "2026-12-27T20:35:16+00:00",
+      "status": "propuesta"
+    },
+    {
+      "id": "3a22b53bd162b419",
+      "title": "El año en que \"el mundo\" dejó de existir",
+      "link": "https://www.clarin.com/opinion/ano-mundo-dejo-existir_0_5HEUAfWZ4X.html",
+      "summary": "Nada dejó de existir, salvo aquello que lo contenía todo. Lo que se fragmenta es el orden liberal, esa configuración del siglo pasado que reunía a Estados, mercados y mercancías bajo las mismas reglas.",
+      "source_id": "clarin",
+      "source_name": "Clarín",
+      "category": "Actualidad",
+      "published": "2026-12-27T20:33:25+00:00",
+      "status": "propuesta"
+    },
+    {
+      "id": "26717855be32382b",
+      "title": "Proveernos de los mapas adecuados",
+      "link": "https://www.clarin.com/opinion/proveernos-mapas-adecuados_0_so2vfuqymm.html",
+      "summary": "El concepto surgió a fines del siglo XIX como una postura académica e ideológica vinculada a la fuerza militar y al espacio vital.",
+      "source_id": "clarin",
+      "source_name": "Clarín",
+      "category": "Actualidad",
+      "published": "2026-12-27T20:28:58+00:00",
+      "status": "propuesta"
+    },
+    {
+      "id": "1290778ad1af38b9",
+      "title": "Karina Milei sobrevoló las zonas inundadas en Chaco y Corrientes y el gobernador Valdés le pidió obras para contener las crecidas de los ríos",
+      "link": "https://www.clarin.com/politica/karina-milei-sobrevolo-zonas-inundadas-chaco-corrientes-gobernador-valdes-pidio-obras-contener-crecidas-rios_0_DXHPflTUur.html",
+      "summary": "La secretaria general de la Presidencia se reunió con los gobernadores de ambas provincias para reforzar la asistencia a los damnificados. Además, Diego Santilli se comprometió a enviar fondos para barreras defensivas en el Paraná. Es la primera vez que una comitiva nacional recorre ciudades anegadas por el Súper Niño.",
+      "source_id": "clarin",
+      "source_name": "Clarín",
+      "category": "Actualidad",
+      "published": "2026-12-27T20:27:20+00:00",
+      "status": "propuesta"
+    },
+    {
+      "id": "03e6c65287ac4381",
+      "title": "Del acuerdo con Estados Unidos a la Ley Malvinas: los proyectos claves del Gobierno que quedaron pendientes en el Congreso",
+      "link": "https://www.clarin.com/politica/acuerdo-estados-unidos-ley-malvinas-proyectos-claves-gobierno-quedaron-pendientes-congreso_0_iQqI5ggsCC.html",
+      "summary": "Patricia Bullrich tiene un cronograma exigente para febrero con iniciativas que son resistidas por los aliados. Martín Menem no pudo avanzar con la reforma de competitividad financiera y en 2027 tendrá que agregar lo que apruebe el Senado.",
+      "source_id": "clarin",
+      "source_name": "Clarín",
+      "category": "Actualidad",
+      "published": "2026-12-27T20:25:29+00:00",
+      "status": "propuesta"
+    },
+    {
+      "id": "5e863def067804b3",
+      "title": "Alberto Chicote, cocinero de 57 años, confesó cuál es el único alimento que no soporta: \"No me ha gustado desde que era un niño\"",
+      "link": "https://www.clarin.com/internacional/alberto-chicote-cocinero-57-anos-confeso-unico-alimento-soporta-gustado-nino_0_W2dsI5BxQ9.html",
+      "summary": "El chef español reveló que le apetecen la mayoría de las comidas, salvo un producto que suelen comer muchísimas personas. Qué alimentos pueden ingerirse como alternativa para incorporar proteínas en el desayuno.",
+      "source_id": "clarin",
+      "source_name": "Clarín",
+      "category": "Actualidad",
+      "published": "2026-12-27T20:22:55+00:00",
+      "status": "propuesta"
+    },
+    {
+      "id": "50b58687e00433ab",
+      "title": "EEUU continúa concentrando fuerzas militares cerca de Cuba, incluidas algunas unidades que atacaron Venezuela",
+      "link": "https://www.20minutos.es/internacional/estados-unidos-continua-concentrando-fuerzas-militares-cerca-cuba-incluidas-algunas-unidades-que-atacaron-venezuela_7078121_0.html",
+      "summary": "Entre las llegadas habría al menos 24 aviones cisterna de repostaje en vuelo, así como aviones especializados en operaciones de búsqueda y rescate.",
       "source_id": "20minutos",
       "source_name": "20minutos",
       "category": "General",
-      "published": "2026-12-27T11:56:37+00:00",
+      "published": "2026-12-27T19:49:18+00:00",
       "status": "propuesta"
     },
     {
-      "id": "3127e7c27725626d",
-      "title": "Un joven de 25 años murió tras volcar con su auto en la General Paz a la altura de Libertador",
-      "link": "https://www.clarin.com/ciudades/joven-25-anos-murio-volcar-auto-general-paz-altura-libertador_0_4tZkb0si4j.html",
-      "summary": "La víctima era el conductor de un Volkswagen Bora que chocó contra el guardarraíl y terminó volcado en la mano Riachuelo. El hermano del fallecido, que viajaba como acompañante, resultó herido y fue internado en el hospital Tornú.",
-      "source_id": "clarin",
-      "source_name": "Clarín",
+      "id": "66e9ef360b15a7ad",
+      "title": "Cubanos ante la escalada de amenazas de Estados Unidos: \"¿Qué viene tras la intervención? Más hambre\"",
+      "link": "https://www.20minutos.es/internacional/cubanos-ante-escalada-amenazas-estados-unidos-que-viene-tras-intervencion-mas-hambre_7078122_0.html",
+      "summary": "En las calles de La Habana se respira este domingo tranquilidad e incluso escepticismo ante una hipotética operación estadounidense en la isla.",
+      "source_id": "20minutos",
+      "source_name": "20minutos",
+      "category": "General",
+      "published": "2026-12-27T19:49:16+00:00",
+      "status": "propuesta"
+    },
+    {
+      "id": "d29ec3b8d117b804",
+      "title": "Tensión máxima en Europa y la OTAN por incidentes con un misil, un dron y un caza rusos en Finlandia y Polonia",
+      "link": "https://www.20minutos.es/internacional/tension-maxima-europa-otan-por-incidentes-con-un-misil-un-dron-un-caza-rusos-finlandia-polonia_7078089_0.html",
+      "summary": "Numerosas violaciones del espacio aéreo europeo han activado las alarmas. \"Los rusos están provocando una vez más nuestra defensa aérea\", ha señalado el ministro de Defensa polaco.",
+      "source_id": "20minutos",
+      "source_name": "20minutos",
+      "category": "General",
+      "published": "2026-12-27T18:21:18+00:00",
+      "status": "propuesta"
+    },
+    {
+      "id": "8c9d8d018b4bdeb6",
+      "title": "\"Desaté una oleada de furia en internet por el simple hecho de admitir que disfruto aplaudiendo cuando aterriza el avión\"",
+      "link": "https://www.bbc.com/mundo/articles/cw8dv1yqq029o?at_medium=RSS&at_campaign=rss",
+      "summary": "¿Por qué unos pocos segundos de aplausos cuando aterriza un avión pueden provocar reacciones sorprendentemente fuertes? ¿Qué dicen los psicólogos?",
+      "source_id": "bbc-mundo",
+      "source_name": "BBC Mundo",
+      "category": "Internacional",
+      "published": "2026-12-27T17:17:13+00:00",
+      "status": "propuesta"
+    },
+    {
+      "id": "bead71c0cd469403",
+      "title": "Israel mata al jefe militar de Hezbolá en un ataque aéreo cerca de Beirut",
+      "link": "https://www.bbc.com/mundo/articles/ck2003991qd9o?at_medium=RSS&at_campaign=rss",
+      "summary": "Desde que iniciaron los ataques al Líbano por parte de Israel han muerto más de 4.000 personas entre civiles y militantes del grupo radical islamista.",
+      "source_id": "bbc-mundo",
+      "source_name": "BBC Mundo",
+      "category": "Internacional",
+      "published": "2026-12-27T15:54:58+00:00",
+      "status": "propuesta"
+    },
+    {
+      "id": "750b47b7a4f24bff",
+      "title": "El PSOE acusa al PP de querer \"amordazar\" a la oposición por recortar recursos en el Congreso de los Diputados",
+      "link": "https://www.20minutos.es/nacional/psoe-acusa-pp-querer-amordazar-oposicion-por-recortar-recursos-congreso-los-diputados_7078073_0.html",
+      "summary": "Por otro lado, pregunta a Feijóo si \"entregará España a Meloni, Le Pen y Abascal\".",
+      "source_id": "20minutos",
+      "source_name": "20minutos",
+      "category": "General",
+      "published": "2026-12-27T15:49:04+00:00",
+      "status": "propuesta"
+    },
+    {
+      "id": "a4dc22b34a0773de",
+      "title": "¿Puede Trump ordenar un ataque a Cuba sin autorización del Congreso?",
+      "link": "https://www.20minutos.es/internacional/puede-trump-ordenar-un-ataque-cuba-sin-autorizacion-congreso_7078072_0.html",
+      "summary": "Decenas de legisladores estadounidenses rechazan una posible intervención militar en la isla mientras crece el debate sobre los limites del poder presidencial.",
+      "source_id": "20minutos",
+      "source_name": "20minutos",
+      "category": "General",
+      "published": "2026-12-27T15:30:09+00:00",
+      "status": "propuesta"
+    },
+    {
+      "id": "b5b001f63a584312",
+      "title": "Hezbolá advierte de \"peligrosas consecuencias\" de la escalada iniciada por Israel con la muerte de 'Abú Issa'",
+      "link": "https://www.europapress.es/internacional/noticia-hezbola-advierte-peligrosas-consecuencias-escalada-iniciada-israel-muerte-abu-issa-20261227162053.html",
+      "summary": "El presidente del Consejo Ejecutivo del partido-milicia chií libanés Hezbolá, Alí Damush, ha advertido este domingo que la muerte del jefe militar de Hezbolá, Muhamad Alí Sharaf, alias 'Bilal Abú Issa', podría provocar una escalada que tendrá \"peligrosas consecuencias y repercusiones\" para Líbano y la región en su conjunto.",
+      "source_id": "europa-press",
+      "source_name": "Europa Press",
       "category": "Actualidad",
-      "published": "2026-12-27T11:50:42+00:00",
+      "published": "2026-12-27T15:20:53+00:00",
+      "status": "propuesta"
+    },
+    {
+      "id": "6ce7d0df1d8aeff4",
+      "title": "Ola de calor asociada al Niño deja 13 muertos en dos regiones en Bolivia mientras que en La Paz las lluvias causan la muerte de 9 personas",
+      "link": "https://www.bbc.com/mundo/articles/cq3dd58lex2go?at_medium=RSS&at_campaign=rss",
+      "summary": "Varios países sudamericanos están sufriendo las consecuencias mortales de fenómenos meteorológicos vinculados a El Niño, entre ellos Bolivia.",
+      "source_id": "bbc-mundo",
+      "source_name": "BBC Mundo",
+      "category": "Internacional",
+      "published": "2026-12-27T14:12:31+00:00",
+      "status": "propuesta"
+    },
+    {
+      "id": "384226fdec70e813",
+      "title": "Frente Amplio ve en las amenazas militares de Trump a Cuba \"un nuevo ataque\" a la legalidad internacional",
+      "link": "https://www.europapress.es/nacional/noticia-frente-amplio-ve-amenazas-militares-trump-cuba-nuevo-ataque-legalidad-internacional-20261227144255.html",
+      "summary": "Frente Amplio ha mostrado su \"enorme preocupación\" por las amenazas militares del presidente de Estados Unidos, Donald Trump, contra Cuba, que ha calificado de \"un nuevo ataque a la legalidad internacional y a la seguridad de todo el planeta\".",
+      "source_id": "europa-press",
+      "source_name": "Europa Press",
+      "category": "Actualidad",
+      "published": "2026-12-27T13:42:55+00:00",
       "status": "propuesta"
     },
     {
@@ -84,36 +271,14 @@
       "status": "propuesta"
     },
     {
-      "id": "9888181a99fbd67a",
-      "title": "Albert Adrià, chef español de 57 años: \"He hecho bastantes cosas, pero si al final se me recuerdan como el hermano de Ferran, pues también está muy bien\"",
-      "link": "https://www.clarin.com/internacional/albert-adria-chef-espanol-57-anos-hecho-bastantes-cosas-final-recuerdan-hermano-ferran-bien_0_phzkXg9pOk.html",
-      "summary": "El cocinero catalán repasó su trayectoria y explicó por qué hoy prefiere revisar sus creaciones antes que perseguir la novedad. Tras recibir nuevos reconocimientos, también recordó el proyecto que más lo marcó y reflexionó sobre el legado que dejará en la cocina.",
-      "source_id": "clarin",
-      "source_name": "Clarín",
+      "id": "6df0ff21b1f10ef8",
+      "title": "Fiscal de Menores potenciará acuerdos con ONG para reeducar a infractores menores: \"No necesitamos que vayan a juicio\"",
+      "link": "https://www.europapress.es/epsocial/infancia/noticia-fiscal-menores-potenciara-acuerdos-ong-reeducar-infractores-menores-no-necesitamos-vayan-juicio-20261227123251.html",
+      "summary": "Aboga por reformar la ley para regular más exhaustivamente los derechos de las víctimas en delitos cometidos por menores",
+      "source_id": "europa-press",
+      "source_name": "Europa Press",
       "category": "Actualidad",
-      "published": "2026-12-27T11:34:52+00:00",
-      "status": "propuesta"
-    },
-    {
-      "id": "ab7a8b16990784e9",
-      "title": "El PP acusa a Sánchez de ocultar información ante la negociación del presupuesto europeo: \"Nos jugamos mucho dinero\"",
-      "link": "https://www.20minutos.es/nacional/pp-acusa-sanchez-ocultar-informacion-ante-negociacion-presupuesto-europeo-nos-jugamos-mucho-dinero_7078032_0.html",
-      "summary": "Los populares temen que la falta de información perjudique a España en la negociación de las ayudas agrícolas y los fondos de cohesión europeos.",
-      "source_id": "20minutos",
-      "source_name": "20minutos",
-      "category": "General",
-      "published": "2026-12-27T11:21:35+00:00",
-      "status": "propuesta"
-    },
-    {
-      "id": "156b3ae7d6316342",
-      "title": "En 2023 compraron un viejo motel en California por 3,2 millones de dólares: ahora un grupo de voluntarios lo convertirá en 11 viviendas para personas sin hogar",
-      "link": "https://www.clarin.com/estados-unidos/2023-compraron-viejo-motel-california-32-millones-dolares-ahora-grupo-voluntarios-convertira-11-viviendas-personas-hogar_0_0dC2d8cePA.html",
-      "summary": "La organización que impulsa la obra busca ofrecer un hogar estable y acompañamiento social.",
-      "source_id": "clarin",
-      "source_name": "Clarín",
-      "category": "Actualidad",
-      "published": "2026-12-27T11:04:52+00:00",
+      "published": "2026-12-27T11:32:51+00:00",
       "status": "propuesta"
     },
     {
@@ -128,17 +293,6 @@
       "status": "propuesta"
     },
     {
-      "id": "fd8b4d190b656879",
-      "title": "Apuñalamiento a tres ancianos en un parque de Bilbao: el agresor tenía antecedentes psiquiátricos",
-      "link": "https://www.20minutos.es/pais-vasco/que-se-sabe-apunalamiento-tres-ancianos-un-parque-bilbao-agresor-tenia-antecedentes-psiquiatricos_7078005_0.html",
-      "summary": "Los hechos ocurrieron en un parque de Bilbao a plena luz del día y después de que el agresor saliera de un bar.",
-      "source_id": "20minutos",
-      "source_name": "20minutos",
-      "category": "General",
-      "published": "2026-12-27T10:57:32+00:00",
-      "status": "propuesta"
-    },
-    {
       "id": "f00edc415ec3bc7d",
       "title": "Feijóo pide a los partidos que no irán a la ronda del Rey que rectifiquen: \"No pueden disfrazar de rebeldía lo que es mala educación\"",
       "link": "https://www.20minutos.es/nacional/feijoo-pide-rectificar-los-partidos-que-no-iran-ronda-rey-no-pueden-disfrazar-rebeldia-que-es-mala-educacion_7078022_0.html",
@@ -147,17 +301,6 @@
       "source_name": "20minutos",
       "category": "General",
       "published": "2026-12-27T10:49:44+00:00",
-      "status": "propuesta"
-    },
-    {
-      "id": "f068b552dcfc2f76",
-      "title": "La curiosa prisión en Alemania sin rejas ni muros donde una familia convive con jóvenes delincuentes",
-      "link": "https://www.bbc.com/mundo/articles/crlyy30n5zyvo?at_medium=RSS&at_campaign=rss",
-      "summary": "Un proyecto familiar que apuesta por dar una segunda oportunidad y creer en el prójimo. Pero que también tiene sus desafíos.",
-      "source_id": "bbc-mundo",
-      "source_name": "BBC Mundo",
-      "category": "Internacional",
-      "published": "2026-12-27T10:47:53+00:00",
       "status": "propuesta"
     },
     {
@@ -172,28 +315,6 @@
       "status": "propuesta"
     },
     {
-      "id": "98af228e4d899069",
-      "title": "Lydia Bosch, a los 60 años, tiene claro qué es lo más importante en su vida: \"El tiempo es el bien más preciado que tenemos\"",
-      "link": "https://www.clarin.com/internacional/lydia-bosch-60-anos-claro-importante-vida-tiempo-bien-preciado_0_aMoMEaAPaq.html",
-      "summary": "La actriz española reflexionó sobre los cambios que experimentó en su manera de entender la felicidad al llegar a la madurez. Qué dice la psicología sobre la importancia de reorganizar las prioridades a medida que envejecemos.",
-      "source_id": "clarin",
-      "source_name": "Clarín",
-      "category": "Actualidad",
-      "published": "2026-12-27T10:34:52+00:00",
-      "status": "propuesta"
-    },
-    {
-      "id": "cd177bb43c58b49c",
-      "title": "Dave Ramsey, experto financiero, sobre las apuestas deportivas: “Los hombres de la Generación Z están siendo destruidos”",
-      "link": "https://www.clarin.com/estados-unidos/dave-ramsey-experto-financiero-apuestas-deportivas-hombres-generacion-z-destruidos_0_I8sByWGq1J.html",
-      "summary": "El experto financiero estadounidense advirtió sobre el crecimiento de las apuestas entre los jóvenes. También cuestionó el consumo impulsivo y las promesas de dinero fácil en las redes sociales.",
-      "source_id": "clarin",
-      "source_name": "Clarín",
-      "category": "Actualidad",
-      "published": "2026-12-27T10:32:51+00:00",
-      "status": "propuesta"
-    },
-    {
       "id": "ac0e6865a39ec21f",
       "title": "Feijóo pide a las formaciones que no irán a la ronda del Rey que reconsideren: \"No hay épica en la desconsideración\"",
       "link": "https://www.europapress.es/nacional/noticia-feijoo-pide-formaciones-no-iran-ronda-rey-reconsideren-no-hay-epica-desconsideracion-20261227111158.html",
@@ -202,50 +323,6 @@
       "source_name": "Europa Press",
       "category": "Actualidad",
       "published": "2026-12-27T10:11:58+00:00",
-      "status": "propuesta"
-    },
-    {
-      "id": "e437fae1b264691a",
-      "title": "Dólar tarjeta hoy: a cuánto cotiza este domingo 27 de diciembre",
-      "link": "https://www.clarin.com/economia/dolar-tarjeta-hoy-cotiza-domingo-27-diciembre_0_N42ex0n40I.html",
-      "summary": "Mirá la cotización para la compra y venta del dólar tarjeta hoy. Cotizaciones, evolución, previsiones e información para el cambio de monedas.",
-      "source_id": "clarin",
-      "source_name": "Clarín",
-      "category": "Actualidad",
-      "published": "2026-12-27T10:08:07+00:00",
-      "status": "propuesta"
-    },
-    {
-      "id": "4fdaa71cb3726be9",
-      "title": "Dólar CCL hoy: a cuánto cotiza este domingo 27 de diciembre",
-      "link": "https://www.clarin.com/economia/dolar-ccl-hoy-cotiza-domingo-27-diciembre_0_copVpY8qd8.html",
-      "summary": "Mirá la cotización para la compra y venta del dólar CCL hoy. Cotizaciones, evolución, previsiones e información para el cambio de monedas.",
-      "source_id": "clarin",
-      "source_name": "Clarín",
-      "category": "Actualidad",
-      "published": "2026-12-27T10:08:07+00:00",
-      "status": "propuesta"
-    },
-    {
-      "id": "bf910083fbb90145",
-      "title": "Detenido en Teruel por corrupción de menores: ofrecía falsas ofertas de modelaje para lograr imágenes sexuales",
-      "link": "https://www.europapress.es/aragon/noticia-detenido-teruel-corrupcion-menores-ofrecia-falsas-ofertas-modelaje-lograr-imagenes-sexuales-20261227105347.html",
-      "summary": "La Guardia Civil ha detenido en Teruel a un hombre de 29 años como presunto autor de un delito de corrupción de menores por captar a menores de edad a través de las redes sociales mediante falsas ofertas de modelaje y solicitarles posteriormente fotografías y vídeos de contenido íntimo o sexual.",
-      "source_id": "europa-press",
-      "source_name": "Europa Press",
-      "category": "Actualidad",
-      "published": "2026-12-27T09:53:47+00:00",
-      "status": "propuesta"
-    },
-    {
-      "id": "f28a3eb25cbf4551",
-      "title": "La Policía Nacional desmantela 15 plantaciones de marihuana y detiene a 12 personas en Elda",
-      "link": "https://www.europapress.es/comunitat-valenciana/noticia-policia-nacional-desmantela-15-plantaciones-marihuana-detiene-12-personas-elda-20261227102517.html",
-      "summary": "Agentes de la Policía Nacional han detenido en la localidad de alicantina de Elda a 12 personas, seis hombres y seis mujeres de entre 21 y 65 años de edad, por su presunta participación en los delitos de tráfico de drogas y defraudación de fluido eléctrico.",
-      "source_id": "europa-press",
-      "source_name": "Europa Press",
-      "category": "Actualidad",
-      "published": "2026-12-27T09:25:17+00:00",
       "status": "propuesta"
     },
     {
@@ -286,17 +363,6 @@
       "title": "2026, el año en el que Rusia estiró las líneas rojas de Europa",
       "link": "https://elpais.com/internacional/2026-12-27/2026-el-ano-en-el-que-rusia-estiro-las-lineas-rojas-de-europa.html",
       "summary": "La preocupación crece en el continente ante la posibilidad de que los ataques híbridos de Putin contra los países que prestan apoyo a Kiev deriven en algún momento en una escalada más allá de Ucrania",
-      "source_id": "elpais",
-      "source_name": "El País",
-      "category": "General",
-      "published": "2026-12-27T04:45:01+00:00",
-      "status": "propuesta"
-    },
-    {
-      "id": "e40b74cd2806ef6f",
-      "title": "Palizas a los presos palestinos, violaciones y sarna, el atroz legado penitenciario de Netanyahu: “Ojalá hubiese muerto antes de entrar”",
-      "link": "https://elpais.com/internacional/2026-12-27/palizas-a-los-presos-palestinos-violaciones-y-sarna-el-atroz-legado-penitenciario-de-netanyahu-ojala-hubiese-muerto-antes-de-entrar.html",
-      "summary": "El maltrato a los reclusos en las prisiones y centros militares de detención, agravado desde 2023, vuelve al foco con el cambio de Gobierno en Israel",
       "source_id": "elpais",
       "source_name": "El País",
       "category": "General",
@@ -359,28 +425,6 @@
       "status": "propuesta"
     },
     {
-      "id": "bcd99fd913a19fb2",
-      "title": "En plena oleada de ciberataques, el dinero puede ser lo menos valioso de un banco",
-      "link": "https://www.20minutos.es/lainformacion/economia-y-finanzas/plena-oleada-ciberataques-dinero-puede-ser-menos-valioso-un-banco_7077549_0.html",
-      "summary": "...",
-      "source_id": "20minutos",
-      "source_name": "20minutos",
-      "category": "General",
-      "published": "2026-12-27T04:00:00+00:00",
-      "status": "propuesta"
-    },
-    {
-      "id": "3f12510582859b70",
-      "title": "Polonia intercepta un avión de reconocimiento ruso en el mar Báltico y halla otro dron en su territorio",
-      "link": "https://www.europapress.es/internacional/noticia-polonia-intercepta-avion-reconocimiento-ruso-mar-baltico-halla-otro-dron-territorio-20261227014548.html",
-      "summary": "Las Fuerzas Armadas de Polonia han interceptado este sábado un avión de reconocimiento ruso Il-20 sobre aguas internacionales del mar Báltico, al tiempo que las autoridades han localizado después un dron \"probablemente ruso\" caído en el sureste del país, según ha informado el ministro de Defensa polaco, quien ha tachado de \"provocación\" las últimas maniobras de Moscú.",
-      "source_id": "europa-press",
-      "source_name": "Europa Press",
-      "category": "Actualidad",
-      "published": "2026-12-27T00:45:48+00:00",
-      "status": "propuesta"
-    },
-    {
       "id": "4668dce5701ab00b",
       "title": "La rareza evolutiva del hoacín, el \"pájaro apestoso\" amazónico que come como una vaca",
       "link": "https://www.bbc.com/mundo/articles/cv988dnlr1ywo?at_medium=RSS&at_campaign=rss",
@@ -389,17 +433,6 @@
       "source_name": "BBC Mundo",
       "category": "Internacional",
       "published": "2026-12-26T17:01:53+00:00",
-      "status": "propuesta"
-    },
-    {
-      "id": "1688628db8352acb",
-      "title": "Peggy Guggenheim, la heredera que escandalizó a la alta sociedad y transformó el arte moderno",
-      "link": "https://www.bbc.com/mundo/articles/ck4gn2epe792o?at_medium=RSS&at_campaign=rss",
-      "summary": "Rescató valientemente obras maestras del modernismo de la confiscación nazi y apoyó a los artistas más brillantes del siglo XX al comienzo de sus carreras. Entonces, ¿por qué fue objeto de burla?",
-      "source_id": "bbc-mundo",
-      "source_name": "BBC Mundo",
-      "category": "Internacional",
-      "published": "2026-12-26T12:37:23+00:00",
       "status": "propuesta"
     },
     {
@@ -414,28 +447,6 @@
       "status": "propuesta"
     },
     {
-      "id": "137591988894a9e9",
-      "title": "\"El hijo del oligarca\": la misteriosa muerte de un joven de 19 años que relata uno de los mejores libros de 2026",
-      "link": "https://www.bbc.com/mundo/articles/cq0llgpy6g00o?at_medium=RSS&at_campaign=rss",
-      "summary": "El fascinante libro del periodista y autor estadounidense Patrick Radden Keefe sobre la muerte verídica de Zac Brettler a los 19 años fue el éxito literario más aclamado del año.",
-      "source_id": "bbc-mundo",
-      "source_name": "BBC Mundo",
-      "category": "Internacional",
-      "published": "2026-12-26T10:25:37+00:00",
-      "status": "propuesta"
-    },
-    {
-      "id": "73fc9ca8a9b3e071",
-      "title": "Serbia decide si revalida el nuevo rumbo en unas presidenciales en pleno shock por la explosión de Baric",
-      "link": "https://www.europapress.es/internacional/noticia-serbia-decide-si-revalida-nuevo-rumbo-presidenciales-pleno-shock-explosion-baric-20261226082958.html",
-      "summary": "Serbia vivirá este domingo sus segundas elecciones en tan solo dos meses, con una cita presidencial en la que el país tendrá ante sí la opción de revalidar el rumbo político tomado en las elecciones legislativas de finales de octubre, marcadas por la caída del Partido Progresista Serbio (SNS) del expresidente Aleksandar Vucic, y en pleno shock nacional por la explosión de la fabrica de armamento de Baric, a las afueras de Belgrado, que dejó al menos 20 muertos y unos 1.800 heridos.",
-      "source_id": "europa-press",
-      "source_name": "Europa Press",
-      "category": "Actualidad",
-      "published": "2026-12-26T07:29:58+00:00",
-      "status": "propuesta"
-    },
-    {
       "id": "4928ed792b2a7c8a",
       "title": "6 factores que explican el sorpresivo y espectacular colapso de la Unión Soviética hace 35 años (y su impacto hasta nuestros días)",
       "link": "https://www.bbc.com/mundo/articles/c65y178j7zx5o?at_medium=RSS&at_campaign=rss",
@@ -444,17 +455,6 @@
       "source_name": "BBC Mundo",
       "category": "Internacional",
       "published": "2026-12-26T04:59:27+00:00",
-      "status": "propuesta"
-    },
-    {
-      "id": "fc515de4537b1056",
-      "title": "Un terremoto de magnitud 2,6 sacude el Golfo de Cádiz tres días después del seísmo de Granada",
-      "link": "https://www.20minutos.es/andalucia/registrado-este-viernes-un-terremoto-magnitud-2-6-golfo-cadiz-tres-dias-despues-seismo-granada_7077701_0.html",
-      "summary": "El movimiento sísmico se ha producido a las 05.45 horas con una profundidad de 26 kilómetros y una réplica a las 6.55 horas.",
-      "source_id": "20minutos",
-      "source_name": "20minutos",
-      "category": "General",
-      "published": "2026-12-25T11:01:49+00:00",
       "status": "propuesta"
     },
     {
