@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T21:17:22.618251+00:00",
+  "generated_at": "2026-12-27T03:52:25.700217+00:00",
   "sources": [
     {
       "id": "bbc-mundo",
@@ -29,14 +29,168 @@
   ],
   "items": [
     {
+      "id": "f0f5f4cb822cefe1",
+      "title": "“Reflexiono para un Año Nuevo con un mejor comienzo”",
+      "link": "https://www.clarin.com/cartas-al-pais/reflexiono-ano-nuevo-mejor-comienzo_0_w4WcNkudoQ.html",
+      "summary": "",
+      "source_id": "clarin",
+      "source_name": "Clarín",
+      "category": "Actualidad",
+      "published": "2026-12-27T03:00:44+00:00",
+      "status": "propuesta"
+    },
+    {
+      "id": "be35350a801fd939",
+      "title": "Tensión por una posible invasión a Cuba: EE.UU. restringió los vuelos a Miami y reforzó su presencia militar en Florida",
+      "link": "https://www.clarin.com/mundo/tension-inminente-invasion-cuba-eeuu-restringio-vuelos-miami-reforzo-presencia-militar-florida_0_6kqM0ot1sg.html",
+      "summary": "La modificación de los vuelos se debe a “operaciones especiales”. Ya hay 22 aviones cisterna en las bases de Florida. Legisladores republicanos y demócratas expresaron su rechazo a una eventual intervención militar en la isla.",
+      "source_id": "clarin",
+      "source_name": "Clarín",
+      "category": "Actualidad",
+      "published": "2026-12-27T02:32:55+00:00",
+      "status": "propuesta"
+    },
+    {
+      "id": "e8e96b52fced6b39",
+      "title": "Seguro Social: por qué algunos beneficiarios podrían no recibir un cheque en enero de 2027",
+      "link": "https://www.clarin.com/estados-unidos/seguro-social-beneficiarios-podrian-recibir-cheque-enero-2027_0_mPELVpi93j.html",
+      "summary": "Un feriado modifica el calendario de pagos del mes. Las pensiones y jubilaciones suben un 3,6% en el nuevo año.",
+      "source_id": "clarin",
+      "source_name": "Clarín",
+      "category": "Actualidad",
+      "published": "2026-12-27T02:22:44+00:00",
+      "status": "propuesta"
+    },
+    {
+      "id": "200fddb924fdc766",
+      "title": "Una trompada voladora por la espalda y una huida insólita: el escandaloso final de un partido de fútbol americano en Boston",
+      "link": "https://www.clarin.com/deportes/trompada-voladora-espalda-huida-insolita-escandaloso-final-partido-futbol-americano-boston_0_PMeTKsEY4B.html",
+      "summary": "Ocurrió durante el Fenway Bowl universitario, cuando apenas quedaban cuatro segundos de juego. Un defensor de Pittsburgh atacó a un rival de James Madison y salió corriendo Hubo tres expulsados y los árbitros decidieron terminar el encuentro.",
+      "source_id": "clarin",
+      "source_name": "Clarín",
+      "category": "Actualidad",
+      "published": "2026-12-27T01:49:44+00:00",
+      "status": "propuesta"
+    },
+    {
+      "id": "e1f1c1281affc4a1",
+      "title": "El IRS podría preguntar por la ciudadanía y el permiso de trabajo al declarar impuestos: qué pasará con los reembolsos de los inmigrantes",
+      "link": "https://www.clarin.com/estados-unidos/irs-podria-preguntar-ciudadania-permiso-trabajo-declarar-impuestos-pasara-reembolsos-inmigrantes_0_zFkJCWilGG.html",
+      "summary": "La disposición podría tener un efecto sobre la parte reembolsable de cuatro créditos fiscales. Los inmigrantes que trabajan en Estados Unidos deben presentar su declaración de impuestos federales.",
+      "source_id": "clarin",
+      "source_name": "Clarín",
+      "category": "Actualidad",
+      "published": "2026-12-27T01:26:44+00:00",
+      "status": "propuesta"
+    },
+    {
+      "id": "064e22087a5a319b",
+      "title": "Horóscopo de hoy, domingo 27 de diciembre: las predicciones para la salud, el amor y el dinero",
+      "link": "https://www.clarin.com/astrologia/horoscopo-hoy-domingo-27-diciembre-predicciones-salud-amor-dinero_0_9UbR767Zak.html",
+      "summary": "Conocé qué dice el horóscopo hoy para los signos del zodiaco en este día de la semana.",
+      "source_id": "clarin",
+      "source_name": "Clarín",
+      "category": "Actualidad",
+      "published": "2026-12-27T01:05:13+00:00",
+      "status": "propuesta"
+    },
+    {
+      "id": "889c67521f5f8e8b",
+      "title": "Horóscopo Acuario de hoy, 27 de diciembre de 2026: las predicciones para la salud, el amor y el dinero",
+      "link": "https://www.clarin.com/astrologia/horoscopo-acuario-hoy-27-diciembre-2026-predicciones-salud-amor-dinero_0_X0oY6fAu5L.html",
+      "summary": "Enterate qué dice el horóscopo de hoy para los nacidos entre el 21 de enero y el 19 de febrero en este día de la semana.",
+      "source_id": "clarin",
+      "source_name": "Clarín",
+      "category": "Actualidad",
+      "published": "2026-12-27T01:00:08+00:00",
+      "status": "propuesta"
+    },
+    {
+      "id": "aa140ac463527bc7",
+      "title": "Horóscopo Piscis de hoy, 27 de diciembre de 2026: las predicciones para la salud, el amor y el dinero",
+      "link": "https://www.clarin.com/astrologia/horoscopo-piscis-hoy-27-diciembre-2026-predicciones-salud-amor-dinero_0_K7gmS9MVR1.html",
+      "summary": "Enterate qué dice el horóscopo de hoy para los nacidos entre el 20 de febrero y el 20 de marzo en este día de la semana.",
+      "source_id": "clarin",
+      "source_name": "Clarín",
+      "category": "Actualidad",
+      "published": "2026-12-27T01:00:08+00:00",
+      "status": "propuesta"
+    },
+    {
+      "id": "4bcfc9b355fc78ef",
+      "title": "Israel mata al jefe militar de Hezbolá en un bombardeo cerca de Beirut",
+      "link": "https://www.europapress.es/internacional/noticia-israel-mata-jefe-militar-hezbola-bombardeo-cerca-beirut-20261226235256.html",
+      "summary": "Las Fuerzas Armadas israelíes han informado este sábado de la muerte del que definen como jefe militar del partido-milicia chí libanés Hezbolá, Bilal Abú Issa, en un bombardeo en el monte Líbano, cerca de Beirut.",
+      "source_id": "europa-press",
+      "source_name": "Europa Press",
+      "category": "Actualidad",
+      "published": "2026-12-26T22:52:56+00:00",
+      "status": "propuesta"
+    },
+    {
+      "id": "c943083bcac3fd00",
+      "title": "Un buque de guerra de EE.UU. es visto frente a las costas de Cuba en medio de tensiones con el gobierno de la isla",
+      "link": "https://www.bbc.com/mundo/articles/cke88e7l3572o?at_medium=RSS&at_campaign=rss",
+      "summary": "El USS Hershel \"Woody\" Williams llevaba en su cubierta cuatro helicópteros de la unidad que participó en la captura de Nicolás Maduro en Venezuela hace casi un año.",
+      "source_id": "bbc-mundo",
+      "source_name": "BBC Mundo",
+      "category": "Internacional",
+      "published": "2026-12-26T22:44:01+00:00",
+      "status": "propuesta"
+    },
+    {
       "id": "81a4f828af8901d0",
       "title": "El ejército israelí asegura haber matado al jefe militar de Hezbolá en un bombardeo aéreo cerca de Beirut",
       "link": "https://elpais.com/internacional/2026-12-26/el-ejercito-israeli-asegura-haber-matado-al-jefe-militar-de-hezbola-en-un-bombardeo-aereo-cerca-de-beirut.html",
-      "summary": "La milicia libanesa aún no se ha pronunciado sobre el estado de Bilal Abu Issa. De confirmarse, es el asesinato de mayor entidad contra la organización islamista en un año, tras el de su predecesor en el cargo",
+      "summary": "De confirmarse, el asesinato de Bilal Abu Issa sería el de mayor entidad contra la milicia libanesa en un año. Israel mata en el mismo día en Gaza a un mando de Hamás y otras nueve personas",
       "source_id": "elpais",
       "source_name": "El País",
       "category": "General",
-      "published": "2026-12-26T21:06:22+00:00",
+      "published": "2026-12-26T22:39:30+00:00",
+      "status": "propuesta"
+    },
+    {
+      "id": "ca82c7a089bf64dd",
+      "title": "Díaz-Canel afirma que “no habrá rendición” si EE UU ataca Cuba",
+      "link": "https://elpais.com/us/2026-12-26/el-gobernante-de-cuba-afirma-que-no-habra-rendicion-si-ee-uu-ataca-la-isla.html",
+      "summary": "El presidente cubano también reconoció que el país experimenta “múltiples presiones económicas”",
+      "source_id": "elpais",
+      "source_name": "El País",
+      "category": "General",
+      "published": "2026-12-26T22:02:57+00:00",
+      "status": "propuesta"
+    },
+    {
+      "id": "ec89948b03ab0876",
+      "title": "Díaz-Canel insiste en el diálogo para una \"solución\" a las \"diferencias\" con EEUU",
+      "link": "https://www.europapress.es/internacional/noticia-diaz-canel-insiste-dialogo-solucion-diferencias-eeuu-20261226225020.html",
+      "summary": "El presidente cubano, Miguel Díaz-Canel Bermúdez, ha abogado este sábado de nuevo por la negociación para lograr una \"solución\" a las \"diferencias\" que tiene el Gobierno cubano con la Administración del presidente estadounidense, Donald Trump, quien ha amenazado reiteradamente con una intervención militar en la isla para forzar un cambio político.",
+      "source_id": "europa-press",
+      "source_name": "Europa Press",
+      "category": "Actualidad",
+      "published": "2026-12-26T21:50:20+00:00",
+      "status": "propuesta"
+    },
+    {
+      "id": "f66c5749b14a4bf6",
+      "title": "Polonia afirma que un dron ruso ha violado su espacio aéreo horas después de que cazas polacos interceptaran un avión militar de Moscú en el Báltico",
+      "link": "https://elpais.com/internacional/2026-12-26/cazas-polacos-interceptan-un-avion-militar-ruso-en-aguas-internacionales-del-baltico.html",
+      "summary": "El aparato ha caído cerca de Hrubieszów horas después de que cazas polacos interceptaran un avión militar ruso en el Báltico",
+      "source_id": "elpais",
+      "source_name": "El País",
+      "category": "General",
+      "published": "2026-12-26T21:02:56+00:00",
+      "status": "propuesta"
+    },
+    {
+      "id": "e3c8fe9f76ea2410",
+      "title": "Congresistas de EEUU lanzan una iniciativa bipartidista para intentar evitar una intervención militar en Cuba",
+      "link": "https://www.europapress.es/internacional/noticia-congresistas-eeuu-lanzan-iniciativa-bipartidista-intentar-evitar-intervencion-militar-cuba-20261226215946.html",
+      "summary": "Varios congresistas demócratas y republicanos han lanzado una iniciativa para intentar evitar que el Gobierno estadounidense lance una intervención militar en Cuba sin autorización del Congreso como ya hizo en Irán o Venezuela.",
+      "source_id": "europa-press",
+      "source_name": "Europa Press",
+      "category": "Actualidad",
+      "published": "2026-12-26T20:59:46+00:00",
       "status": "propuesta"
     },
     {
@@ -51,14 +205,14 @@
       "status": "propuesta"
     },
     {
-      "id": "1cb74dc646aaeb86",
-      "title": "Newcastle United vs Manchester City, EN VIVO, por la Premier League: cómo va, resultado y minuto a minuto del partido",
-      "link": "https://www.clarin.com/deportes/newcastle-united-vs-manchester-city-vivo-premier-league-va-resultado-minuto-minuto-partido_0_uuUzlsMnbg.html",
-      "summary": "En el Boxing Day, el equipo de Enzo Fernández busca una victoria como visitante para no perderle pisada al Arsenal.",
-      "source_id": "clarin",
-      "source_name": "Clarín",
+      "id": "49402b8757af98de",
+      "title": "Illa reivindica el autogobierno y tiende la mano para \"acordar aquello que sea bueno\" para Catalunya",
+      "link": "https://www.europapress.es/catalunya/noticia-illa-reivindica-autogobierno-tiende-mano-acordar-aquello-sea-bueno-catalunya-20261226210645.html",
+      "summary": "El presidente de la Generalitat, Salvador Illa, ha reivindicado el autogobierno y ha llamado a reforzarlo, junto con la lengua y la convivencia, como aquello que es propio de Catalunya: \"Tenderemos la mano para acordar aquello que sea bueno para el país. Sin renunciar a nada de lo que somos. Con serenidad y con firmeza\".",
+      "source_id": "europa-press",
+      "source_name": "Europa Press",
       "category": "Actualidad",
-      "published": "2026-12-26T20:04:52+00:00",
+      "published": "2026-12-26T20:06:45+00:00",
       "status": "propuesta"
     },
     {
@@ -70,83 +224,6 @@
       "source_name": "20minutos",
       "category": "General",
       "published": "2026-12-26T19:58:59+00:00",
-      "status": "propuesta"
-    },
-    {
-      "id": "aad2011f14e7b403",
-      "title": "Quiniela de Córdoba: resultado del sorteo de la Matutina de hoy, sábado 26 de diciembre",
-      "link": "https://www.clarin.com/loterias-y-quinielas/quiniela-cordoba-resultado-sorteo-matutina-hoy-sabado-26-diciembre_0_vyVmpqP9HO.html",
-      "summary": "Conocé los números ganadores, cuáles salieron hoy a la cabeza y todo lo que necesitás saber.",
-      "source_id": "clarin",
-      "source_name": "Clarín",
-      "category": "Actualidad",
-      "published": "2026-12-26T19:50:54+00:00",
-      "status": "propuesta"
-    },
-    {
-      "id": "8ecea97870054cfb",
-      "title": "Leanna Julius, escritora, sobre su ilusión de vivir frente al mar: \"Siempre he soñado con vivir cerca de la playa, así que me mudé a un alquiler vacacional durante la temporada baja\"",
-      "link": "https://www.clarin.com/estados-unidos/leanna-julius-escritora-ilusion-vivir-frente-mar-siempre-sonado-vivir-cerca-playa-mude-alquiler-vacacional-temporada-baja_0_G16RmyLJVt.html",
-      "summary": "Siempre soñó con vivir frente al mar, alquiló un departamento por tres meses y descubrió algo que no esperaba.",
-      "source_id": "clarin",
-      "source_name": "Clarín",
-      "category": "Actualidad",
-      "published": "2026-12-26T19:46:34+00:00",
-      "status": "propuesta"
-    },
-    {
-      "id": "d7be3a76485bdd8d",
-      "title": "Caso VTV: el Ministerio Público Fiscal estudia apelar la polémica anulación del juicio contra el ex ministro de Transporte Jorge D’Onofrio",
-      "link": "https://www.clarin.com/politica/caso-vtv-ministerio-publico-fiscal-estudia-apelar-polemica-anulacion-juicio-ex-ministro-transporte-jorge-donofrio_0_IjMC56ntLf.html",
-      "summary": "El juez platense Juan Pablo Masi declaró de oficio la nulidad de la acusación contra el exministro de Transporte de Axel Kicillof por presuntas irregularidades en las concesiones de la VTV. La medida también favoreció a otros ocho imputados.",
-      "source_id": "clarin",
-      "source_name": "Clarín",
-      "category": "Actualidad",
-      "published": "2026-12-26T19:46:23+00:00",
-      "status": "propuesta"
-    },
-    {
-      "id": "f3b6004c7afa99f1",
-      "title": "Incendio en Tierra Santa: bomberos combaten el fuego en el parque temático de la Costanera Norte",
-      "link": "https://www.clarin.com/sociedad/incendia-tierra-santa-parque-tematico-costanera-norte_0_O2zRwMEvWU.html",
-      "summary": "Bomberos, policía de la Ciudad y el Same trabajan en el lugar. Dos empleados tuvieron que recibir oxígeno por un principio de intoxicación.",
-      "source_id": "clarin",
-      "source_name": "Clarín",
-      "category": "Actualidad",
-      "published": "2026-12-26T19:42:15+00:00",
-      "status": "propuesta"
-    },
-    {
-      "id": "4db2abf5d2b4671a",
-      "title": "El tamaño no importa para Alexis Mac Allister: marcó de cabeza para el Liverpool ante Hull City, y tiene números de especialista por la vía aérea",
-      "link": "https://www.clarin.com/deportes/tamano-importa-alexis-mac-allister-marco-cabeza-liverpool-hull-city-numeros-especialista-via-aerea_0_Rih7WGtTMS.html",
-      "summary": "El volante de la Selección suma 66 goles en toda su carrera, y más del 20 por ciento fueron de cabeza. Con su 1,76 metros de altura esta vez se elevó en el primer palo y puso el 1-0 parcial de su equipo. El conjunto local se recuperó y llegó al empate, en uno de los partidos del Boxing Day.",
-      "source_id": "clarin",
-      "source_name": "Clarín",
-      "category": "Actualidad",
-      "published": "2026-12-26T19:40:12+00:00",
-      "status": "propuesta"
-    },
-    {
-      "id": "9d6e0a778547f75f",
-      "title": "Corrupción en la AFA: el juez espera un peritaje clave y los testaferros de Toviggino lograron postergar sus indagatorias",
-      "link": "https://www.clarin.com/politica/corrupcion-afa-juez-espera-peritaje-clave-testaferros-toviggino-lograron-postergar-indagatorias_0_U188aqOyve.html",
-      "summary": "Rafecas aceptó el pedido de las defensas de Luciano Pantano y su madre de retrasar su declaración hasta marzo, mientras espera un estudio de la computadora de Javier Faroni. Además, el contenido del pendrive atribuido a Juan Pablo Beacon servirá como guía para profundizar la investigación, pero no como prueba válida.",
-      "source_id": "clarin",
-      "source_name": "Clarín",
-      "category": "Actualidad",
-      "published": "2026-12-26T19:27:39+00:00",
-      "status": "propuesta"
-    },
-    {
-      "id": "b18f2fb1e8858aed",
-      "title": "Luto en el fútbol italiano: murió Samuele Esposito, un jugador de 19 años",
-      "link": "https://www.clarin.com/deportes/luto-futbol-italiano-murio-samuele-esposito-jugador-19-anos_0_cYVYItxPvQ.html",
-      "summary": "El jugador del Portici, de la quinta categoría italiana, sufrió muerte súbita en la madrugada del 24 de diciembre. La noticia quedó a cargo del club, en el que, además de jugar, entrenaba a las divisiones inferiores: \"Un dolor que golpea a la familia deportiva\".",
-      "source_id": "clarin",
-      "source_name": "Clarín",
-      "category": "Actualidad",
-      "published": "2026-12-26T19:23:19+00:00",
       "status": "propuesta"
     },
     {
@@ -172,17 +249,6 @@
       "status": "propuesta"
     },
     {
-      "id": "5f825ba814f693dc",
-      "title": "Zelenski advierte de un inminente \"ataque masivo\" ruso tras el fin de la tregua navideña",
-      "link": "https://www.europapress.es/internacional/noticia-zelenski-advierte-inminente-ataque-masivo-ruso-fin-tregua-navidena-20261226182146.html",
-      "summary": "El presidente ucraniano, Volodimir Zelenski, ha advertido de que podría haber un \"ataque masivo\" ruso en las últimas horas, antes de Fin de Año, una vez finalizado el alto el fuego navideño anunciado por las partes.",
-      "source_id": "europa-press",
-      "source_name": "Europa Press",
-      "category": "Actualidad",
-      "published": "2026-12-26T17:21:46+00:00",
-      "status": "propuesta"
-    },
-    {
       "id": "4668dce5701ab00b",
       "title": "La rareza evolutiva del hoacín, el \"pájaro apestoso\" amazónico que come como una vaca",
       "link": "https://www.bbc.com/mundo/articles/cv988dnlr1ywo?at_medium=RSS&at_campaign=rss",
@@ -202,17 +268,6 @@
       "source_name": "El País",
       "category": "General",
       "published": "2026-12-26T15:36:35+00:00",
-      "status": "propuesta"
-    },
-    {
-      "id": "f9d0235d630b99cc",
-      "title": "Adam Ondra y un soplador eléctrico de hojas para secar una vía: ¿está el mundo de la escalada en roca perdiendo el norte?",
-      "link": "https://elpais.com/deportes/2026-12-26/adam-ondra-y-un-soplador-electrico-de-hojas-para-secar-una-via-esta-el-mundo-de-la-escalada-en-roca-perdiendo-el-norte.html",
-      "summary": "El mejor escalador del siglo XXI solivianta a la comunidad con un ejercicio absurdo de polución sonora irrespetuosa con el medio ambiente",
-      "source_id": "elpais",
-      "source_name": "El País",
-      "category": "General",
-      "published": "2026-12-26T15:35:01+00:00",
       "status": "propuesta"
     },
     {
@@ -285,7 +340,7 @@
       "id": "e0cc7ac4979bc08f",
       "title": "EH Bildu cree que es \"el enemigo a batir\" de PP y Vox y encara sin miedo la nueva etapa porque \"el muro acabará cayendo\"",
       "link": "https://www.europapress.es/euskadi/noticia-eh-bildu-cree-enemigo-batir-pp-vox-encara-miedo-nueva-etapa-porque-muro-acabara-cayendo-20261226120202.html",
-      "summary": "El portavoz de EH Bildu en el Congreso de los Diputados, Oskar Matute, cree que la formación soberanista será \"el enemigo a batir\" para PP y Vox, lo que considera \"un honor\", y asegura que no afronta esta nueva etapa en el Estado \"con miedo\", sino desde \"la adversidad de saber que ahora es más difícil avanzar a la velocidad\" que querría.",
+      "summary": "El portavoz de EH Bildu en el Congreso de los Diputados, Oskar Matute, cree que la formación soberanista será \"el enemigo a batir\" para PP y Vox, lo que considera \"un honor\", y asegura que no afronta esta nueva etapa en el Estado \"con miedo\", sino desde \"la adversidad de saber que ahora es más difícil avanzar a la velocidad\" que querría. \"Nos costará más o menos, pero el muro acabará cayendo\", confía.",
       "source_id": "europa-press",
       "source_name": "Europa Press",
       "category": "Actualidad",
@@ -312,17 +367,6 @@
       "source_name": "BBC Mundo",
       "category": "Internacional",
       "published": "2026-12-26T10:25:37+00:00",
-      "status": "propuesta"
-    },
-    {
-      "id": "dc1a274d6bf647e2",
-      "title": "El Supremo critica recursos \"de mala fe\" que buscan \"negocio\" y no el interés del consumidor frente a cláusulas abusivas",
-      "link": "https://www.europapress.es/nacional/noticia-supremo-critica-recursos-mala-fe-buscan-negocio-no-interes-consumidor-frente-clausulas-abusivas-20261226104851.html",
-      "summary": "El Tribunal Supremo ha recriminado que se presenten recursos \"en masa\" en nombre de afectados por cláusulas bancarias abusivas para generar honorarios, desde una \"mala fe\" con la que no se defienden los intereses del consumidor para que por la vía judicial recupere dinero, sino que se busca hacer \"negocio\" a su costa.",
-      "source_id": "europa-press",
-      "source_name": "Europa Press",
-      "category": "Actualidad",
-      "published": "2026-12-26T09:48:51+00:00",
       "status": "propuesta"
     },
     {
@@ -359,17 +403,6 @@
       "status": "propuesta"
     },
     {
-      "id": "434da455ab711ab7",
-      "title": "Las buenas noticias a nivel internacional en un 2026 marcado por los conflictos y la caída de la ayuda humanitaria",
-      "link": "https://www.europapress.es/internacional/noticia-buenas-noticias-nivel-internacional-2026-marcado-conflictos-caida-ayuda-humanitaria-20261226090250.html",
-      "summary": "El año 2026 se acerca a su final tras doce meses marcados por el aumento de los conflictos, alcanzando un año más su máximo desde la Segunda Guerra Mundial, y la continuada bajada de los niveles de ayuda internacional al desarrollo, en un contexto de crecientes necesidades que está acentuando una hiperpriorización ya muy marcada durante el último lustro.",
-      "source_id": "europa-press",
-      "source_name": "Europa Press",
-      "category": "Actualidad",
-      "published": "2026-12-26T08:02:50+00:00",
-      "status": "propuesta"
-    },
-    {
       "id": "4928ed792b2a7c8a",
       "title": "6 factores que explican el sorpresivo y espectacular colapso de la Unión Soviética hace 35 años (y su impacto hasta nuestros días)",
       "link": "https://www.bbc.com/mundo/articles/c65y178j7zx5o?at_medium=RSS&at_campaign=rss",
@@ -392,17 +425,6 @@
       "status": "propuesta"
     },
     {
-      "id": "42c5091003411756",
-      "title": "Los pasajeros de un crucero avistan un buque de guerra de Estados Unidos frente a la costa de Cuba",
-      "link": "https://elpais.com/us/2026-12-26/los-pasajeros-de-un-crucero-avistan-un-buque-de-guerra-de-estados-unidos-frente-a-la-costa-de-cuba.html",
-      "summary": "Un vídeo verificado por Reuters muestra el barco a 12 kilómetros de Playa Covarrubias, al este de la isla, en medio de una creciente tensión entre Washington y La Habana",
-      "source_id": "elpais",
-      "source_name": "El País",
-      "category": "General",
-      "published": "2026-12-26T03:43:53+00:00",
-      "status": "propuesta"
-    },
-    {
       "id": "4d0caebbd8cdf082",
       "title": "China advierte de un caos económico mundial por la ley estadounidense sobre chips",
       "link": "https://www.bbc.com/mundo/articles/cqd00edzlkgdo?at_medium=RSS&at_campaign=rss",
@@ -411,28 +433,6 @@
       "source_name": "BBC Mundo",
       "category": "Internacional",
       "published": "2026-12-26T02:22:33+00:00",
-      "status": "propuesta"
-    },
-    {
-      "id": "38c930a6fda024eb",
-      "title": "La niña de 8 años que hace más de un siglo logró que un diario de EE.UU. afirmara que Papá Noel existe",
-      "link": "https://www.bbc.com/mundo/articles/ck987z0m3ejeo?at_medium=RSS&at_campaign=rss",
-      "summary": "En 1897 un periódico de Nueva York recibió una carta con una pregunta comprometedora. La respuesta que publicó fue mucho más allá de alimentar un mito: ofreció razones para seguir creyendo.",
-      "source_id": "bbc-mundo",
-      "source_name": "BBC Mundo",
-      "category": "Internacional",
-      "published": "2026-12-25T12:03:36+00:00",
-      "status": "propuesta"
-    },
-    {
-      "id": "b82954943593ac48",
-      "title": "El Papa llama al \"despertar de las conciencias\" ante la \"oscuridad\" de \"tragedias\" como las guerras de Ucrania y Gaza",
-      "link": "https://www.europapress.es/sociedad/noticia-papa-llama-despertar-conciencias-oscuridad-tragedias-guerras-ucrania-gaza-20261225124826.html",
-      "summary": "El Papa León XIV ha llamado al \"despertar de las conciencias\" ante la \"oscuridad\" de \"tragedias\" como las guerras de Ucrania y Gaza, a lo que ha instado durante su mensaje navideño y bendición 'Urbi et Orbi' realizada este viernes, 25 de diciembre, Día de Navidad.",
-      "source_id": "europa-press",
-      "source_name": "Europa Press",
-      "category": "Actualidad",
-      "published": "2026-12-25T11:48:26+00:00",
       "status": "propuesta"
     },
     {
