@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T13:31:52.342076+00:00",
+  "generated_at": "2026-12-30T23:11:50.572146+00:00",
   "sources": [
     {
       "id": "bbc-mundo",
@@ -29,69 +29,223 @@
   ],
   "items": [
     {
+      "id": "6b4489c1999ff44d",
+      "title": "Cuba mantiene abierto un canal habitual de conversaciones con EEUU pero no hay \"negociaciones ni diálogo estructurado\"",
+      "link": "https://www.europapress.es/internacional/noticia-cuba-mantiene-abierto-canal-habitual-conversaciones-eeuu-no-hay-negociaciones-dialogo-estructurado-20261230235523.html",
+      "summary": "El Gobierno cubano insiste en que ahora mismo no hay ni \"negociaciones ni un diálogo estructurado\" con Washington tras el ataque ejecutado el pasado lunes por el Ejército estadounidense contra un presunto almacén de drones en La Habana, al contrario de lo que lleva asegurando desde entonces el secretario de Estado de Estados Unidos, Marco Rubio.",
+      "source_id": "europa-press",
+      "source_name": "Europa Press",
+      "category": "Actualidad",
+      "published": "2026-12-30T22:55:23+00:00",
+      "status": "propuesta"
+    },
+    {
+      "id": "40257898b30fa28b",
+      "title": "\"No estamos dispuestos a rendirnos y arrodillarnos ante el imperio\": el desafío del presidente Díaz-Canel a EE.UU. tras el ataque contra Cuba",
+      "link": "https://www.bbc.com/mundo/articles/c6d99lxgevw9o?at_medium=RSS&at_campaign=rss",
+      "summary": "En un programa de la radio estatal, el presidente cubano adoptó una postura desafiante dos días después de que el ejército estadounidense lanzara un ataque contra un astillero en La Habana.",
+      "source_id": "bbc-mundo",
+      "source_name": "BBC Mundo",
+      "category": "Internacional",
+      "published": "2026-12-30T22:17:28+00:00",
+      "status": "propuesta"
+    },
+    {
       "id": "cfd358ab1addb04a",
-      "title": "\"La muerte es para todos, pero no para morir de esa manera\": BBC Mundo en San Vicente, una de las localidades de Ecuador más afectadas por el fenómeno de El Niño",
+      "title": "\"El agua llenaba las casas hasta el techo\": la destrucción que deja El Niño en la costa de Ecuador con decenas de muertos y miles de damnificados",
       "link": "https://www.bbc.com/mundo/articles/cx1llp0peeepo?at_medium=RSS&at_campaign=rss",
       "summary": "La provincia ecuatoriana de Manabí ha sido una de las más afectadas por el fenómeno climatológico. En esta localidad, dos aluviones en menos de dos semanas dejaron 29 muertos.",
       "source_id": "bbc-mundo",
       "source_name": "BBC Mundo",
       "category": "Internacional",
-      "published": "2026-12-30T13:26:31+00:00",
+      "published": "2026-12-30T20:53:34+00:00",
       "status": "propuesta"
     },
     {
-      "id": "741e6c81acda4eb2",
-      "title": "Diógenes Vinicius da Silva, de su mejor temporada en el Santos al trágico accidente en el que murió junto a su hijo de once meses y su madre",
-      "link": "https://www.clarin.com/deportes/diogenes-vinicius-da-silva-mejor-temporada-santos-tragico-accidente-murio-junto-toda-familia_0_hn5KgPHi7c.html",
-      "summary": "El futbolista de Santos estaba de vacaciones junto a sus allegados cuando dos embarcaciones chocaron en Praia dos Ossos y varios pasajeros cayeron al agua. En el trágico episodio también perdieron la vida la madre del deportista, su bebé de casi un año y la niñera familiar.",
+      "id": "6d30ea2a7e0d0b94",
+      "title": "Muere a los 25 años Diógenes, arquero del Santos de Brasil, en un accidente de lancha junto a su hijo de 11 meses y su madre",
+      "link": "https://www.bbc.com/mundo/articles/cv0ll0w960wno?at_medium=RSS&at_campaign=rss",
+      "summary": "Además del futbolista, en el accidente también murieron su hijo, Miguel, de 11 meses; su madre, Vilma Maria Silva, y la niñera del bebé, Kátia Regina Nunes.",
+      "source_id": "bbc-mundo",
+      "source_name": "BBC Mundo",
+      "category": "Internacional",
+      "published": "2026-12-30T20:47:13+00:00",
+      "status": "propuesta"
+    },
+    {
+      "id": "4d11fbf104566ffe",
+      "title": "Muere un hombre tras sufrir una caída cuando trabajaba en una obra",
+      "link": "https://www.20minutos.es/andalucia/malaga/muere-un-hombre-tras-sufrir-una-caida-cuando-trabajaba-una-obra-mijas_7079311_0.html",
+      "summary": "El suceso ha ocurrido sobre las 17.30 horas en Urbanización Vereda Sol, en el Sitio de Calahonda.",
+      "source_id": "20minutos",
+      "source_name": "20minutos",
+      "category": "General",
+      "published": "2026-12-30T20:31:22+00:00",
+      "status": "propuesta"
+    },
+    {
+      "id": "fc689f4343fb7517",
+      "title": "Trump notificó al Congreso del ataque a Cuba un día después del bombardeo pero dentro del tiempo estipulado por ley",
+      "link": "https://www.europapress.es/internacional/noticia-trump-notifico-congreso-ataque-cuba-dia-despues-bombardeo-dentro-tiempo-estipulado-ley-20261230212319.html",
+      "summary": "El presidente de Estados Unidos, Donald Trump, informó por escrito al Congreso del ataque del lunes contra una instalación militar en La Habana un día después de que ocurriera el bombardeo, dentro del plazo límite de 48 horas estipulado por la ley estadounidense.",
+      "source_id": "europa-press",
+      "source_name": "Europa Press",
+      "category": "Actualidad",
+      "published": "2026-12-30T20:23:19+00:00",
+      "status": "propuesta"
+    },
+    {
+      "id": "9974549489c1b2be",
+      "title": "Un ejecutivo de la empresa propietaria de Gucci se disculpa por decir que \"ordeñan\" como vacas a sus ricos clientes",
+      "link": "https://www.bbc.com/mundo/articles/cw244q57l40vo?at_medium=RSS&at_campaign=rss",
+      "summary": "La empresa Kering señaló en los medios de comunicación que los comentarios de De Meo \"no reflejan el fondo ni el espíritu del debate\".",
+      "source_id": "bbc-mundo",
+      "source_name": "BBC Mundo",
+      "category": "Internacional",
+      "published": "2026-12-30T20:11:28+00:00",
+      "status": "propuesta"
+    },
+    {
+      "id": "00740ea7678899a3",
+      "title": "Cientos de personas salen a la calle contra el ataque de EEUU a Cuba: \"No queremos ser colonia norteamericana\"",
+      "link": "https://www.20minutos.es/madrid/cientos-personas-marchan-madrid-contra-ataque-eeuu-cuba-no-queremos-ser-una-colonia-norteamericana_7079285_0.html",
+      "summary": "La concentración ha arrancado en la glorieta de Atocha a las 19.00 horas para concluir en la plaza de Jacinto Benavente.",
+      "source_id": "20minutos",
+      "source_name": "20minutos",
+      "category": "General",
+      "published": "2026-12-30T19:42:16+00:00",
+      "status": "propuesta"
+    },
+    {
+      "id": "cc7ec05cb1f9a0e2",
+      "title": "Quiniela de Córdoba: resultado del sorteo de la Matutina de hoy, miércoles 30 de diciembre",
+      "link": "https://www.clarin.com/loterias-y-quinielas/quiniela-cordoba-resultado-sorteo-matutina-hoy-miercoles-30-diciembre_0_GckNelyGlL.html",
+      "summary": "Conocé los números ganadores, cuáles salieron hoy a la cabeza y todo lo que necesitás saber.",
       "source_id": "clarin",
       "source_name": "Clarín",
       "category": "Actualidad",
-      "published": "2026-12-30T13:07:00+00:00",
+      "published": "2026-12-30T19:21:55+00:00",
+      "status": "propuesta"
+    },
+    {
+      "id": "63eac571062488a6",
+      "title": "Piazzolla y el tango, en la escala de Japón",
+      "link": "https://www.clarin.com/opinion/piazzolla-tango-escala-japon_0_Kl0DAFfMq1.html",
+      "summary": "La vigencia del género en el Lejano Oriente.",
+      "source_id": "clarin",
+      "source_name": "Clarín",
+      "category": "Actualidad",
+      "published": "2026-12-30T19:19:37+00:00",
+      "status": "propuesta"
+    },
+    {
+      "id": "3c477074f60fa3de",
+      "title": "José Luis López Fernández, El Turronero, sobre su éxito empresarial: \"Empecé vendiendo turrones, luego seguros y a los 30 años descubrí que el dinero estaba en el negocio inmobiliario\"",
+      "link": "https://www.clarin.com/internacional/jose-luis-lopez-fernandez-turronero-exito-empresarial-empece-vendiendo-turrones-luego-seguros-30-anos-descubri-dinero-negocio-inmobiliario_0_ivdPLXdGbM.html",
+      "summary": "El empresario español repasó sus comienzos y recordó el episodio judicial que le hizo replantearse su manera de hacer negocios. Antes de relacionarse con numerosas celebridades, el lazo con sus padres y la venta de turrones lo marcó profundamente.",
+      "source_id": "clarin",
+      "source_name": "Clarín",
+      "category": "Actualidad",
+      "published": "2026-12-30T19:10:54+00:00",
+      "status": "propuesta"
+    },
+    {
+      "id": "f2b013d22ab61aec",
+      "title": "El banco Nación y su propuesta para impulsar el turismo interno",
+      "link": "https://www.clarin.com/economia/banco-nacion-propuesta-impulsar-turismo-interno_0_UOj2t17X6L.html",
+      "summary": "El programa “Más Verano BNA 2027” ofrece beneficios y financiación para aprovechar el potencial turístico de la Argentina.",
+      "source_id": "clarin",
+      "source_name": "Clarín",
+      "category": "Actualidad",
+      "published": "2026-12-30T19:10:48+00:00",
+      "status": "propuesta"
+    },
+    {
+      "id": "86d90ab273837cbe",
+      "title": "El insólito objeto que cayó del cielo frente a la residencia del gobernador de Mendoza",
+      "link": "https://www.clarin.com/sociedad/insolito-objeto-cayo-cielo-frente-residencia-gobernador-mendoza_0_XfAGQRTXGu.html",
+      "summary": "Un fuerte estruendo sorprendió a los habitantes de una vivienda en La Puntilla, en Luján de Cuyo. El objeto destrozó parte de un invernadero y estuvo a punto de alcanzar a dos trabajadores.",
+      "source_id": "clarin",
+      "source_name": "Clarín",
+      "category": "Actualidad",
+      "published": "2026-12-30T19:04:22+00:00",
+      "status": "propuesta"
+    },
+    {
+      "id": "4e47ab018bbe13bf",
+      "title": "Cayetana Álvarez de Toledo, de 52 años, sobre su vínculo con Máxima de Holanda: \"Es muy amiga de mi hermana. Hemos pasado muchos veranos de infancia juntas en casa de mi abuela\"",
+      "link": "https://www.clarin.com/internacional/cayetana-alvarez-toledo-52-anos-vinculo-maxima-holanda-amiga-hermana-pasado-veranos-infancia-juntas-casa-abuela_0_kqAeYQTKu5.html",
+      "summary": "La nueva presidenta del Congreso de los Diputados de España pasó parte de su infancia y adolescencia en la Argentina. Durante los años que vivió en el país, conoció a la actual reina de los Países Bajos.",
+      "source_id": "clarin",
+      "source_name": "Clarín",
+      "category": "Actualidad",
+      "published": "2026-12-30T19:01:37+00:00",
+      "status": "propuesta"
+    },
+    {
+      "id": "789047041e68a4a9",
+      "title": "Escuelas secundarias bonaerenses: cuál será el límite de materias pendientes y cómo serán las nuevas evaluaciones",
+      "link": "https://www.clarin.com/informacion-general/escuelas-secundarias-bonaerenses-limite-materias-pendientes-nuevas-evaluaciones_0_MaysCRQ0Tz.html",
+      "summary": "Los estudiantes conservarán las materias aprobadas aunque superen el límite de asignaturas pendientes. La reforma tendrá un período de transición durante 2027 y se aplicará en 2028.",
+      "source_id": "clarin",
+      "source_name": "Clarín",
+      "category": "Actualidad",
+      "published": "2026-12-30T19:01:37+00:00",
+      "status": "propuesta"
+    },
+    {
+      "id": "5bf48b338d259374",
+      "title": "Quiniela de Santa Fe: resultado del sorteo de la Matutina de hoy, miércoles 30 de diciembre",
+      "link": "https://www.clarin.com/loterias-y-quinielas/quiniela-santa-fe-resultado-sorteo-matutina-hoy-miercoles-30-diciembre_0_D7afVu6E8n.html",
+      "summary": "Conocé los números ganadores, cuáles salieron hoy a la cabeza y todo lo que necesitás saber.",
+      "source_id": "clarin",
+      "source_name": "Clarín",
+      "category": "Actualidad",
+      "published": "2026-12-30T18:51:23+00:00",
+      "status": "propuesta"
+    },
+    {
+      "id": "364ddd3c4d479128",
+      "title": "Por qué la moneda de Bolivia fue la que más se depreció en el mundo en 2026 (y qué revela sobre la economía del país)",
+      "link": "https://www.bbc.com/mundo/articles/cq0mmznynl1lo?at_medium=RSS&at_campaign=rss",
+      "summary": "Los años de prosperidad económica de Bolivia han dado paso a una etapa de inflación, recesión e incertidumbre que pone a prueba al nuevo gobierno de Rodrigo Paz.",
+      "source_id": "bbc-mundo",
+      "source_name": "BBC Mundo",
+      "category": "Internacional",
+      "published": "2026-12-30T17:30:49+00:00",
+      "status": "propuesta"
+    },
+    {
+      "id": "e50a20c5ef483a08",
+      "title": "Piden cuatro años de cárcel para José Elías, propietario de La Sirena, por levantar su mansión en suelo protegido",
+      "link": "https://www.20minutos.es/cataluna/barcelona/piden-cuatro-anos-carcel-para-empresario-jose-elias-dueno-sirena-por-levantar-su-mansion-suelo-protegido_7079238_0.html",
+      "summary": "Según la Fiscalía, el millonario construyó su vivienda en una finca de especial protección por su interés natural y agrario, sin licencia municipal.",
+      "source_id": "20minutos",
+      "source_name": "20minutos",
+      "category": "General",
+      "published": "2026-12-30T17:07:06+00:00",
+      "status": "propuesta"
+    },
+    {
+      "id": "5c59c96346c56c96",
+      "title": "Díaz-Canel asegura que Cuba no va a “plegarse y rendirse o arrodillarse” ante Estados Unidos",
+      "link": "https://elpais.com/america/2026-12-30/diaz-canel-asegura-que-cuba-no-va-plegarse-y-rendirse-o-arrodillarse-ante-estados-unidos.html",
+      "summary": "El presidente cubano dice que rendirse a la presión de Washington tras el ataque al astillero sería una “humillación” para la nación y la Revolución",
+      "source_id": "elpais",
+      "source_name": "El País",
+      "category": "General",
+      "published": "2026-12-30T15:30:36+00:00",
       "status": "propuesta"
     },
     {
       "id": "81a2ffdbadf5bc88",
       "title": "Elma Saiz acusa al PP y Vox de negociar de forma \"clandestina\" y evita decir si se presentará a las primarias del PSOE",
       "link": "https://www.20minutos.es/nacional/elma-saiz-acusa-pp-vox-negociar-forma-clandestina-evita-decir-si-se-presentara-las-primarias-psoe_7079130_0.html",
-      "summary": "La portavoz del Gobierno en funciones critica que a dos semanas de la investidura \"todavía no sepamos\" si Feijóo gobernará en solitario o con Abascal.",
+      "summary": "La portavoz del Gobierno en funciones critica que a dos semanas de la investidura \"todavía no sepamos\" si Feijóo gobernará en solitario o con Abascal. Armengol dice que el PSOE utilizará \"todas las fórmulas políticas y jurídicas\" para impedir que se prohíban las lenguas cooficiales en el Congreso.",
       "source_id": "20minutos",
       "source_name": "20minutos",
       "category": "General",
       "published": "2026-12-30T13:05:21+00:00",
-      "status": "propuesta"
-    },
-    {
-      "id": "bf81ba01b141017a",
-      "title": "La pelea por la caja sindical: un juez ordenó mantener los aportes de los trabajadores no afiliados a la UOM",
-      "link": "https://www.clarin.com/politica/pelea-caja-sindical-juez-ordeno-mantener-aportes-trabajadores-afiliados-uom_0_ez66pd2XkZ.html",
-      "summary": "El gremio intervenido judicialmente recaudó en noviembre más de $1.429 millones por ese concepto. Una cámara empresaria había advertido que dejaría de realizar los descuentos a partir de enero. La decisión se conoce en medio de la investigación por presuntas irregularidades durante la gestión de Abel Furlán.",
-      "source_id": "clarin",
-      "source_name": "Clarín",
-      "category": "Actualidad",
-      "published": "2026-12-30T13:03:11+00:00",
-      "status": "propuesta"
-    },
-    {
-      "id": "01c6c84d8253c651",
-      "title": "España será el único país europeo desde el que se podrá apreciar el \"eclipse del siglo\" en 2027: cuándo será y cuáles son las mejores ciudades para verlo",
-      "link": "https://www.clarin.com/internacional/espana-unico-pais-europeo-podra-apreciar-eclipse-siglo-2027-mejores-ciudades-verlo_0_ovUHELS5rF.html",
-      "summary": "Será el segundo de los tres fenómenos astronómicos que forman parte del denominado \"trío ibérico de eclipses\". El evento podría atraer a miles de turistas al sur del territorio español.",
-      "source_id": "clarin",
-      "source_name": "Clarín",
-      "category": "Actualidad",
-      "published": "2026-12-30T13:01:51+00:00",
-      "status": "propuesta"
-    },
-    {
-      "id": "6b2e6bf00b6b1ceb",
-      "title": "Nicole Neumann publicó una llamativa imagen en medio de rumores de separación de Manuel Urcera",
-      "link": "https://www.clarin.com/fama/nicole-neumann-publico-llamativa-imagen-medio-rumores-separacion-manuel-urcera_0_Z3OFThL7Fm.html",
-      "summary": "La modelo compartió una imagen creada con inteligencia artificial. Luego de que trascendieran detalles de una posible crisis con el piloto.",
-      "source_id": "clarin",
-      "source_name": "Clarín",
-      "category": "Actualidad",
-      "published": "2026-12-30T12:56:25+00:00",
       "status": "propuesta"
     },
     {
@@ -103,61 +257,6 @@
       "source_name": "El País",
       "category": "General",
       "published": "2026-12-30T12:53:19+00:00",
-      "status": "propuesta"
-    },
-    {
-      "id": "2d2af8d65c08a42a",
-      "title": "Julieta Prandi y Emanuel Ortega hablaron de su reencuentro, a tres meses de su separación: \"Quedó el diálogo abierto\"",
-      "link": "https://www.clarin.com/fama/julieta-prandi-emanuel-ortega-hablaron-reencuentro-meses-separacion-quedo-dialogo-abierto_0_yIcfvdxdRL.html",
-      "summary": "La modelo dio precisiones sobre la charla que mantuvieron y desmintió algunas versiones que circularon. El cantante también se refirió a la ruptura y recordó su historia juntos.",
-      "source_id": "clarin",
-      "source_name": "Clarín",
-      "category": "Actualidad",
-      "published": "2026-12-30T12:51:51+00:00",
-      "status": "propuesta"
-    },
-    {
-      "id": "6cd73d870f444448",
-      "title": "10 historias de familias múltiples, amor y resiliencia que te contamos en 2026 y vale la pena volver a leer",
-      "link": "https://www.clarin.com/relaciones/10-historias-familias-multiples-amor-resiliencia-contamos-2026-vale-pena-volver-leer_0_qkXd6CEDp1.html",
-      "summary": "Trigemelas, cuatrillizos e historias de amor que parecían imposibles. Un repaso por las historias destacadas de 2026.",
-      "source_id": "clarin",
-      "source_name": "Clarín",
-      "category": "Actualidad",
-      "published": "2026-12-30T12:48:24+00:00",
-      "status": "propuesta"
-    },
-    {
-      "id": "79326ce1121dcee1",
-      "title": "Luto en el fútbol: hallaron el cuerpo de Diógenes da Silva, el arquero de Santos que había desaparecido tras un accidente de lancha en Búzios",
-      "link": "https://www.clarin.com/deportes/hallaron-cuerpo-diogenes-vinicius-da-silva-arquero-santos-desaparecido-accidente-lancha-buzios_0_mtm9CTliUQ.html",
-      "summary": "El futbolista era buscado desde ayer. También murieron su hijo de apenas 11 meses, la madre del deportista y la niñera que cuidaba al pequeño.",
-      "source_id": "clarin",
-      "source_name": "Clarín",
-      "category": "Actualidad",
-      "published": "2026-12-30T12:46:59+00:00",
-      "status": "propuesta"
-    },
-    {
-      "id": "3c54a9e7b6d98dab",
-      "title": "¿Puede la dieta debilitar o fortalecer la salud mental?",
-      "link": "https://www.clarin.com/new-york-times-international-weekly/puede-dieta-debilitar-fortalecer-salud-mental_0_BRQrdw2swl.html",
-      "summary": "A los psiquiatras les intriga esa posibilidad, pero la evidencia dista mucho de ser concluyente.",
-      "source_id": "clarin",
-      "source_name": "Clarín",
-      "category": "Actualidad",
-      "published": "2026-12-30T12:46:33+00:00",
-      "status": "propuesta"
-    },
-    {
-      "id": "62d50171380cd4ce",
-      "title": "Prisión provisional para el joven detenido como presunto autor del ciberataque a la DGT",
-      "link": "https://www.europapress.es/catalunya/noticia-prision-provisional-joven-detenido-presunto-autor-ciberataque-dgt-20261230134039.html",
-      "summary": "La plaza 3 del Tribunal de Instancia de Barcelona, en funciones de guardia, ha ordenado prisión provisional comunicada y sin fianza para el joven detenido el martes como presunto autor del ciberataque que ha afectado a los servicios de la Dirección General de Tráfico (DGT).",
-      "source_id": "europa-press",
-      "source_name": "Europa Press",
-      "category": "Actualidad",
-      "published": "2026-12-30T12:40:39+00:00",
       "status": "propuesta"
     },
     {
@@ -205,58 +304,36 @@
       "status": "propuesta"
     },
     {
-      "id": "7a8a912f4b96dadf",
-      "title": "Babuinos majestuosos y un elefante en duelo: las mejores fotos de naturaleza de 2026",
-      "link": "https://www.bbc.com/mundo/articles/cm1wwnz25wv9o?at_medium=RSS&at_campaign=rss",
-      "summary": "Los editores de la BBC seleccionaron las fotografías más llamativas de este año que además revelan escenas únicas y emotivas.",
-      "source_id": "bbc-mundo",
-      "source_name": "BBC Mundo",
-      "category": "Internacional",
-      "published": "2026-12-30T10:38:40+00:00",
+      "id": "388258ceb4fada79",
+      "title": "Sánchez retoma su agenda pública para rendir homenaje a Azaña",
+      "link": "https://elpais.com/espana/2026-12-30/sanchez-retoma-su-agenda-publica-para-rendir-homenaje-a-azana.html",
+      "summary": "El presidente en funciones ya visitó en 2019 y 2021 el cementerio francés donde el presidente de la Segunda República fue enterrado en el exilio",
+      "source_id": "elpais",
+      "source_name": "El País",
+      "category": "General",
+      "published": "2026-12-30T10:43:51+00:00",
       "status": "propuesta"
     },
     {
-      "id": "0cd50055577a19d8",
-      "title": "La DGT recuerda que no solicita el pago de multas por email o SMS ante un fraude de phishing y smishing",
-      "link": "https://www.europapress.es/sociedad/noticia-dgt-recuerda-no-solicita-pago-multas-email-sms-fraude-phishing-smishing-20261230110633.html",
-      "summary": "La Dirección General de Tráfico (DGT) ha alertado de un fraude de phishing y smishing y ha recordado que no envía notificaciones de pago de multas por email o SMS.",
+      "id": "419ec45f21469795",
+      "title": "Armengol pide a la militancia del PSOE defender el legado de Sánchez y movilizarse ya para ganar las elecciones de mayo",
+      "link": "https://www.europapress.es/nacional/noticia-armengol-pide-militancia-psoe-defender-legado-sanchez-movilizarse-ya-ganar-elecciones-mayo-20261230113841.html",
+      "summary": "Afirma que se abre una etapa en el partido, que deberá responder a la \"embestida reaccionaria\" del previsible gobierno de PP y Vox",
       "source_id": "europa-press",
       "source_name": "Europa Press",
       "category": "Actualidad",
-      "published": "2026-12-30T10:06:33+00:00",
+      "published": "2026-12-30T10:38:41+00:00",
       "status": "propuesta"
     },
     {
-      "id": "761dc64b56ec60df",
-      "title": "La DGT restablecerá todos sus servicios de forma progresiva tras el ciberataque y amplía el plazo para pagar multas",
-      "link": "https://www.europapress.es/sociedad/noticia-dgt-restablecera-todos-servicios-forma-progresiva-ciberataque-amplia-plazo-pagar-multas-20261230110614.html",
-      "summary": "La Dirección General de Tráfico (DGT) restablecerá todos sus servicios telemáticos afectados tras el ciberataque que sufrió el pasado 18 de diciembre y por el cual ha tenido que tomar distintas medidas como ampliar los términos y los plazos de todos los procedimientos administrativos relativos a vehículos, conductores y sanciones hasta que se restablezca el servicio con seguridad.",
-      "source_id": "europa-press",
-      "source_name": "Europa Press",
-      "category": "Actualidad",
-      "published": "2026-12-30T10:06:14+00:00",
-      "status": "propuesta"
-    },
-    {
-      "id": "70aafda211df8e7b",
-      "title": "El régimen cubano aumenta la represión tras el ataque de EEUU mientras Trump reconoce contactos con La Habana sin desvelar detalles",
-      "link": "https://www.20minutos.es/internacional/regimen-cubano-aumenta-represion-tras-ataque-eeuu-mientras-trump-reconoce-contactos-con-habana-sin-desvelar-detalles_7079008_0.html",
-      "summary": "El presidente estadounidense insiste en que hay \"muy buenas conversaciones\" con los castristas, pero no da nombres; las ONG avisan de detenciones arbitrarias.",
+      "id": "867ceaf0d62755d2",
+      "title": "Tráfico recupera parte de la matriculación de vehículos tras el 'hackeo' y amplía el plazo para pagar las multas",
+      "link": "https://www.20minutos.es/lainformacion/economia-y-finanzas/dgt-recupera-parte-matriculacion-vehiculos-tras-ciberataque-pero-mantiene-limitados-sus-servicios-telematicos_7078992_0.html",
+      "summary": "La suspensión de los servicios telemáticos se adoptó como medida preventiva para contener el ataque, proteger la información de los ciudadanos y evitar que pudiera comprometer también a otras administraciones y entidades.",
       "source_id": "20minutos",
       "source_name": "20minutos",
       "category": "General",
-      "published": "2026-12-30T09:44:34+00:00",
-      "status": "propuesta"
-    },
-    {
-      "id": "22211efc5f3caabf",
-      "title": "Alina Fernández, hija de Fidel Castro, tras el ataque de EEUU: \"Ningún cubano con sentido común quisiera seguir viviendo en la miseria\"",
-      "link": "https://www.20minutos.es/internacional/alina-fernandez-hija-fidel-castro-tras-ataque-eeuu-ningun-cubano-con-sentido-comun-quisiera-seguir-viviendo-miseria_7079005_0.html",
-      "summary": "Alina Fernández acusa al Gobierno cubano de haber llenado Estados Unidos de espías y pide a sus dirigentes que reconozcan que \"han perdido\".",
-      "source_id": "20minutos",
-      "source_name": "20minutos",
-      "category": "General",
-      "published": "2026-12-30T09:29:39+00:00",
+      "published": "2026-12-30T09:30:57+00:00",
       "status": "propuesta"
     },
     {
@@ -293,47 +370,25 @@
       "status": "propuesta"
     },
     {
-      "id": "d6d6b9e54f928f01",
-      "title": "Ataque de EEUU a Cuba, en directo | Air Europa cancela todos sus vuelos entre Madrid y La Habana hasta el 4 de enero",
-      "link": "https://www.20minutos.es/internacional/directo-ultimas-noticias-eeuu-ataca-cuba-trump-habana_7078959_6.html",
-      "summary": "Últimas noticias del ataque de EEUU a Cuba: repercusiones políticas, económicas y sociales y reacciones de Donald Trump y Miguel Díaz-Canel.",
+      "id": "eb2a3cfdff3b7544",
+      "title": "Detenido en Barcelona un 'hacker' chino de 21 años por el ciberataque a la DGT, que paralizó las matriculaciones",
+      "link": "https://www.20minutos.es/cataluna/barcelona/detenido-barcelona-presunto-autor-ciberataque-los-servicios-dgt_7078953_0.html",
+      "summary": "El arrestado, que ha ingresado en prisión provisional sin fianza, utilizó presuntamente una herramienta de inteligencia artificial ofensiva capaz de automatizar distintas fases de un ciberataque.",
       "source_id": "20minutos",
       "source_name": "20minutos",
       "category": "General",
-      "published": "2026-12-30T07:29:55+00:00",
+      "published": "2026-12-30T07:10:57+00:00",
       "status": "propuesta"
     },
     {
       "id": "a9eb5c146a02a643",
       "title": "Trump se envuelve en el abrazo de la ultraderecha latinoamericana tras su criticado ataque contra Cuba",
       "link": "https://elpais.com/us/2026-12-30/trump-se-envuelve-en-el-abrazo-de-la-ultraderecha-latinoamericana-tras-su-ataque-contra-cuba.html",
-      "summary": "En una deslucida cita a la que faltaron varios dirigentes de la región, el presidente estadounidense asegura que su Gobierno habla con los dirigentes de La Habana “cada día” tras el bombardeo",
+      "summary": "En una deslucida cita a la que faltaron varios dirigentes de la región, el presidente de EE UU asegura que su Gobierno habla con La Habana “cada día” tras el bombardeo",
       "source_id": "elpais",
       "source_name": "El País",
       "category": "General",
       "published": "2026-12-30T06:51:40+00:00",
-      "status": "propuesta"
-    },
-    {
-      "id": "20a177a2a1167cb4",
-      "title": "¿Ha elegido Trump a su Delcy cubana ? Estos son los nombres que suenan ya para una sucesión del castrismo",
-      "link": "https://www.20minutos.es/internacional/tiene-trump-una-delcy-cubana-para-tomar-poder-como-ha-hecho-venezuela-los-nombres-que-suenan-ya-para-una-sucesion_7078673_0.html",
-      "summary": "\"Tenemos muchas personas interesantes con las que estamos hablando\", asegura Trump.",
-      "source_id": "20minutos",
-      "source_name": "20minutos",
-      "category": "General",
-      "published": "2026-12-30T06:04:15+00:00",
-      "status": "propuesta"
-    },
-    {
-      "id": "e92646b203381db4",
-      "title": "Los cubanos en España, entre la esperanza y la incertidumbre: \"Llevamos años soñando con esto\"",
-      "link": "https://www.20minutos.es/madrid/los-cubanos-espana-entre-esperanza-incertidumbre-tras-ataque-eeuu-llevamos-anos-sonando-con-esto_7078383_0.html",
-      "summary": "Cuatro habaneros cuentan a 20minutos cómo viven desde la distancia la ofensiva estadounidense y qué posibilidades ven de que caiga el castrismo.",
-      "source_id": "20minutos",
-      "source_name": "20minutos",
-      "category": "General",
-      "published": "2026-12-30T06:03:45+00:00",
       "status": "propuesta"
     },
     {
@@ -345,6 +400,17 @@
       "source_name": "20minutos",
       "category": "General",
       "published": "2026-12-30T06:02:33+00:00",
+      "status": "propuesta"
+    },
+    {
+      "id": "a3ded2110c6f3f51",
+      "title": "Ascienden a ocho los muertos tras el derrumbe de un edificio en Leverkusen, Alemania",
+      "link": "https://www.europapress.es/internacional/noticia-ascienden-seis-muertos-derrumbe-edificio-leverkusen-alemania-20261230062221.html",
+      "summary": "El balance de muertos a causa del derrumbe de un edificio de viviendas registrado el lunes en la ciudad alemana de Leverkusen ha aumentado a ocho, tras el hallazgo de dos cadáveres durante las últimas horas, según han confirmado los bomberos, que han asegurado que ya no hay desaparecidos bajo los escombros.",
+      "source_id": "europa-press",
+      "source_name": "Europa Press",
+      "category": "Actualidad",
+      "published": "2026-12-30T05:22:21+00:00",
       "status": "propuesta"
     },
     {
@@ -363,17 +429,6 @@
       "title": "El juez Ignacio de Torres Guajardo, un karateka de cinturón negro al frente del juicio contra Begoña Gómez",
       "link": "https://elpais.com/espana/2026-12-30/el-juez-ignacio-de-torres-guajardo-un-karateka-de-cinturon-negro-al-frente-del-juicio-contra-begona-gomez.html",
       "summary": "El magistrado de la Audiencia de Madrid, de la asociación moderada Francisco de Vitoria, lleva más de 25 años en la carrera judicial y tiene una tesis doctoral sobre las víctimas de los delitos sexuales",
-      "source_id": "elpais",
-      "source_name": "El País",
-      "category": "General",
-      "published": "2026-12-30T04:30:01+00:00",
-      "status": "propuesta"
-    },
-    {
-      "id": "2f9df38e00b19f0a",
-      "title": "Madrid concede ocho semanas extra de permiso de maternidad a las empleadas municipales y solo una a los hombres",
-      "link": "https://elpais.com/espana/madrid/2026-12-30/madrid-concede-ocho-semanas-extra-de-permiso-de-maternidad-a-las-empleadas-municipales-mujeres-y-solo-una-a-los-hombres.html",
-      "summary": "Un trabajador que adoptó una niña denuncia la desigualdad entre padres y madres, una diferencia que el consistorio atribuye al convenio de 2019 y que los sindicatos sostienen que puede actualizarse sin necesidad de renegociarlo",
       "source_id": "elpais",
       "source_name": "El País",
       "category": "General",
@@ -403,50 +458,6 @@
       "status": "propuesta"
     },
     {
-      "id": "4615b5740306484e",
-      "title": "Trump promete una \"Cuba libre\" y avisa de que su paciencia \"no es ilimitada\"",
-      "link": "https://www.europapress.es/internacional/noticia-trump-asegura-rubio-mantiene-muy-buenas-conversaciones-cuba-reserva-todas-opciones-20261230023116.html",
-      "summary": "El mandatario asegura que Rubio mantiene \"muy buenas conversaciones\" con Cuba y se reserva \"todas las opciones\" para defender al país",
-      "source_id": "europa-press",
-      "source_name": "Europa Press",
-      "category": "Actualidad",
-      "published": "2026-12-30T01:31:16+00:00",
-      "status": "propuesta"
-    },
-    {
-      "id": "430e830480c03d61",
-      "title": "Miedo, incertidumbre y lágrimas en Casablanca tras el bombardeo de Trump",
-      "link": "https://elpais.com/america/2026-12-29/miedo-incertidumbre-y-lagrimas-en-casablanca-tras-el-bombardeo-de-trump.html",
-      "summary": "Los vecinos del barrio atacado en La Habana temen otro bombardeo y piden al exilio que no celebre la agresión",
-      "source_id": "elpais",
-      "source_name": "El País",
-      "category": "General",
-      "published": "2026-12-29T22:25:46+00:00",
-      "status": "propuesta"
-    },
-    {
-      "id": "cf18bef26b1a3834",
-      "title": "Por qué los expertos concluyen que el ataque de EE.UU. a Cuba es ilegal bajo el derecho internacional",
-      "link": "https://www.bbc.com/mundo/articles/cmkgg1y2vxgeo?at_medium=RSS&at_campaign=rss",
-      "summary": "Expertos en derecho internacional, el secretario general de la ONU y varios países califican el ataque de Washington en La Habana como una violación a la legalidad. EE.UU. lo justifica con el argumento de que las armas de Cuba amenazaban su seguridad nacional.",
-      "source_id": "bbc-mundo",
-      "source_name": "BBC Mundo",
-      "category": "Internacional",
-      "published": "2026-12-29T21:48:51+00:00",
-      "status": "propuesta"
-    },
-    {
-      "id": "142afe3409da8fc4",
-      "title": "El niño de 11 años elegido como líder budista de Mongolia que provoca la ira de China",
-      "link": "https://www.bbc.com/mundo/articles/ckzddnqy22yeo?at_medium=RSS&at_campaign=rss",
-      "summary": "En 2023, el Dalái Lama reconoció públicamente al niño como el último miembro del linaje Bogd.",
-      "source_id": "bbc-mundo",
-      "source_name": "BBC Mundo",
-      "category": "Internacional",
-      "published": "2026-12-29T21:44:30+00:00",
-      "status": "propuesta"
-    },
-    {
       "id": "8bdae5147225dcd8",
       "title": "Veinte años del atentado mortal de ETA en la T4 de Barajas y el malogrado \"alto el fuego permanente\" de la banda",
       "link": "https://www.europapress.es/nacional/noticia-veinte-anos-atentado-mortal-eta-t4-barajas-malogrado-alto-fuego-permanente-banda-20261229145246.html",
@@ -455,17 +466,6 @@
       "source_name": "Europa Press",
       "category": "Actualidad",
       "published": "2026-12-29T13:52:46+00:00",
-      "status": "propuesta"
-    },
-    {
-      "id": "961edc65bef8cb18",
-      "title": "Por qué a Trump le será difícil replicar en Cuba el modelo de Venezuela",
-      "link": "https://www.bbc.com/mundo/articles/cq0llz3k80rzo?at_medium=RSS&at_campaign=rss",
-      "summary": "La captura de Nicolás Maduro en Venezuela abrió una nueva etapa de presión estadounidense sobre Cuba. Pero las diferencias políticas, militares e institucionales hacen mucho más difícil que Trump repita con éxito la fórmula venezolana en la isla.",
-      "source_id": "bbc-mundo",
-      "source_name": "BBC Mundo",
-      "category": "Internacional",
-      "published": "2026-12-29T13:11:33+00:00",
       "status": "propuesta"
     }
   ]
