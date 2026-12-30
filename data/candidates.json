@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T22:58:49.792975+00:00",
+  "generated_at": "2026-12-30T04:36:28.030944+00:00",
   "sources": [
     {
       "id": "bbc-mundo",
@@ -29,47 +29,113 @@
   ],
   "items": [
     {
-      "id": "476eaa7974433617",
-      "title": "Ataque de EE UU a Cuba, en vivo | Cuba acusa en la ONU a EE UU de entrar en otra “guerra sin sentido de consecuencias incalculables”",
-      "link": "https://elpais.com/america/2026-12-29/ataque-de-ee-uu-a-cuba-en-vivo.html",
-      "summary": "Guterres condena la acción militar en la reunión del Consejo de Seguridad: “Constituye una violación del derecho internacional”| El embajador de EE UU defiende la operación | La UE expresa “preocupación” por el ataque, pero evita condenarlo",
-      "source_id": "elpais",
-      "source_name": "El País",
-      "category": "General",
-      "published": "2026-12-29T22:48:22+00:00",
+      "id": "84400f750bceda1e",
+      "title": "La ansiedad y los temores de los cubanos ante lo que podría suceder tras los ataques de EE.UU. en La Habana",
+      "link": "https://www.bbc.com/mundo/articles/cmwyyd25ljdro?at_medium=RSS&at_campaign=rss",
+      "summary": "El ataque estadounidense a un astillero en La Habana ha generado incertidumbre entre los cubanos sobre lo que sucederá a continuación.",
+      "source_id": "bbc-mundo",
+      "source_name": "BBC Mundo",
+      "category": "Internacional",
+      "published": "2026-12-30T03:14:55+00:00",
       "status": "propuesta"
     },
     {
-      "id": "ccdf977774d1f8a3",
-      "title": "Protesta frente a la embajada de Estados Unidos: grupos de izquierda marcharon en repudio al ataque contra Cuba y quemaron un muñeco de Trump",
-      "link": "https://www.clarin.com/sociedad/protesta-frente-embajada-estados-unidos-agrupaciones-izquierda-marcharon-repudio-ataque-cuba-quemaron-muneco-trump_0_0ZdbzZtb48.html",
-      "summary": "Decenas de personas se congregaron en Plaza Italia y marcharon hasta la se diplomática. De la manifestación participó el arquitecto Adolfo Pérez Esquivel, Premio Nobel de la Paz 1981.",
+      "id": "4ce976458462709d",
+      "title": "El Súper Niño pasó por Córdoba: una impactante granizada tiñó de blanco todo el centro",
+      "link": "https://www.clarin.com/sociedad/super-nino-paso-cordoba-impactante-granizada-tino-blanco-centro_0_X4n8E0Htg8.html",
+      "summary": "Después de una jornada agobiante, se cumplió la alerta y desmejoró la condición climática. Hubo fuertes ráfagas y una abundante caída de agua que dejó sin luz a varios barrios de la zona sur de la capital cordobesa.",
       "source_id": "clarin",
       "source_name": "Clarín",
       "category": "Actualidad",
-      "published": "2026-12-29T21:51:42+00:00",
+      "published": "2026-12-30T02:26:42+00:00",
       "status": "propuesta"
     },
     {
-      "id": "5518ba58e4dd70e6",
-      "title": "Ataque en Cuba: un relanzamiento de la hegemonía de EE.UU. en el Caribe",
-      "link": "https://www.clarin.com/mundo/ataque-cuba-relanzamiento-hegemonia-eeuu-caribe_0_oSTkYQiW51.html",
-      "summary": "El problema de fondo es que Latinoamérica no pudo contener ese avance, y es claro el repliegue de China y Rusia, señala el analista cubano Rafael Rojas. El ataque lanzado por Washington muestra la polaridad ideológica en América Latina.",
+      "id": "ee3ed27e40516933",
+      "title": "USCIS: el cambio que deben revisar los cubanos que solicitan residencia o presentan peticiones para familiares",
+      "link": "https://www.clarin.com/estados-unidos/uscis-cambio-deben-revisar-cubanos-solicitan-residencia-presentan-peticiones-familiares_0_qGDsrVhtIz.html",
+      "summary": "Una modificación en los procedimientos migratorios obliga a revisar un dato clave antes de enviar la documentación. No todos los trámites están alcanzados por la misma disposición.",
       "source_id": "clarin",
       "source_name": "Clarín",
       "category": "Actualidad",
-      "published": "2026-12-29T21:51:09+00:00",
+      "published": "2026-12-30T02:21:24+00:00",
       "status": "propuesta"
     },
     {
-      "id": "5cd81bb9b2faf732",
-      "title": "Quiniela de Córdoba: resultado del sorteo de la Vespertina de hoy, martes 29 de diciembre",
-      "link": "https://www.clarin.com/loterias-y-quinielas/quiniela-cordoba-resultado-sorteo-vespertina-hoy-martes-29-diciembre_0_4rePZ7xhuN.html",
+      "id": "ba5c7b8ab0c005d5",
+      "title": "Además de Milei, qué presidentes acompañaron a Trump en la cumbre del Escudo de las Américas y qué países mandaron ministros o embajadores",
+      "link": "https://www.clarin.com/mundo/ademas-milei-presidentes-acompanaron-trump-cumbre-escudo-americas-paises-mandaron-ministros-embajadores_0_HjeXb5tACH.html",
+      "summary": "El argentino se sentó a la derecha de su par estadounidense. Del otro lado estuvo el salvadoreño Nayib Bukele. Colombia y Paraguay enviaron a sus vicepresidentes y otros países mandaron ministros o embajadores.",
+      "source_id": "clarin",
+      "source_name": "Clarín",
+      "category": "Actualidad",
+      "published": "2026-12-30T02:11:24+00:00",
+      "status": "propuesta"
+    },
+    {
+      "id": "b1456f6b1d5d811b",
+      "title": "Quiniela de Córdoba: resultado del sorteo de la Nocturna de hoy, martes 29 de diciembre",
+      "link": "https://www.clarin.com/loterias-y-quinielas/quiniela-cordoba-resultado-sorteo-nocturna-hoy-martes-29-diciembre_0_HR5vbiWuNL.html",
       "summary": "Conocé los números ganadores, cuáles salieron hoy a la cabeza y todo lo que necesitás saber.",
       "source_id": "clarin",
       "source_name": "Clarín",
       "category": "Actualidad",
-      "published": "2026-12-29T21:51:05+00:00",
+      "published": "2026-12-30T01:35:43+00:00",
+      "status": "propuesta"
+    },
+    {
+      "id": "4615b5740306484e",
+      "title": "Trump promete una \"Cuba libre\" y avisa de que su paciencia \"no es ilimitada\"",
+      "link": "https://www.europapress.es/internacional/noticia-trump-asegura-rubio-mantiene-muy-buenas-conversaciones-cuba-reserva-todas-opciones-20261230023116.html",
+      "summary": "El mandatario asegura que Rubio mantiene \"muy buenas conversaciones\" con Cuba y se reserva \"todas las opciones\" para defender al país",
+      "source_id": "europa-press",
+      "source_name": "Europa Press",
+      "category": "Actualidad",
+      "published": "2026-12-30T01:31:16+00:00",
+      "status": "propuesta"
+    },
+    {
+      "id": "fa9054de58ab5fdb",
+      "title": "El régimen de Cuba salió a arrestar a opositores tras el ataque de Estados Unidos",
+      "link": "https://www.clarin.com/mundo/regimen-cuba-salio-arrestar-opositores-ataque-estados-unidos_0_U1XSPdN4SV.html",
+      "summary": "Al menos siete dirigentes fueron detenidos, entre ellos el historiador Manuel Cuesta Morúa. Temor por una escalada.",
+      "source_id": "clarin",
+      "source_name": "Clarín",
+      "category": "Actualidad",
+      "published": "2026-12-30T01:28:45+00:00",
+      "status": "propuesta"
+    },
+    {
+      "id": "1e86bb1f87eca2f1",
+      "title": "Medicaid en Montana: cómo funcionan los requisitos laborales que el estado comenzó a aplicar",
+      "link": "https://www.clarin.com/estados-unidos/medicaid-montana-funcionan-requisitos-laborales-estado-comenzo-aplicar_0_1GooMsW8JN.html",
+      "summary": "Montana se adelantó al calendario federal y puso en marcha nuevas condiciones durante 2026. Desde octubre, quienes no demuestren que cumplen los requisitos pueden perder o no obtener la cobertura.",
+      "source_id": "clarin",
+      "source_name": "Clarín",
+      "category": "Actualidad",
+      "published": "2026-12-30T01:21:24+00:00",
+      "status": "propuesta"
+    },
+    {
+      "id": "35ba56ce831be79a",
+      "title": "Quiniela Nacional: resultado del sorteo de la Nocturna de hoy, martes 29 de diciembre",
+      "link": "https://www.clarin.com/loterias-y-quinielas/quiniela-nacional-resultado-sorteo-nocturna-hoy-martes-29-diciembre_0_SNORwwlIQJ.html",
+      "summary": "Conocé los números ganadores, cuáles salieron hoy a la cabeza y todo lo que necesitás saber.",
+      "source_id": "clarin",
+      "source_name": "Clarín",
+      "category": "Actualidad",
+      "published": "2026-12-30T01:10:23+00:00",
+      "status": "propuesta"
+    },
+    {
+      "id": "32204184d138741e",
+      "title": "Quiniela de la Provincia: resultado del sorteo de la Nocturna de hoy, martes 29 de diciembre",
+      "link": "https://www.clarin.com/loterias-y-quinielas/quiniela-provincia-resultado-sorteo-nocturna-hoy-martes-29-diciembre_0_YAuoAEC6uh.html",
+      "summary": "Conocé qué números salieron hoy a la cabeza y todo lo que necesitás saber. A cruzar los dedos.",
+      "source_id": "clarin",
+      "source_name": "Clarín",
+      "category": "Actualidad",
+      "published": "2026-12-30T01:10:23+00:00",
       "status": "propuesta"
     },
     {
@@ -81,61 +147,6 @@
       "source_name": "BBC Mundo",
       "category": "Internacional",
       "published": "2026-12-29T21:48:51+00:00",
-      "status": "propuesta"
-    },
-    {
-      "id": "9252ca011c0e27bb",
-      "title": "Quiniela de Santa Fe: resultado del sorteo de la Vespertina de hoy, martes 29 de diciembre",
-      "link": "https://www.clarin.com/loterias-y-quinielas/quiniela-santa-fe-resultado-sorteo-vespertina-hoy-martes-29-diciembre_0_f2sjXPhlLW.html",
-      "summary": "Conocé los números ganadores, cuáles salieron hoy a la cabeza y todo lo que necesitás saber.",
-      "source_id": "clarin",
-      "source_name": "Clarín",
-      "category": "Actualidad",
-      "published": "2026-12-29T21:40:55+00:00",
-      "status": "propuesta"
-    },
-    {
-      "id": "c8ab6cae1956abfb",
-      "title": "Quiniela de la Provincia: resultado del sorteo de la Vespertina de hoy, martes 29 de diciembre",
-      "link": "https://www.clarin.com/loterias-y-quinielas/quiniela-provincia-resultado-sorteo-vespertina-hoy-martes-29-diciembre_0_LHr7E2nDb7.html",
-      "summary": "Conocé qué números salieron hoy a la cabeza y todo lo que necesitás saber. A cruzar los dedos.",
-      "source_id": "clarin",
-      "source_name": "Clarín",
-      "category": "Actualidad",
-      "published": "2026-12-29T21:40:54+00:00",
-      "status": "propuesta"
-    },
-    {
-      "id": "9c5104ded6c5ddc3",
-      "title": "Quiniela Nacional: resultado del sorteo de la Vespertina de hoy, martes 29 de diciembre",
-      "link": "https://www.clarin.com/loterias-y-quinielas/quiniela-nacional-resultado-sorteo-vespertina-hoy-martes-29-diciembre_0_lTj0twsImv.html",
-      "summary": "Conocé los números ganadores, cuáles salieron hoy a la cabeza y todo lo que necesitás saber.",
-      "source_id": "clarin",
-      "source_name": "Clarín",
-      "category": "Actualidad",
-      "published": "2026-12-29T21:35:48+00:00",
-      "status": "propuesta"
-    },
-    {
-      "id": "90985afa028d2bd9",
-      "title": "\"Lo estaban arrastrando\": un niño de dos años fue atacado por una jauría de perros en Mendoza y tuvieron que darle 14 puntos de sutura",
-      "link": "https://www.clarin.com/sociedad/arrastrando-nino-anos-atacado-jauria-perros-mendoza-darle-14-puntos-sutura_0_ypqvGG4Rhg.html",
-      "summary": "El nene estuvo dos días internado después de la agresión de los animales. La familia realizó la denuncia formal. Hay un antecedente en el mismo lugar.",
-      "source_id": "clarin",
-      "source_name": "Clarín",
-      "category": "Actualidad",
-      "published": "2026-12-29T21:35:28+00:00",
-      "status": "propuesta"
-    },
-    {
-      "id": "ca9d8840b821c42a",
-      "title": "El oficio del retrato y la estela de astros esquivos",
-      "link": "https://www.clarin.com/revista-n/oficio-retrato-estela-astros-esquivos_0_GU0vgW1Te0.html",
-      "summary": "En Bobi , el escritor y editor italiano Roberto Calasso trazó un memorable perfil de su mentor Roberto Bazlen. En Vidas de muertos , Ignacio B. Anzoátegui demolió a varias figuras. Su reedición lleva prólogo de Christian Ferrer, a su vez un gran biógrafo y ensayista recientemente fallecido.",
-      "source_id": "clarin",
-      "source_name": "Clarín",
-      "category": "Actualidad",
-      "published": "2026-12-29T21:33:11+00:00",
       "status": "propuesta"
     },
     {
@@ -158,6 +169,17 @@
       "source_name": "El País",
       "category": "General",
       "published": "2026-12-29T19:20:19+00:00",
+      "status": "propuesta"
+    },
+    {
+      "id": "ad50c0d60beba02c",
+      "title": "La Unión Europea expresa su “preocupación” por el ataque a Cuba pero evita el choque con Trump",
+      "link": "https://elpais.com/internacional/2026-12-29/la-union-europea-expresa-su-preocupacion-por-el-ataque-a-cuba-pero-evita-el-choque-con-trump.html",
+      "summary": "Eslovaquia se niega a firmar un comunicado de mínimos que no menciona a Estados Unidos",
+      "source_id": "elpais",
+      "source_name": "El País",
+      "category": "General",
+      "published": "2026-12-29T18:18:50+00:00",
       "status": "propuesta"
     },
     {
@@ -279,17 +301,6 @@
       "source_name": "20minutos",
       "category": "General",
       "published": "2026-12-29T14:53:23+00:00",
-      "status": "propuesta"
-    },
-    {
-      "id": "f3ed43aa71c5123f",
-      "title": "Vivas eleva a 150.000 las personas que entraron en Ceuta en julio y espera que el futuro Gobierno agilice expedientes",
-      "link": "https://www.europapress.es/nacional/noticia-vivas-eleva-150000-personas-entraron-ceuta-julio-espera-futuro-gobierno-agilice-expedientes-20261229145907.html",
-      "summary": "El presidente de Ceuta, Juan Vivas, ha elevado a unas 150.000 las personas que entraron de manera irregular en la ciudad durante los días 30 y 31 de julio.",
-      "source_id": "europa-press",
-      "source_name": "Europa Press",
-      "category": "Actualidad",
-      "published": "2026-12-29T13:59:07+00:00",
       "status": "propuesta"
     },
     {
@@ -433,17 +444,6 @@
       "source_name": "El País",
       "category": "General",
       "published": "2026-12-29T04:30:01+00:00",
-      "status": "propuesta"
-    },
-    {
-      "id": "1cbcaa30af875f8c",
-      "title": "Qué dicen los expertos sobre la supuesta amenaza de los drones de Cuba a EE.UU. (y cuál es la capacidad militar de la isla)",
-      "link": "https://www.bbc.com/mundo/articles/c65yyv12n15no?at_medium=RSS&at_campaign=rss",
-      "summary": "Estados Unidos asegura haber destruido un programa de armamento ofensivo cubano, pero los expertos cuestionan el alcance de la amenaza y destacan el deterioro de las Fuerzas Armadas de la isla.",
-      "source_id": "bbc-mundo",
-      "source_name": "BBC Mundo",
-      "category": "Internacional",
-      "published": "2026-12-28T22:58:02+00:00",
       "status": "propuesta"
     },
     {
