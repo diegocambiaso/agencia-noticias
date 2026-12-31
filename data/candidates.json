@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T23:11:50.572146+00:00",
+  "generated_at": "2026-12-31T04:42:30.299635+00:00",
   "sources": [
     {
       "id": "bbc-mundo",
@@ -28,6 +28,116 @@
     }
   ],
   "items": [
+    {
+      "id": "e135278a909e1c9c",
+      "title": "\"Le escribo a Santilli y ni me responde\": la mano derecha de Axel Kicillof cruzó al Gobierno de Milei tras los crímenes en Provincia",
+      "link": "https://www.clarin.com/politica/escribo-santilli-responde-mano-derecha-axel-kicillof-cruzo-gobierno-milei-crimenes-provincia_0_KbotYOSpMj.html",
+      "summary": "Carlos Bianco, ministro de Gobierno de Kicillof, calificó de \"hechos desgraciados\" los asesinatos cometidos por motochorros adolescentes en Isidro Casanova y Mar del Plata. Señaló a la Casa Rosada por recortes de fondos. También se refirió a un posible encuentro entre el gobernador de Buenos Aires y Cristina Kirchner.",
+      "source_id": "clarin",
+      "source_name": "Clarín",
+      "category": "Actualidad",
+      "published": "2026-12-31T03:43:23+00:00",
+      "status": "propuesta"
+    },
+    {
+      "id": "24144b56c91c013c",
+      "title": "Lula da Silva confirmó a los 41 ministros de su cuarto mandato presidencial en Brasil: uno por uno, quiénes son",
+      "link": "https://www.clarin.com/mundo/lula-da-silva-confirmo-41-ministros-cuarto-mandato-presidencial-brasil_0_kyp0LdRZNO.html",
+      "summary": "El presidente de Brasil terminó de armar su equipo de gobierno antes de la asunción del 5 de enero. Marca un récord, entre los 33 ministerios y las 8 estructuras con ese mismo rango. El rol de las mujeres, el reparto de juego con los partidos del \"centrão\" y las tres nuevas carteras, entre ellas una para las personas mayores.",
+      "source_id": "clarin",
+      "source_name": "Clarín",
+      "category": "Actualidad",
+      "published": "2026-12-31T03:16:36+00:00",
+      "status": "propuesta"
+    },
+    {
+      "id": "f850e488b58f263b",
+      "title": "“Innovación y creatividad argentina, más cerca del mundo”",
+      "link": "https://www.clarin.com/cartas-al-pais/innovacion-creatividad-argentina-cerca-mundo_0_KrxLUcRXCd.html",
+      "summary": "",
+      "source_id": "clarin",
+      "source_name": "Clarín",
+      "category": "Actualidad",
+      "published": "2026-12-31T03:01:41+00:00",
+      "status": "propuesta"
+    },
+    {
+      "id": "e24405b747eaa146",
+      "title": "Shravika Mittal, investigadora de Georgia Tech, sobre la IA: “Quiero un sistema que fomente el pensamiento crítico; que me desafíe”",
+      "link": "https://www.clarin.com/estados-unidos/shravika-mittal-investigadora-georgia-tech-ia-quiero-sistema-fomente-pensamiento-critico-desafie_0_nbSpITWmSE.html",
+      "summary": "La especialista se refirió a la importancia de la capacidad humana frente a la rapidez de la herramienta.",
+      "source_id": "clarin",
+      "source_name": "Clarín",
+      "category": "Actualidad",
+      "published": "2026-12-31T02:31:41+00:00",
+      "status": "propuesta"
+    },
+    {
+      "id": "31e7010de6ab068e",
+      "title": "Huelgas de hambre en ocho centros de detención de ICE en una semana: qué denuncian los inmigrantes en Estados Unidos",
+      "link": "https://www.clarin.com/estados-unidos/huelgas-hambre-centros-detencion-ice-semana-denuncian-inmigrantes-estados-unidos_0_EaByDtZpHk.html",
+      "summary": "En una sola semana se reportaron protestas en ocho instalaciones migratorias. Los reclamos incluyen problemas sanitarios, deficiencias en la alimentación y detenciones prolongadas.",
+      "source_id": "clarin",
+      "source_name": "Clarín",
+      "category": "Actualidad",
+      "published": "2026-12-31T02:21:41+00:00",
+      "status": "propuesta"
+    },
+    {
+      "id": "6ec34f65061d4bc0",
+      "title": "Quiniela de Córdoba: resultado del sorteo de la Nocturna de hoy, miércoles 30 de diciembre",
+      "link": "https://www.clarin.com/loterias-y-quinielas/quiniela-cordoba-resultado-sorteo-nocturna-hoy-miercoles-30-diciembre_0_Pdrk5OuwHM.html",
+      "summary": "Conocé los números ganadores, cuáles salieron hoy a la cabeza y todo lo que necesitás saber.",
+      "source_id": "clarin",
+      "source_name": "Clarín",
+      "category": "Actualidad",
+      "published": "2026-12-31T01:29:54+00:00",
+      "status": "propuesta"
+    },
+    {
+      "id": "77b2321ff71ce93a",
+      "title": "Quiniela Nacional: resultado del sorteo de la Nocturna de hoy, miércoles 30 de diciembre",
+      "link": "https://www.clarin.com/loterias-y-quinielas/quiniela-nacional-resultado-sorteo-nocturna-hoy-miercoles-30-diciembre_0_bP3HVQeyrl.html",
+      "summary": "Conocé los números ganadores, cuáles salieron hoy a la cabeza y todo lo que necesitás saber.",
+      "source_id": "clarin",
+      "source_name": "Clarín",
+      "category": "Actualidad",
+      "published": "2026-12-31T01:29:53+00:00",
+      "status": "propuesta"
+    },
+    {
+      "id": "7c5d9a9c209a8424",
+      "title": "Quiniela de la Provincia: resultado del sorteo de la Nocturna de hoy, miércoles 30 de diciembre",
+      "link": "https://www.clarin.com/loterias-y-quinielas/quiniela-provincia-resultado-sorteo-nocturna-hoy-miercoles-30-diciembre_0_VU8LNIfWZY.html",
+      "summary": "Conocé qué números salieron hoy a la cabeza y todo lo que necesitás saber. A cruzar los dedos.",
+      "source_id": "clarin",
+      "source_name": "Clarín",
+      "category": "Actualidad",
+      "published": "2026-12-31T01:29:53+00:00",
+      "status": "propuesta"
+    },
+    {
+      "id": "6d30ea2a7e0d0b94",
+      "title": "Muere a los 25 años Diógenes, arquero del Santos de Brasil, en un accidente de lancha junto a su madre y su hijo de 11 meses",
+      "link": "https://www.bbc.com/mundo/articles/cv0ll0w960wno?at_medium=RSS&at_campaign=rss",
+      "summary": "Además del futbolista, en el accidente también murieron su hijo, Miguel, de 11 meses; su madre, Vilma Maria Silva, y la niñera del bebé, Kátia Regina Nunes.",
+      "source_id": "bbc-mundo",
+      "source_name": "BBC Mundo",
+      "category": "Internacional",
+      "published": "2026-12-31T00:12:17+00:00",
+      "status": "propuesta"
+    },
+    {
+      "id": "46b2eba99c011014",
+      "title": "Cómo América Latina vuelve a dividirse por EE.UU. y Cuba",
+      "link": "https://www.bbc.com/mundo/articles/crz99nlxkzp5o?at_medium=RSS&at_campaign=rss",
+      "summary": "El ataque de Estados Unidos a Cuba en la madrugada del pasado lunes volvió a poner de relieve una vieja división política en América Latina sobre la enemistad entre esos dos países.",
+      "source_id": "bbc-mundo",
+      "source_name": "BBC Mundo",
+      "category": "Internacional",
+      "published": "2026-12-30T23:53:47+00:00",
+      "status": "propuesta"
+    },
     {
       "id": "6b4489c1999ff44d",
       "title": "Cuba mantiene abierto un canal habitual de conversaciones con EEUU pero no hay \"negociaciones ni diálogo estructurado\"",
@@ -59,17 +169,6 @@
       "source_name": "BBC Mundo",
       "category": "Internacional",
       "published": "2026-12-30T20:53:34+00:00",
-      "status": "propuesta"
-    },
-    {
-      "id": "6d30ea2a7e0d0b94",
-      "title": "Muere a los 25 años Diógenes, arquero del Santos de Brasil, en un accidente de lancha junto a su hijo de 11 meses y su madre",
-      "link": "https://www.bbc.com/mundo/articles/cv0ll0w960wno?at_medium=RSS&at_campaign=rss",
-      "summary": "Además del futbolista, en el accidente también murieron su hijo, Miguel, de 11 meses; su madre, Vilma Maria Silva, y la niñera del bebé, Kátia Regina Nunes.",
-      "source_id": "bbc-mundo",
-      "source_name": "BBC Mundo",
-      "category": "Internacional",
-      "published": "2026-12-30T20:47:13+00:00",
       "status": "propuesta"
     },
     {
@@ -114,94 +213,6 @@
       "source_name": "20minutos",
       "category": "General",
       "published": "2026-12-30T19:42:16+00:00",
-      "status": "propuesta"
-    },
-    {
-      "id": "cc7ec05cb1f9a0e2",
-      "title": "Quiniela de Córdoba: resultado del sorteo de la Matutina de hoy, miércoles 30 de diciembre",
-      "link": "https://www.clarin.com/loterias-y-quinielas/quiniela-cordoba-resultado-sorteo-matutina-hoy-miercoles-30-diciembre_0_GckNelyGlL.html",
-      "summary": "Conocé los números ganadores, cuáles salieron hoy a la cabeza y todo lo que necesitás saber.",
-      "source_id": "clarin",
-      "source_name": "Clarín",
-      "category": "Actualidad",
-      "published": "2026-12-30T19:21:55+00:00",
-      "status": "propuesta"
-    },
-    {
-      "id": "63eac571062488a6",
-      "title": "Piazzolla y el tango, en la escala de Japón",
-      "link": "https://www.clarin.com/opinion/piazzolla-tango-escala-japon_0_Kl0DAFfMq1.html",
-      "summary": "La vigencia del género en el Lejano Oriente.",
-      "source_id": "clarin",
-      "source_name": "Clarín",
-      "category": "Actualidad",
-      "published": "2026-12-30T19:19:37+00:00",
-      "status": "propuesta"
-    },
-    {
-      "id": "3c477074f60fa3de",
-      "title": "José Luis López Fernández, El Turronero, sobre su éxito empresarial: \"Empecé vendiendo turrones, luego seguros y a los 30 años descubrí que el dinero estaba en el negocio inmobiliario\"",
-      "link": "https://www.clarin.com/internacional/jose-luis-lopez-fernandez-turronero-exito-empresarial-empece-vendiendo-turrones-luego-seguros-30-anos-descubri-dinero-negocio-inmobiliario_0_ivdPLXdGbM.html",
-      "summary": "El empresario español repasó sus comienzos y recordó el episodio judicial que le hizo replantearse su manera de hacer negocios. Antes de relacionarse con numerosas celebridades, el lazo con sus padres y la venta de turrones lo marcó profundamente.",
-      "source_id": "clarin",
-      "source_name": "Clarín",
-      "category": "Actualidad",
-      "published": "2026-12-30T19:10:54+00:00",
-      "status": "propuesta"
-    },
-    {
-      "id": "f2b013d22ab61aec",
-      "title": "El banco Nación y su propuesta para impulsar el turismo interno",
-      "link": "https://www.clarin.com/economia/banco-nacion-propuesta-impulsar-turismo-interno_0_UOj2t17X6L.html",
-      "summary": "El programa “Más Verano BNA 2027” ofrece beneficios y financiación para aprovechar el potencial turístico de la Argentina.",
-      "source_id": "clarin",
-      "source_name": "Clarín",
-      "category": "Actualidad",
-      "published": "2026-12-30T19:10:48+00:00",
-      "status": "propuesta"
-    },
-    {
-      "id": "86d90ab273837cbe",
-      "title": "El insólito objeto que cayó del cielo frente a la residencia del gobernador de Mendoza",
-      "link": "https://www.clarin.com/sociedad/insolito-objeto-cayo-cielo-frente-residencia-gobernador-mendoza_0_XfAGQRTXGu.html",
-      "summary": "Un fuerte estruendo sorprendió a los habitantes de una vivienda en La Puntilla, en Luján de Cuyo. El objeto destrozó parte de un invernadero y estuvo a punto de alcanzar a dos trabajadores.",
-      "source_id": "clarin",
-      "source_name": "Clarín",
-      "category": "Actualidad",
-      "published": "2026-12-30T19:04:22+00:00",
-      "status": "propuesta"
-    },
-    {
-      "id": "4e47ab018bbe13bf",
-      "title": "Cayetana Álvarez de Toledo, de 52 años, sobre su vínculo con Máxima de Holanda: \"Es muy amiga de mi hermana. Hemos pasado muchos veranos de infancia juntas en casa de mi abuela\"",
-      "link": "https://www.clarin.com/internacional/cayetana-alvarez-toledo-52-anos-vinculo-maxima-holanda-amiga-hermana-pasado-veranos-infancia-juntas-casa-abuela_0_kqAeYQTKu5.html",
-      "summary": "La nueva presidenta del Congreso de los Diputados de España pasó parte de su infancia y adolescencia en la Argentina. Durante los años que vivió en el país, conoció a la actual reina de los Países Bajos.",
-      "source_id": "clarin",
-      "source_name": "Clarín",
-      "category": "Actualidad",
-      "published": "2026-12-30T19:01:37+00:00",
-      "status": "propuesta"
-    },
-    {
-      "id": "789047041e68a4a9",
-      "title": "Escuelas secundarias bonaerenses: cuál será el límite de materias pendientes y cómo serán las nuevas evaluaciones",
-      "link": "https://www.clarin.com/informacion-general/escuelas-secundarias-bonaerenses-limite-materias-pendientes-nuevas-evaluaciones_0_MaysCRQ0Tz.html",
-      "summary": "Los estudiantes conservarán las materias aprobadas aunque superen el límite de asignaturas pendientes. La reforma tendrá un período de transición durante 2027 y se aplicará en 2028.",
-      "source_id": "clarin",
-      "source_name": "Clarín",
-      "category": "Actualidad",
-      "published": "2026-12-30T19:01:37+00:00",
-      "status": "propuesta"
-    },
-    {
-      "id": "5bf48b338d259374",
-      "title": "Quiniela de Santa Fe: resultado del sorteo de la Matutina de hoy, miércoles 30 de diciembre",
-      "link": "https://www.clarin.com/loterias-y-quinielas/quiniela-santa-fe-resultado-sorteo-matutina-hoy-miercoles-30-diciembre_0_D7afVu6E8n.html",
-      "summary": "Conocé los números ganadores, cuáles salieron hoy a la cabeza y todo lo que necesitás saber.",
-      "source_id": "clarin",
-      "source_name": "Clarín",
-      "category": "Actualidad",
-      "published": "2026-12-30T18:51:23+00:00",
       "status": "propuesta"
     },
     {
@@ -257,17 +268,6 @@
       "source_name": "El País",
       "category": "General",
       "published": "2026-12-30T12:53:19+00:00",
-      "status": "propuesta"
-    },
-    {
-      "id": "46b2eba99c011014",
-      "title": "Cómo América Latina vuelve a dividirse por EE.UU. y Cuba",
-      "link": "https://www.bbc.com/mundo/articles/crz99nlxkzp5o?at_medium=RSS&at_campaign=rss",
-      "summary": "El ataque de Estados Unidos a Cuba en la madrugada del pasado lunes volvió a poner de relieve una vieja división política en América Latina sobre la enemistad entre esos dos países.",
-      "source_id": "bbc-mundo",
-      "source_name": "BBC Mundo",
-      "category": "Internacional",
-      "published": "2026-12-30T12:14:47+00:00",
       "status": "propuesta"
     },
     {
