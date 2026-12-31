@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T13:46:49.320259+00:00",
+  "generated_at": "2026-12-31T23:02:58.986201+00:00",
   "sources": [
     {
       "id": "bbc-mundo",
@@ -29,19 +29,239 @@
   ],
   "items": [
     {
+      "id": "018f1319606bea07",
+      "title": "Un cisne rescatado que había resultado herido en un incidente con un hilo de pesca regresó a la vida silvestre tras una rehabilitación: \"Fue liberado con éxito\"",
+      "link": "https://www.clarin.com/internacional/cisne-rescatado-resultado-herido-incidente-hilo-pesca-regreso-vida-silvestre-rehabilitacion-liberado-exito_0_VMFSy6uNR5.html",
+      "summary": "El ave acuática volvió a su hábitat natural luego de recibir atención veterinaria. Ocurrió en Inglaterra.",
+      "source_id": "clarin",
+      "source_name": "Clarín",
+      "category": "Actualidad",
+      "published": "2026-12-31T21:31:33+00:00",
+      "status": "propuesta"
+    },
+    {
+      "id": "94d796cb49166389",
+      "title": "Por qué Trump prohibió la venta de autos chinos en EE.UU. hasta 2042",
+      "link": "https://www.bbc.com/mundo/articles/c6wyyql0yl4ro?at_medium=RSS&at_campaign=rss",
+      "summary": "La nueva ley cierra hasta 2042 el mercado estadounidense a los fabricantes chinos de automóviles, cuya expansión mundial preocupa cada vez más a sus competidores occidentales.",
+      "source_id": "bbc-mundo",
+      "source_name": "BBC Mundo",
+      "category": "Internacional",
+      "published": "2026-12-31T21:27:31+00:00",
+      "status": "propuesta"
+    },
+    {
+      "id": "bb3e4077df6f35ee",
+      "title": "Bloquean miles de tarjetas de crédito tras una filtración de datos por un ciberataque a Prisma",
+      "link": "https://www.clarin.com/economia/bloquean-miles-tarjetas-credito-filtracion-datos-ciberataque-prisma_0_u08PV7CZCn.html",
+      "summary": "La medida es preventiva y alcanza a plásticos Visa, Mastercard y American Express de distintos bancos, que ya están comunicando la situación a los clientes afectados.",
+      "source_id": "clarin",
+      "source_name": "Clarín",
+      "category": "Actualidad",
+      "published": "2026-12-31T21:23:54+00:00",
+      "status": "propuesta"
+    },
+    {
+      "id": "0c494a4ca85d84d1",
+      "title": "Estuvo perdido durante semanas en el desierto de Arizona y sobrevivió hasta que unos desconocidos lo encontraron",
+      "link": "https://www.clarin.com/estados-unidos/perdido-semanas-desierto-arizona-sobrevivio-desconocidos-encontraron_0_rq32IxdJ0N.html",
+      "summary": "El hombre estaba perdido desde el Día de Acción de Gracias. La escasa cobertura telefónica dificultó el operativo de rescate en el condado de Yavapai.",
+      "source_id": "clarin",
+      "source_name": "Clarín",
+      "category": "Actualidad",
+      "published": "2026-12-31T21:15:54+00:00",
+      "status": "propuesta"
+    },
+    {
+      "id": "fe280878609451b6",
+      "title": "Quiniela de Santa Fe: resultado del sorteo de la Nocturna de hoy, jueves 31 de diciembre",
+      "link": "https://www.clarin.com/loterias-y-quinielas/quiniela-santa-fe-resultado-sorteo-nocturna-hoy-jueves-31-diciembre_0_nf77aGtljx.html",
+      "summary": "Conocé los números ganadores, cuáles salieron hoy a la cabeza y todo lo que necesitás saber.",
+      "source_id": "clarin",
+      "source_name": "Clarín",
+      "category": "Actualidad",
+      "published": "2026-12-31T21:12:13+00:00",
+      "status": "propuesta"
+    },
+    {
+      "id": "a547d7faa9ab2cc3",
+      "title": "Quiniela de Córdoba: resultado del sorteo de la Nocturna de hoy, jueves 31 de diciembre",
+      "link": "https://www.clarin.com/loterias-y-quinielas/quiniela-cordoba-resultado-sorteo-nocturna-hoy-jueves-31-diciembre_0_OaxrMfHJk2.html",
+      "summary": "Conocé los números ganadores, cuáles salieron hoy a la cabeza y todo lo que necesitás saber.",
+      "source_id": "clarin",
+      "source_name": "Clarín",
+      "category": "Actualidad",
+      "published": "2026-12-31T21:12:12+00:00",
+      "status": "propuesta"
+    },
+    {
+      "id": "cb1c7454adf9486f",
+      "title": "Él se jubiló después de 28 años como policía y ella dejó la docencia: se mudaron a una cabaña aislada y sus vidas cambiaron para siempre",
+      "link": "https://www.clarin.com/estados-unidos/jubilo-despues-28-anos-policia-dejo-docencia-mudaron-cabana-aislada-vidas-cambiaron-siempre_0_0rTppgue5m.html",
+      "summary": "Él era policía y ella maestra: abandonaron sus carreras para vivir en una cabaña en medio de la nada.",
+      "source_id": "clarin",
+      "source_name": "Clarín",
+      "category": "Actualidad",
+      "published": "2026-12-31T21:09:54+00:00",
+      "status": "propuesta"
+    },
+    {
+      "id": "af2d4cd99d8e1cba",
+      "title": "Quiniela de la Provincia: resultado del sorteo de la Nocturna de hoy, jueves 31 de diciembre",
+      "link": "https://www.clarin.com/loterias-y-quinielas/quiniela-provincia-resultado-sorteo-nocturna-hoy-jueves-31-diciembre_0_hjNvYo4iHx.html",
+      "summary": "Conocé qué números salieron hoy a la cabeza y todo lo que necesitás saber. A cruzar los dedos.",
+      "source_id": "clarin",
+      "source_name": "Clarín",
+      "category": "Actualidad",
+      "published": "2026-12-31T21:07:08+00:00",
+      "status": "propuesta"
+    },
+    {
+      "id": "6767f75a3551e76c",
+      "title": "Quiniela Nacional: resultado del sorteo de la Nocturna de hoy, jueves 31 de diciembre",
+      "link": "https://www.clarin.com/loterias-y-quinielas/quiniela-nacional-resultado-sorteo-nocturna-hoy-jueves-31-diciembre_0_psc9nxrinK.html",
+      "summary": "Conocé los números ganadores, cuáles salieron hoy a la cabeza y todo lo que necesitás saber.",
+      "source_id": "clarin",
+      "source_name": "Clarín",
+      "category": "Actualidad",
+      "published": "2026-12-31T21:07:07+00:00",
+      "status": "propuesta"
+    },
+    {
+      "id": "b84b78051402e17f",
+      "title": "La CIA desmiente a Trump al concluir que los drones cubanos no pueden llegar a Estados Unidos",
+      "link": "https://elpais.com/internacional/2026-12-31/la-cia-desmiente-a-trump-al-concluir-que-los-drones-cubanos-no-pueden-llegar-a-estados-unidos.html",
+      "summary": "El mandatario asegura ahora que, según los servicios secretos israelíes, los artefactos podrían intentar atacar su residencia privada en Florida, Mar-a-Lago",
+      "source_id": "elpais",
+      "source_name": "El País",
+      "category": "General",
+      "published": "2026-12-31T20:50:41+00:00",
+      "status": "propuesta"
+    },
+    {
+      "id": "b90880b90bd6d3a7",
+      "title": "Maduro iba a destituir a Delcy Rodríguez dos días después del ataque que lo sacó del poder",
+      "link": "https://elpais.com/america/2026-12-31/maduro-iba-a-destituir-a-delcy-rodriguez-dos-dias-despues-del-ataque-que-lo-saco-del-poder.html",
+      "summary": "Rodríguez sopesaba dimitir antes. El ataque estadounidense del día 3 frenó los planes del autócrata",
+      "source_id": "elpais",
+      "source_name": "El País",
+      "category": "General",
+      "published": "2026-12-31T20:42:03+00:00",
+      "status": "propuesta"
+    },
+    {
+      "id": "d999c977440f4c68",
+      "title": "Año Nuevo 2027: las fiestas y celebraciones alrededor del mundo, en imágenes",
+      "link": "https://elpais.com/internacional/2026-12-31/ano-nuevo-las-celebraciones-y-fiestas-alrededor-del-mundo-en-imagenes.html",
+      "summary": "El nuevo año ha comenzado en Oceanía y Asia entre fuegos artificiales, drones y abrazos.",
+      "source_id": "elpais",
+      "source_name": "El País",
+      "category": "General",
+      "published": "2026-12-31T19:48:09+00:00",
+      "status": "propuesta"
+    },
+    {
       "id": "0b8c7c6202918943",
-      "title": "Qué ver esta Nochevieja: guía de TV, las Campanadas y quién da las uvas en cada cadena",
+      "title": "Qué ver esta Nochevieja en TV: las Campanadas y quién da las uvas en cada cadena",
       "link": "https://elpais.com/television/2026-12-31/que-ver-esta-nochevieja-guia-de-tv-hora-de-las-campanadas-y-quien-da-las-uvas-en-cada-cadena.html",
       "summary": "TVE apostará por la vuelta de ‘La casa de la música’ y un ecléctico grupo, mientras que Atresmedia mantiene sus clásicos. También vuelve José Mota o ‘Cachitos’...",
       "source_id": "elpais",
       "source_name": "El País",
       "category": "General",
-      "published": "2026-12-31T13:34:49+00:00",
+      "published": "2026-12-31T19:44:52+00:00",
+      "status": "propuesta"
+    },
+    {
+      "id": "0e995836a2ba6168",
+      "title": "Qué es el agua gris y cómo un pueblo la está usando para evitar los peores efectos de la sequía",
+      "link": "https://www.bbc.com/mundo/articles/cm3wgzxj38wdo?at_medium=RSS&at_campaign=rss",
+      "summary": "Un revolucionario sistema de filtración permite que el agua de la cocina y los baños pueda ser reutilizada sin riesgo sanitario para la irrigación de plantas y cultivos.",
+      "source_id": "bbc-mundo",
+      "source_name": "BBC Mundo",
+      "category": "Internacional",
+      "published": "2026-12-31T17:59:52+00:00",
+      "status": "propuesta"
+    },
+    {
+      "id": "d9242f526b39faa0",
+      "title": "Prisión para la detenida por la muerte de la pianista Rosa Capilla tras un robo violento",
+      "link": "https://www.20minutos.es/cataluna/barcelona/prision-para-detenida-por-muerte-pianista-rosa-capilla-tras-un-robo-violento_7079564_0.html",
+      "summary": "La acusada ha recibido prisión provisional, comunicada y sin fianza y está imputada por delitos de robo con violencia y estafa continuada.",
+      "source_id": "20minutos",
+      "source_name": "20minutos",
+      "category": "General",
+      "published": "2026-12-31T17:32:51+00:00",
+      "status": "propuesta"
+    },
+    {
+      "id": "b488bb1582c79686",
+      "title": "PSOE, PNV y UPN acudirán a la ronda de Feijóo, mientras ERC, BNG y Compromís le plantan",
+      "link": "https://www.europapress.es/nacional/noticia-psoe-pnv-upn-acudiran-ronda-feijoo-mientras-erc-bng-compromis-le-plantan-20261231180716.html",
+      "summary": "Junts dice que no acudirá presencial, Adelante Andalucía no lo ha decidido y CC sí irá, mientras que Frente Amplio lo está estudiando",
+      "source_id": "europa-press",
+      "source_name": "Europa Press",
+      "category": "Actualidad",
+      "published": "2026-12-31T17:07:16+00:00",
+      "status": "propuesta"
+    },
+    {
+      "id": "eb2278009600ebfe",
+      "title": "La historia de 1.500 millones de personas: cómo es el museo más grande del mundo que inaugura India",
+      "link": "https://www.bbc.com/mundo/articles/c6d914vv78dyo?at_medium=RSS&at_campaign=rss",
+      "summary": "En 2027 se inaugurará la primera fase del ambicioso museo \"civilizacional\" de India. El arquitecto revela cómo narrará los 5.000 años de historia del país.",
+      "source_id": "bbc-mundo",
+      "source_name": "BBC Mundo",
+      "category": "Internacional",
+      "published": "2026-12-31T16:18:13+00:00",
+      "status": "propuesta"
+    },
+    {
+      "id": "7b02abf7ea4d622b",
+      "title": "El 2027 arranca con diez CCAA en aviso por olas, nieve y viento, con nivel naranja en el Cantábrico y Galicia",
+      "link": "https://www.europapress.es/sociedad/noticia-2027-arranca-diez-ccaa-aviso-olas-nieve-viento-nivel-naranja-cantabrico-galicia-20261231162957.html",
+      "summary": "El año 2027 comenzará este viernes con diez comunidades autónomas en aviso por oleaje, nevadas, viento, lluvias y temperaturas mínimas bajas, según la predicción de la Agencia Estatal de Meteorología (Aemet). Asturias, Cantabria, Galicia y País Vasco estarán en aviso naranja por olas durante todo el día; en el caso de Asturias, Cantabria y Galicia, además, hay avisos amarillos por viento, y en Galicia también por lluvias.",
+      "source_id": "europa-press",
+      "source_name": "Europa Press",
+      "category": "Actualidad",
+      "published": "2026-12-31T15:29:57+00:00",
+      "status": "propuesta"
+    },
+    {
+      "id": "3d9ab87ab40d3367",
+      "title": "Llamar locos a sus clientes: la última polémica de la industria del lujo protagonizada por el jefe de Gucci",
+      "link": "https://elpais.com/smoda/2026-12-31/llamar-locos-a-sus-clientes-la-ultima-polemica-de-la-industria-del-lujo.html",
+      "summary": "El conglomerado de empresas de alta gama Kering cae en bolsa tras las controvertidas declaraciones de su consejero delegado, Luca de Meo, que ahonda en el estigma de vanidad y la falta de juicio que menoscaba su propio negocio: la moda",
+      "source_id": "elpais",
+      "source_name": "El País",
+      "category": "General",
+      "published": "2026-12-31T15:23:28+00:00",
+      "status": "propuesta"
+    },
+    {
+      "id": "629dabeade259b81",
+      "title": "De un increíble eclipse solar a un robot atleta que se desploma: 15 de las imágenes más impactantes de 2026",
+      "link": "https://www.bbc.com/mundo/articles/cm700zjyz64wo?at_medium=RSS&at_campaign=rss",
+      "summary": "Te ofrecemos una guía de un historiador del arte sobre algunas de las fotografías más llamativas del año y cómo evocan obras maestras del pasado.",
+      "source_id": "bbc-mundo",
+      "source_name": "BBC Mundo",
+      "category": "Internacional",
+      "published": "2026-12-31T14:38:28+00:00",
+      "status": "propuesta"
+    },
+    {
+      "id": "e7cf49abb2d62995",
+      "title": "Portugal y España serán 'rivales' y competirán por separado por albergar la gigafactoría europea de IA",
+      "link": "https://www.20minutos.es/nacional/portugal-espana-competiran-finalmente-por-separado-por-una-gigafactoria-europea-ia_7079531_0.html",
+      "summary": "El proyecto de candidatura conjunta anunciado por ambos países en la cumbre hispanoportuguesa celebrada en La Rábida (Huelva) no prosperó.",
+      "source_id": "20minutos",
+      "source_name": "20minutos",
+      "category": "General",
+      "published": "2026-12-31T14:26:19+00:00",
       "status": "propuesta"
     },
     {
       "id": "bea5d01d525d559f",
-      "title": "Así serán las Campanadas para recibir el 2027: los presentadores que darán las uvas en cada cadena",
+      "title": "Así serán las Campanadas para recibir el año: los presentadores de cada TV",
       "link": "https://www.20minutos.es/television/asi-seran-las-campanadas-para-recibir-2027-estos-son-los-presentadores-que-daran-las-uvas-cada-cadena_7069915_0.html",
       "summary": "De la Puerta del Sol a Elche, pasando por Santiago: las Campanadas ya tienen famosos para darlas y desde dónde hacerlo",
       "source_id": "20minutos",
@@ -62,91 +282,14 @@
       "status": "propuesta"
     },
     {
-      "id": "9784f26d7539d179",
-      "title": "Mi deseo de Año Nuevo: que el agotador proyecto de estar bien no te impida estar bien",
-      "link": "https://www.clarin.com/opinion/deseo-ano-nuevo-agotador-proyecto-bien-impida-bien_0_Fzo6NRlvqi.html",
-      "summary": "A mi abuela nadie le dijo jamás que tenía que fortalecer el core. Ni siquiera supo qué es el core. Los consejos que parecen fáciles pero terminan siendo imposibles, como esos reels que miro a las 2 de la mañana y que me recomiendan descansar.",
-      "source_id": "clarin",
-      "source_name": "Clarín",
-      "category": "Actualidad",
-      "published": "2026-12-31T12:48:14+00:00",
-      "status": "propuesta"
-    },
-    {
-      "id": "fe3f91ba7b0e4542",
-      "title": "Leandro Paredes fue elegido como el mejor futbolista de América en 2026: el inesperado lugar en el que quedó Messi",
-      "link": "https://www.clarin.com/deportes/leandro-paredes-elegido-mejor-futbolista-america-2026-inesperado-lugar-quedo-messi_0_Cl2ZVDoXZ4.html",
-      "summary": "El capitán de Boca se impuso en la tradicional encuesta que realiza el diario El País de Uruguay. El mediocampista recibió el 28% de los votos, mientras que el rosarino terminó en el cuarto puesto.",
-      "source_id": "clarin",
-      "source_name": "Clarín",
-      "category": "Actualidad",
-      "published": "2026-12-31T12:42:02+00:00",
-      "status": "propuesta"
-    },
-    {
-      "id": "491573da74b6c15f",
-      "title": "Fiebre aftosa: se inicia la vinculación de veterinarios privados acreditados con los depósitos de frío",
-      "link": "https://www.clarin.com/rural/fiebre-aftosa-inicia-vinculacion-veterinarios-privados-acreditados-depositos-frio_0_5D0RV0VLKo.html",
-      "summary": "Los profesionales designados como vacunadores ya pueden seleccionar, en la plataforma SIGTrámites del SENASA, los establecimientos inscriptos donde almacenarán las dosis.",
-      "source_id": "clarin",
-      "source_name": "Clarín",
-      "category": "Actualidad",
-      "published": "2026-12-31T12:41:40+00:00",
-      "status": "propuesta"
-    },
-    {
-      "id": "1020c96632ccc462",
-      "title": "Google celebra el Fin de Año 2026 con un Doodle especial: el buscador despide diciembre y recibe 2027",
-      "link": "https://www.clarin.com/internacional/google-celebra-fin-ano-2026-doodle-especial-buscador-despide-diciembre-recibe-2027_0_kTn191h1SK.html",
-      "summary": "La compañía publicó una animación conmemorativa este 31 de diciembre para acompañar la cuenta regresiva hacia el Año Nuevo. El diseño incorpora globos dorados y un guiño visual al cambio de 2026 a 2027.",
-      "source_id": "clarin",
-      "source_name": "Clarín",
-      "category": "Actualidad",
-      "published": "2026-12-31T12:40:52+00:00",
-      "status": "propuesta"
-    },
-    {
-      "id": "701727328baf08d5",
-      "title": "La última compra a contrarreloj y mirando el bolsillo en la mañana de Nochevieja: \"La broma sale por un pico y parte del otro\"",
-      "link": "https://www.20minutos.es/nacional/contrarreloj-mirando-bolsillo-ultima-compra-ano-para-nochevieja-broma-ha-salido-por-un-pico-parte-otro_7079469_0.html",
-      "summary": "Los clientes del mercado de Santa María de la Cabeza ajustan las cantidades y cambian sus menús para Nochevieja ante la subida de los precios y la falta de algunos productos.",
-      "source_id": "20minutos",
-      "source_name": "20minutos",
+      "id": "4ff1f792f7ab4935",
+      "title": "Guía para seguir por televisión el Concierto de Año Nuevo 2027, pregunta a pregunta",
+      "link": "https://elpais.com/cultura/2026-12-31/guia-para-seguir-por-television-el-concierto-de-ano-nuevo-2027-pregunta-a-pregunta.html",
+      "summary": "El bicentenario de Josef Strauss, el regreso de las Niñas Cantoras de Viena y un ballet con natación sincronizada marcan la 87ª edición de la popular cita musical de la Filarmónica de Viena, dirigida por primera vez por el ruso Tugan Sokhiev en medio de la protesta de Ucrania",
+      "source_id": "elpais",
+      "source_name": "El País",
       "category": "General",
-      "published": "2026-12-31T12:30:14+00:00",
-      "status": "propuesta"
-    },
-    {
-      "id": "7d77bb14b31b8638",
-      "title": "Sara Navarrete, psicóloga, analiza la reflexión de Marc Márquez: \"Son palabras muy bonitas con una enseñanza muy importante\"",
-      "link": "https://www.clarin.com/internacional/sara-navarrete-psicologa-analiza-reflexion-marc-marquez-palabras-bonitas-ensenanza-importante_0_Ckn9UoKGTr.html",
-      "summary": "El piloto español habló de la esperanza después de atravesar momentos difíciles: \"Hay un momento en que brilla la luz, pero tienes que buscarla\". La especialista explicó por qué una mala etapa no significa tener una mala vida.",
-      "source_id": "clarin",
-      "source_name": "Clarín",
-      "category": "Actualidad",
-      "published": "2026-12-31T12:29:51+00:00",
-      "status": "propuesta"
-    },
-    {
-      "id": "f41f575b5c3d8345",
-      "title": "¿Por qué decretaron emergencia en la red eléctrica de EE. UU.? Florida, Colorado y Pensilvania en la lista de nueve estados con órdenes federales, pero sin alertas de apagones",
-      "link": "https://www.clarin.com/estados-unidos/decretaron-emergencia-red-electrica-ee-uu-florida-colorado-pensilvania-lista-estados-ordenes-federales-alertas-apagones_0_Rf1zXsO65c.html",
-      "summary": "Diez centrales de nueve estados están bajo órdenes de emergencia este 31 de diciembre. ¿Qué significa para los usuarios y por qué no equivale a una alerta de apagón? Puerto Rico también está dentro de la lista de órdenes de emergencia.",
-      "source_id": "clarin",
-      "source_name": "Clarín",
-      "category": "Actualidad",
-      "published": "2026-12-31T12:28:04+00:00",
-      "status": "propuesta"
-    },
-    {
-      "id": "9782a22cf0d7f6e0",
-      "title": "David Beckham transformó su finca secreta de Inglaterra en un paraíso rural de 8.000 m²: más de 100 árboles, huerta propia y miel artesanal",
-      "link": "https://www.clarin.com/internacional/david-beckham-transformo-propiedad-8000-m-inglaterra-compro-secreto-2016-planto-100-arboles-cultiva-verduras-produce-propia-miel_0_cnaSYc9duy.html",
-      "summary": "En 2016, el exfutbolista compró junto a Victoria Beckham dos antiguos graneros en los Cotswolds, cerca de Chipping Norton. Con el paso de los años, transformó el terreno en una residencia rural de más de 10 hectáreas, con invernaderos, árboles frutales, un lago y 27 colmenas.",
-      "source_id": "clarin",
-      "source_name": "Clarín",
-      "category": "Actualidad",
-      "published": "2026-12-31T12:24:00+00:00",
+      "published": "2026-12-31T12:34:36+00:00",
       "status": "propuesta"
     },
     {
@@ -172,14 +315,14 @@
       "status": "propuesta"
     },
     {
-      "id": "6c3c4a2c7c23e34f",
-      "title": "Las marcas extranjeras y de lujo que llegaron a la Argentina en 2026: prendas hasta 111% más caras que en Chile y 73% más que en EE.UU",
-      "link": "https://www.clarin.com/economia/marcas-extranjeras-lujo-llegaron-argentina-2026-prendas-111-caras-chile-73-eeuu_0_P849UqOaVX.html",
-      "summary": "El desembarco de firmas internacionales renovó las vidrieras de los shoppings argentinos. Cuánto cuesta comprar ropa en el país y qué diferencias de precios hay con Estados Unidos y Chile.",
-      "source_id": "clarin",
-      "source_name": "Clarín",
+      "id": "154ddfb8d5a0d021",
+      "title": "\"Remigración\", retornos o \"prioridad nacional\": el debate para 2027 en materia migratoria",
+      "link": "https://www.europapress.es/epsocial/migracion/noticia-remigracion-retornos-prioridad-nacional-debate-2027-materia-migratoria-20261231123251.html",
+      "summary": "La \"remigración\", los retornos y la \"prioridad nacional\" seguirán marcando el debate migratorio en 2027 tras las elecciones del 29 de noviembre y ante la formación de un nuevo gobierno.",
+      "source_id": "europa-press",
+      "source_name": "Europa Press",
       "category": "Actualidad",
-      "published": "2026-12-31T12:09:14+00:00",
+      "published": "2026-12-31T11:32:51+00:00",
       "status": "propuesta"
     },
     {
@@ -191,17 +334,6 @@
       "source_name": "BBC Mundo",
       "category": "Internacional",
       "published": "2026-12-31T11:31:17+00:00",
-      "status": "propuesta"
-    },
-    {
-      "id": "44f8b2ead9f83088",
-      "title": "Agreden en el centro de menores a uno de los jóvenes implicados en la muerte de Rosa Capilla",
-      "link": "https://www.20minutos.es/cataluna/agreden-centro-menores-uno-los-jovenes-implicados-muerte-pianista-rosa-capilla_7079403_0.html",
-      "summary": "Los dos jóvenes están acusados de un delito de robo con violencia, homicidio, amenazas con instrumento peligroso y estafa continuada.",
-      "source_id": "20minutos",
-      "source_name": "20minutos",
-      "category": "General",
-      "published": "2026-12-31T10:30:12+00:00",
       "status": "propuesta"
     },
     {
@@ -227,19 +359,19 @@
       "status": "propuesta"
     },
     {
-      "id": "5436be394969955c",
-      "title": "Torres asegura que en Ceuta \"se han logrado\" los objetivos principales al concluir el mando único",
-      "link": "https://www.europapress.es/sociedad/noticia-torres-asegura-ceuta-logrado-objetivos-principales-concluir-mando-unico-20261231104458.html",
-      "summary": "El ministro de Política Territorial y Memoria Democrática en funciones, Ángel Víctor Torres, ha asegurado que en Ceuta \"los objetivos principales se han logrado, de acuerdo a lo que dicen los informes técnicos, policiales y jurídicos\", con motivo del fin, este 31 de diciembre, del mando único establecido en la ciudad autónoma tras la entrada masiva de migrantes del pasado mes de julio.",
+      "id": "273bd37aadda6e0a",
+      "title": "2027 puede traer la Selectividad común, cambios en la LOMLOE y el fin de las pantallas en clase",
+      "link": "https://www.europapress.es/sociedad/educacion-00468/noticia-2027-puede-traer-selectividad-comun-cambios-lomloe-fin-pantallas-clase-20261231104452.html",
+      "summary": "PP y Vox deben decidir si modifican, derogan o mantienen los decretos aprobados por el Gobierno de Sánchez, como la reducción de ratios",
       "source_id": "europa-press",
       "source_name": "Europa Press",
       "category": "Actualidad",
-      "published": "2026-12-31T09:44:58+00:00",
+      "published": "2026-12-31T09:44:52+00:00",
       "status": "propuesta"
     },
     {
       "id": "2041f283dc7644ed",
-      "title": "Trump veta la compra de coches chinos en EEUU por los próximos 15 años",
+      "title": "Trump veta la compra de coches chinos en EEUU para los próximos quince años",
       "link": "https://www.20minutos.es/lainformacion/economia-y-finanzas/trump-veta-coches-chinos-proximos-15-anos_7079374_0.html",
       "summary": "La nueva Ley de Seguridad de Vehículos Conectados impide también la importación y fabricación de marcas con más de un 25% de capital chino.",
       "source_id": "20minutos",
@@ -250,7 +382,7 @@
     },
     {
       "id": "853bac063368d0cb",
-      "title": "Feijóo abrirá una ronda de contactos el 7 de enero con todos los grupos para buscar \"puntos de encuentro\" antes de su investidura",
+      "title": "Feijóo abrirá el día 7 de enero una ronda de contactos con los grupos en busca de \"puntos de encuentro\" antes de la investidura",
       "link": "https://www.20minutos.es/nacional/feijoo-abrira-jueves-7-enero-una-ronda-contactos-con-todos-los-grupos-para-su-investidura-dejara-fuera-bildu_7079370_0.html",
       "summary": "Se va a dirigir por carta a los grupos parlamentarios excepto a Bildu, que \"no será contactado por no condenar los años de sufrimiento que padeció nuestro país por culpa del terrorismo\".",
       "source_id": "20minutos",
@@ -271,50 +403,6 @@
       "status": "propuesta"
     },
     {
-      "id": "b84b78051402e17f",
-      "title": "La CIA desmiente a Trump al concluir que los drones cubanos no pueden llegar a Estados Unidos",
-      "link": "https://elpais.com/internacional/2026-12-31/la-cia-desmiente-a-trump-al-concluir-que-los-drones-cubanos-no-pueden-llegar-a-estados-unidos.html",
-      "summary": "El mandatario justificó los ataques contra la isla aludiendo a un supuesto programa militar clandestino que suponía una amenaza para su país",
-      "source_id": "elpais",
-      "source_name": "El País",
-      "category": "General",
-      "published": "2026-12-31T08:00:23+00:00",
-      "status": "propuesta"
-    },
-    {
-      "id": "835d8e89660d21f4",
-      "title": "Un informe de la CIA cuestiona la justificación de Trump para los bombardeos contra Cuba, según medios de EEUU",
-      "link": "https://www.europapress.es/internacional/noticia-informe-cia-cuestiona-justificacion-trump-bombardeos-contra-cuba-medios-eeuu-20261231081255.html",
-      "summary": "Una evaluación reciente de la CIA concluye que los drones de fabricación casera de Cuba no tienen capacidad para alcanzar el territorio continental de Estados Unidos, lo que pone en entredicho la justificación esgrimida por el presidente estadounidense, Donald Trump, para ordenar los ataques \"de precisión\" de esta semana contra la isla, según ha informado la cadena estadounidense CNN y CBS citando a tres fuentes familiarizadas con los servicios de Inteligencia.",
-      "source_id": "europa-press",
-      "source_name": "Europa Press",
-      "category": "Actualidad",
-      "published": "2026-12-31T07:12:55+00:00",
-      "status": "propuesta"
-    },
-    {
-      "id": "33d9986eea7c2a00",
-      "title": "¿Quién presenta las Campanadas 2026? Todos los presentadores por cadenas de televisión para esta Nochevieja",
-      "link": "https://www.europapress.es/tv/noticia-quien-presenta-campanadas-2026-todos-presentadores-cadenas-television-nochevieja-20261231075946.html",
-      "summary": "Este 31 de diciembre, cada cadena de televisión nacional y autonómica ha escogido a sus protagonistas para despedir el año. Como es tradición, cada canal retransmite desde un enclave diferente, pero este año Canal Sur ha optado por celebrar su Nochevieja desde Ceuta, con el objetivo de \"estrechar lazos\" entre los territorios, según un comunicado publicado por Radio y Televisión de Andalucía (RTVA).",
-      "source_id": "europa-press",
-      "source_name": "Europa Press",
-      "category": "Actualidad",
-      "published": "2026-12-31T06:59:46+00:00",
-      "status": "propuesta"
-    },
-    {
-      "id": "a4607adc99e59d80",
-      "title": "La Embajada de EEUU en La Habana insta a sus ciudadanos a considerar abandonar Cuba",
-      "link": "https://www.europapress.es/internacional/noticia-embajada-eeuu-habana-insta-ciudadanos-considerar-abandonar-cuba-20261231060514.html",
-      "summary": "La Embajada de Estados Unidos en La Habana ha emitido una alerta de seguridad en la que insta a todos los ciudadanos estadounidenses que se encuentran en la isla a considerar abandonar el país, así como a limitar su visibilidad en espacios públicos y sopesar \"refugiarse donde estén\" ante un entorno de seguridad que califica de \"complejo y cambiante\".",
-      "source_id": "europa-press",
-      "source_name": "Europa Press",
-      "category": "Actualidad",
-      "published": "2026-12-31T05:05:14+00:00",
-      "status": "propuesta"
-    },
-    {
       "id": "52a4d8bab33837df",
       "title": "Por qué Corea del Sur pasó de ser un país \"exportador de bebés\" a cerrar el año sin autorizar ninguna adopción internacional",
       "link": "https://www.bbc.com/mundo/articles/cx4gg2l635zvo?at_medium=RSS&at_campaign=rss",
@@ -326,54 +414,21 @@
       "status": "propuesta"
     },
     {
-      "id": "d1239491d33c875a",
-      "title": "¿A qué edad me puedo jubilar en 2027? El retiro a los 66 años y diez meses llega a su fin",
-      "link": "https://elpais.com/economia/2026-12-31/a-que-edad-me-puedo-jubilar-en-2027-el-retiro-a-los-66-anos-y-diez-meses-llega-a-su-fin.html",
-      "summary": "La edad legal de jubilación con más de 38 años y medio cotizados se mantiene en los 65 años",
-      "source_id": "elpais",
-      "source_name": "El País",
-      "category": "General",
-      "published": "2026-12-31T04:30:01+00:00",
-      "status": "propuesta"
-    },
-    {
-      "id": "fe84ffdf7868f019",
-      "title": "Ceuta: cronología del mayor colapso de la frontera",
-      "link": "https://elpais.com/espana/2026-12-31/ceuta-cronologia-del-mayor-colapso-de-la-frontera.html",
-      "summary": "EL PAÍS reconstruye el episodio migratorio más grave de la historia de la ciudad autónoma a través del relato de migrantes, policías y guardias civiles, la Administración central, las autoridades ceutíes, la asamblea local y la Delegación del Gobierno, junto a los 40 documentos que el Ejecutivo desclasificó, así como material que forma parte de la investigación judicializada",
-      "source_id": "elpais",
-      "source_name": "El País",
-      "category": "General",
-      "published": "2026-12-31T04:30:01+00:00",
-      "status": "propuesta"
-    },
-    {
-      "id": "949d024c9d76233e",
-      "title": "2026: el año histórico para el cine español",
-      "link": "https://elpais.com/cultura/cine/2026-12-31/2026-el-ano-historico-para-el-cine-espanol.html",
-      "summary": "Tres películas en el concurso de Cannes, el triunfo en la meca de la animación, ‘La bola negra’ como la segunda película española más taquillera de la historia, una reconexión con el público nacional en salas... La temporada se cierra con un balance excepcional",
-      "source_id": "elpais",
-      "source_name": "El País",
-      "category": "General",
-      "published": "2026-12-31T04:30:01+00:00",
-      "status": "propuesta"
-    },
-    {
-      "id": "c33650d8d8e805f6",
-      "title": "Una infidelidad de 38.900 millones, un adiós y un líder inalcanzable marcan 2026 para las 20 mayores fortunas del mundo",
-      "link": "https://elpais.com/economia/2026-12-31/una-infidelidad-de-38900-millones-de-dolares-un-adios-y-un-lider-inalcanzable-marcan-2026-para-los-20-mayores-fortunas-del-mundo.html",
-      "summary": "Amancio Ortega vuelve a superar a Bernard Arnault como primer patrimonio europeo mientras Elon Musk roza el billón de dólares",
-      "source_id": "elpais",
-      "source_name": "El País",
-      "category": "General",
-      "published": "2026-12-31T04:30:01+00:00",
-      "status": "propuesta"
-    },
-    {
       "id": "5739397e502facf0",
       "title": "Si quiere sacar brillo a sus ahorros, mire lo que hacen los maoríes en Nueva Zelanda: “Hemos pasado de gestionar cada uno su dinero a una empresa multimillonaria”",
       "link": "https://elpais.com/economia/negocios/2026-12-31/si-quiere-sacar-brillo-a-sus-ahorros-mire-lo-que-hacen-los-maories-en-nueva-zelanda-hemos-pasado-de-gestionar-cada-uno-su-dinero-a-una-empresa-multimillonaria.html",
       "summary": "Estas tribus han multiplicado el valor de las indemnizaciones concedidas por el Estado gracias a una estrategia de inversión basada en el largo plazo que ha batido con creces al mercado",
+      "source_id": "elpais",
+      "source_name": "El País",
+      "category": "General",
+      "published": "2026-12-31T04:30:01+00:00",
+      "status": "propuesta"
+    },
+    {
+      "id": "d1239491d33c875a",
+      "title": "¿A qué edad me puedo jubilar en 2027? El retiro a los 66 años y diez meses llega a su fin",
+      "link": "https://elpais.com/economia/2026-12-31/a-que-edad-me-puedo-jubilar-en-2027-el-retiro-a-los-66-anos-y-diez-meses-llega-a-su-fin.html",
+      "summary": "La edad legal de jubilación con más de 38 años y medio cotizados se mantiene en los 65 años",
       "source_id": "elpais",
       "source_name": "El País",
       "category": "General",
@@ -392,80 +447,25 @@
       "status": "propuesta"
     },
     {
-      "id": "6d30ea2a7e0d0b94",
-      "title": "Muere a los 25 años Diógenes, arquero del Santos de Brasil, en un accidente de lancha junto a su madre y su hijo de 11 meses",
-      "link": "https://www.bbc.com/mundo/articles/cv0ll0w960wno?at_medium=RSS&at_campaign=rss",
-      "summary": "Además del futbolista, en el accidente también murieron su hijo, Miguel, de 11 meses; su madre, Vilma Maria Silva, y la niñera del bebé, Kátia Regina Nunes.",
-      "source_id": "bbc-mundo",
-      "source_name": "BBC Mundo",
-      "category": "Internacional",
-      "published": "2026-12-31T00:12:17+00:00",
-      "status": "propuesta"
-    },
-    {
-      "id": "46b2eba99c011014",
-      "title": "Cómo América Latina vuelve a dividirse por EE.UU. y Cuba",
-      "link": "https://www.bbc.com/mundo/articles/crz99nlxkzp5o?at_medium=RSS&at_campaign=rss",
-      "summary": "El ataque de Estados Unidos a Cuba en la madrugada del pasado lunes volvió a poner de relieve una vieja división política en América Latina sobre la enemistad entre esos dos países.",
-      "source_id": "bbc-mundo",
-      "source_name": "BBC Mundo",
-      "category": "Internacional",
-      "published": "2026-12-30T23:53:47+00:00",
-      "status": "propuesta"
-    },
-    {
-      "id": "40257898b30fa28b",
-      "title": "\"No estamos dispuestos a rendirnos y arrodillarnos ante el imperio\": el desafío del presidente Díaz-Canel a EE.UU. tras el ataque contra Cuba",
-      "link": "https://www.bbc.com/mundo/articles/c6d99lxgevw9o?at_medium=RSS&at_campaign=rss",
-      "summary": "En un programa de la radio estatal, el presidente cubano adoptó una postura desafiante dos días después de que el ejército estadounidense lanzara un ataque contra un astillero en La Habana.",
-      "source_id": "bbc-mundo",
-      "source_name": "BBC Mundo",
-      "category": "Internacional",
-      "published": "2026-12-30T22:17:28+00:00",
-      "status": "propuesta"
-    },
-    {
-      "id": "572c56544e20afcf",
-      "title": "Estados Unidos enviará a terceros países a los cubanos que ya no pueden ser deportados a su país",
-      "link": "https://elpais.com/us/migracion/2026-12-30/estados-unidos-enviara-a-terceros-paises-a-los-cubanos-que-ya-no-pueden-ser-deportados-a-su-pais.html",
-      "summary": "El Gobierno cubano interrumpe la llegada de vuelos con sus ciudadanos expulsados en respuesta al ataque de Washington en La Habana",
-      "source_id": "elpais",
-      "source_name": "El País",
-      "category": "General",
-      "published": "2026-12-30T21:11:33+00:00",
-      "status": "propuesta"
-    },
-    {
-      "id": "0bba12eeec629a92",
-      "title": "Las personalidades culturales fallecidas en 2026",
-      "link": "https://www.europapress.es/cultura/exposiciones-00131/noticia-personalidades-culturales-fallecidas-2026-20261230171257.html",
-      "summary": "El año 2026 se despide este jueves y lo hace siendo un año marcado por la pérdida de importantes nombres en los distintos sectores culturales, desde el cine, pasando por la música, la literatura o las artes escénicas, entre los que destaca Clint Eastwood, que falleció el pasado 23 de diciembre a los 96 años de edad por causas naturales.",
+      "id": "3bd900303c1c775b",
+      "title": "El SMI sube un 5,3% a partir de este viernes, hasta los 1.286 euros mensuales",
+      "link": "https://www.europapress.es/economia/laboral-00346/noticia-smi-sube-53-partir-viernes-1286-euros-mensuales-20261230101149.html",
+      "summary": "El Salario Mínimo Interprofesional (SMI) subirá un 5,3% a partir de este viernes, 1 de enero, hasta los 1.286 euros al mes en 14 pagas (42,87 euros al día) o un total de 18.004 euros anuales.",
       "source_id": "europa-press",
       "source_name": "Europa Press",
       "category": "Actualidad",
-      "published": "2026-12-30T16:12:57+00:00",
+      "published": "2026-12-30T09:11:49+00:00",
       "status": "propuesta"
     },
     {
-      "id": "f68ada0b02915849",
-      "title": "Cómo Marco Rubio, hijo de migrantes cubanos, influye en la dura política de Trump hacia América Latina",
-      "link": "https://www.bbc.com/mundo/articles/cwlyyr1grdg5o?at_medium=RSS&at_campaign=rss",
-      "summary": "Marco Rubio fue en su momento uno de los principales críticos del presidente Trump. Ahora, como secretario de Estado, tiene la tarea de intentar negociar con Cuba.",
-      "source_id": "bbc-mundo",
-      "source_name": "BBC Mundo",
-      "category": "Internacional",
-      "published": "2026-12-30T04:58:22+00:00",
-      "status": "propuesta"
-    },
-    {
-      "id": "12ea67084b82fa0c",
-      "title": "Convulso 2026 en España, con cambio político tras la victoria de PP y Vox el 29N que precipita la marcha de Sánchez",
-      "link": "https://www.europapress.es/nacional/noticia-convulso-2026-espana-cambio-politico-victoria-pp-vox-29n-precipita-marcha-sanchez-20261228104929.html",
-      "summary": "Las tragedias ferroviarias de Adamuz y Urda, la crisis migratoria de Ceuta y el pulso social por la vivienda jalonan el año político",
+      "id": "021b80d78f599244",
+      "title": "El calendario laboral de 2027 recoge 9 festivos comunes en toda España, con un posible puente de 5 días",
+      "link": "https://www.europapress.es/economia/laboral-00346/noticia-calendario-laboral-2027-recoge-festivos-comunes-toda-espana-posible-puente-dias-20261230093350.html",
+      "summary": "El calendario laboral de 2027 recoge un total de 9 festivos que se celebrarán de forma conjunta en toda España, el mismo número que este año, con la posibilidad de que los trabajadores puedan cogerse un largo puente en el mes de diciembre.",
       "source_id": "europa-press",
       "source_name": "Europa Press",
       "category": "Actualidad",
-      "published": "2026-12-28T09:49:29+00:00",
+      "published": "2026-12-30T08:33:50+00:00",
       "status": "propuesta"
     }
   ]
