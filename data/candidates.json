@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T23:02:58.986201+00:00",
+  "generated_at": "2027-01-01T04:57:42.238267+00:00",
   "sources": [
     {
       "id": "bbc-mundo",
@@ -29,14 +29,190 @@
   ],
   "items": [
     {
-      "id": "018f1319606bea07",
-      "title": "Un cisne rescatado que había resultado herido en un incidente con un hilo de pesca regresó a la vida silvestre tras una rehabilitación: \"Fue liberado con éxito\"",
-      "link": "https://www.clarin.com/internacional/cisne-rescatado-resultado-herido-incidente-hilo-pesca-regreso-vida-silvestre-rehabilitacion-liberado-exito_0_VMFSy6uNR5.html",
-      "summary": "El ave acuática volvió a su hábitat natural luego de recibir atención veterinaria. Ocurrió en Inglaterra.",
+      "id": "1d07f02b00408c69",
+      "title": "Adiós a la “edad plena de jubilación” en el Seguro Social: qué cambia en 2027 con la nueva ley firmada por Trump",
+      "link": "https://www.clarin.com/estados-unidos/adios-edad-plena-jubilacion-seguro-social-cambia-2027-nueva-ley-firmada-trump_0_DL1nKNznwu.html",
+      "summary": "La legislación introduce modificaciones en las denominaciones de los umbrales para cobrar los haberes. Iniciar los trámites a diferentes edades implica menores o mayores ingresos respecto de la jubilación estándar.",
       "source_id": "clarin",
       "source_name": "Clarín",
       "category": "Actualidad",
-      "published": "2026-12-31T21:31:33+00:00",
+      "published": "2027-01-01T03:27:58+00:00",
+      "status": "propuesta"
+    },
+    {
+      "id": "2e0444a5a7132021",
+      "title": "Tim Buschman, neurocientífico de Princeton, sobre cómo aprender nuevas habilidades: \"El cerebro es flexible porque puede reutilizar componentes de la cognición en muchas tareas diferentes\"",
+      "link": "https://www.clarin.com/estados-unidos/tim-buschman-neurocientifico-princeton-aprender-nuevas-habilidades-cerebro-flexible-puede-reutilizar-componentes-cognicion-muchas-tareas-diferentes_0_ZSUG8uGyeZ.html",
+      "summary": "Una investigación científica descubrió cómo la mente aprovecha habilidades adquiridas para resolver problemas diferentes y adaptarse a situaciones desconocidas.",
+      "source_id": "clarin",
+      "source_name": "Clarín",
+      "category": "Actualidad",
+      "published": "2027-01-01T03:03:57+00:00",
+      "status": "propuesta"
+    },
+    {
+      "id": "6c5e81e388452408",
+      "title": "A los 64 años, le costaba llegar al buzón de su casa en silla de ruedas y un grupo de veteranos le construyó una rampa: “Me ayudará a seguir adelante”",
+      "link": "https://www.clarin.com/estados-unidos/64-anos-costaba-llegar-buzon-casa-silla-ruedas-grupo-veteranos-construyo-rampa-ayudara-seguir-adelante_0_83KZXseTLt.html",
+      "summary": "La fecha conmemora a quienes sirvieron en las fuerzas armadas. Recuerda al armisticio que, en 1918, puso fin a la Primera Guerra Mundial.",
+      "source_id": "clarin",
+      "source_name": "Clarín",
+      "category": "Actualidad",
+      "published": "2027-01-01T02:25:57+00:00",
+      "status": "propuesta"
+    },
+    {
+      "id": "1c7d5941897a76f2",
+      "title": "Green Card e ICE: cómo pueden influir delitos menores de hace décadas en los procesos de deportación",
+      "link": "https://www.clarin.com/estados-unidos/green-card-ice-pueden-influir-delitos-menores-hace-decadas-procesos-deportacion_0_NzBID49oJP.html",
+      "summary": "La tarjeta de residente permanente ya no alcanza para evitar una detención. Haber cometido un pequeño hurto, por ejemplo, podría convertirse en un antecedente negativo.",
+      "source_id": "clarin",
+      "source_name": "Clarín",
+      "category": "Actualidad",
+      "published": "2027-01-01T01:25:57+00:00",
+      "status": "propuesta"
+    },
+    {
+      "id": "70ac20d2555193eb",
+      "title": "“A los que quieren entrar con lanzallamas... Os recordamos que hay timbre” y otros de los mejores carteles del ‘Cachitos’ de Nochevieja",
+      "link": "https://elpais.com/television/2027-01-01/a-los-que-quieren-entrar-con-lanzallamas-os-recordamos-que-hay-timbre-y-otros-de-los-mejores-carteles-del-cachitos-de-nochevieja.html",
+      "summary": "El especial de La 2, esta vez presentado por Grison, ha repasado la actualidad del año como si fuera la última, con una sensación inequívoca de fin del mundo",
+      "source_id": "elpais",
+      "source_name": "El País",
+      "category": "General",
+      "published": "2027-01-01T01:23:43+00:00",
+      "status": "propuesta"
+    },
+    {
+      "id": "d5878b9d6f902079",
+      "title": "Horóscopo de hoy, viernes 01 de enero: las predicciones para la salud, el amor y el dinero",
+      "link": "https://www.clarin.com/astrologia/horoscopo-hoy-viernes-01-enero-predicciones-salud-amor-dinero_0_WNmct6moTc.html",
+      "summary": "Conocé qué dice el horóscopo hoy para los signos del zodiaco en este día de la semana.",
+      "source_id": "clarin",
+      "source_name": "Clarín",
+      "category": "Actualidad",
+      "published": "2027-01-01T01:05:14+00:00",
+      "status": "propuesta"
+    },
+    {
+      "id": "099d05807fe64fbd",
+      "title": "Año Nuevo, ¿amor nuevo? Siete propuestas para conocer gente cara a cara y salir de las apps de citas en 2027",
+      "link": "https://www.clarin.com/relaciones/ano-nuevo-amor-nuevo-propuestas-conocer-gente-cara-cara-salir-apps-citas-2027_0_wBNL8sLpDx.html",
+      "summary": "Casi siete de cada diez personas consideran que hoy es más difícil iniciar una relación romántica que en otras épocas, según un estudio. Del Tinder pádel a las cenas entre desconocidos, distintas alternativas para ampliar el círculo social, hacer amigos o encontrar pareja.",
+      "source_id": "clarin",
+      "source_name": "Clarín",
+      "category": "Actualidad",
+      "published": "2027-01-01T01:01:56+00:00",
+      "status": "propuesta"
+    },
+    {
+      "id": "fc1e3a0f317826eb",
+      "title": "Hoy se abre el portal 1/1: qué energía se activa y cómo aprovecharla el 1° de enero de 2027",
+      "link": "https://www.clarin.com/astrologia/hoy-abre-portal-11-energia-activa-aprovecharla-1-enero-2027_0_OcN4VB84zC.html",
+      "summary": "La doble presencia del número maestro 11 y su significado para el comienzo de un nuevo ciclo. La numeróloga Marcela Matteucci explica qué rituales simples hacer el 1 de enero para conectar con esta energía.",
+      "source_id": "clarin",
+      "source_name": "Clarín",
+      "category": "Actualidad",
+      "published": "2027-01-01T01:01:56+00:00",
+      "status": "propuesta"
+    },
+    {
+      "id": "59ac72563541a90f",
+      "title": "Horóscopo Piscis de hoy, 01 de enero de 2027: las predicciones para la salud, el amor y el dinero",
+      "link": "https://www.clarin.com/astrologia/horoscopo-piscis-hoy-01-enero-2027-predicciones-salud-amor-dinero_0_nYVlnb3rYy.html",
+      "summary": "Enterate qué dice el horóscopo de hoy para los nacidos entre el 20 de febrero y el 20 de marzo en este día de la semana.",
+      "source_id": "clarin",
+      "source_name": "Clarín",
+      "category": "Actualidad",
+      "published": "2027-01-01T01:00:07+00:00",
+      "status": "propuesta"
+    },
+    {
+      "id": "7fc03c38fc9a1c08",
+      "title": "Campanadas 2026: en la 1, el consenso; en Antena 3, el desfibrilador",
+      "link": "https://elpais.com/television/2027-01-01/campanadas-2026-en-la-1-el-consenso-en-antena-3-el-desfibrilador.html",
+      "summary": "Pedroche y compañía entregaron 100.000 euros en un concurso como lo de ‘El hormiguero’, pero con seres humanos en vez de muñecos de felpa. Quizá en la cabeza de los estrategas sonaba fenomenal, pero fue regular cuando llegó el directo",
+      "source_id": "elpais",
+      "source_name": "El País",
+      "category": "General",
+      "published": "2027-01-01T00:11:34+00:00",
+      "status": "propuesta"
+    },
+    {
+      "id": "63849f51a9cbc4e8",
+      "title": "El drama de la Nochevieja: nadie cogía el teléfono a Pedroche y Chicote",
+      "link": "https://www.20minutos.es/television/drama-nochevieja-nadie-cogia-telefono-pedroche-chicote_7079582_3.html",
+      "summary": "El giro dramático de la Nochevieja en Antena 3.",
+      "source_id": "20minutos",
+      "source_name": "20minutos",
+      "category": "General",
+      "published": "2027-01-01T00:03:26+00:00",
+      "status": "propuesta"
+    },
+    {
+      "id": "fd65ef52703ddd89",
+      "title": "La vivienda y la corrupción: las dos obsesiones del especial de Nochevieja de José Mota en La 1",
+      "link": "https://elpais.com/television/2026-12-31/la-vivienda-y-la-corrupcion-las-dos-obsesiones-del-especial-de-nochevieja-de-jose-mota-en-la-1.html",
+      "summary": "Su humor busca con tanto ahínco ser tan para todos los públicos que no es para todos los públicos. Pero es innegable que toca teclas, aunque no todos bailemos al son",
+      "source_id": "elpais",
+      "source_name": "El País",
+      "category": "General",
+      "published": "2026-12-31T23:43:41+00:00",
+      "status": "propuesta"
+    },
+    {
+      "id": "927870e4b9b8400a",
+      "title": "BBC Mundo en Cuba: \"Cómo encontré mi país luego del ataque de EE.UU.\"",
+      "link": "https://www.bbc.com/mundo/watch/crz66dz1d4g9o?at_medium=RSS&at_campaign=rss",
+      "summary": "José Carlos Cueto, corresponsal de BBC Mundo, llegó a Cuba poco después del ataque de EE.UU. Cuenta sus impresiones y las reacciones de cubanos en un cambio de año atípico.",
+      "source_id": "bbc-mundo",
+      "source_name": "BBC Mundo",
+      "category": "Internacional",
+      "published": "2026-12-31T23:32:27+00:00",
+      "status": "propuesta"
+    },
+    {
+      "id": "954d578ce4f9d240",
+      "title": "El vestido de Cristina Pedroche en las Campanadas 2026: un diseño lumínico inspirado en las luces y las sombras de su vida",
+      "link": "https://elpais.com/gente/2026-12-31/el-vestido-de-cristina-pedroche-en-las-campanadas-2026-un-diseno-luminico-inspirado-en-las-luces-y-las-sombras-de-su-vida.html",
+      "summary": "La presentadora, en homenaje a la Asociación Española Contra el Cáncer, se ha unido a la firma Isabel Sanchís y a AITEX para lucir un estilismo con cuatro piezas y las luces LED como protagonistas, que ha requerido más de 200 horas de trabajo. “Incluso en los momentos de mayor felicidad pueden existir sombras”, ha afirmado",
+      "source_id": "elpais",
+      "source_name": "El País",
+      "category": "General",
+      "published": "2026-12-31T23:00:53+00:00",
+      "status": "propuesta"
+    },
+    {
+      "id": "c7dd9d4af872b4c2",
+      "title": "Cristina Pedroche es la reina de las Campanadas con un vestido iluminado por 250 metros de fibra óptica",
+      "link": "https://www.20minutos.es/mujer/moda/cristina-pedroche-campanadas-2026-vestido-iluminado-250-metros-fibra-optica_7079124_0.html",
+      "summary": "La presentadora más icónica de la Nochevieja vuelve a sorprendernos, esta vez con un diseño creado por la firma valenciana Isabel Sanchís, que desafía los límites de la moda.",
+      "source_id": "20minutos",
+      "source_name": "20minutos",
+      "category": "General",
+      "published": "2026-12-31T23:00:00+00:00",
+      "status": "propuesta"
+    },
+    {
+      "id": "a44a2872373fad34",
+      "title": "María Lamela sorprende en las Campanadas 2026 con una espectacular capa inspirada en el Camino de Santiago",
+      "link": "https://www.20minutos.es/mujer/moda/maria-lamela-sorprende-campanadas-2026-capa-inspirada-camino-santiago_7079482_0.html",
+      "summary": "La presentadora recupera sus raíces gallegas con un look de Mario Salafranca cargado de simbolismo con una concha bordada en el hombro.",
+      "source_id": "20minutos",
+      "source_name": "20minutos",
+      "category": "General",
+      "published": "2026-12-31T23:00:00+00:00",
+      "status": "propuesta"
+    },
+    {
+      "id": "b8a40de5721d06b3",
+      "title": "Laura Escanes recupera el glamour de la alta costura española con un vestido inspirado en los años 50",
+      "link": "https://www.20minutos.es/mujer/moda/laura-escanes-glamour-alta-costura-espanola-campanadas-2026-vestido-inspirado-50_7079148_0.html",
+      "summary": "TV3 da la bienvenida al 2027 junto a la 'influencer', que confía por segunda vez en Ze García en sus cuartas Campanadas, llevando un 'look' homenaje a la moda barcelonesa.",
+      "source_id": "20minutos",
+      "source_name": "20minutos",
+      "category": "General",
+      "published": "2026-12-31T23:00:00+00:00",
       "status": "propuesta"
     },
     {
@@ -48,83 +224,6 @@
       "source_name": "BBC Mundo",
       "category": "Internacional",
       "published": "2026-12-31T21:27:31+00:00",
-      "status": "propuesta"
-    },
-    {
-      "id": "bb3e4077df6f35ee",
-      "title": "Bloquean miles de tarjetas de crédito tras una filtración de datos por un ciberataque a Prisma",
-      "link": "https://www.clarin.com/economia/bloquean-miles-tarjetas-credito-filtracion-datos-ciberataque-prisma_0_u08PV7CZCn.html",
-      "summary": "La medida es preventiva y alcanza a plásticos Visa, Mastercard y American Express de distintos bancos, que ya están comunicando la situación a los clientes afectados.",
-      "source_id": "clarin",
-      "source_name": "Clarín",
-      "category": "Actualidad",
-      "published": "2026-12-31T21:23:54+00:00",
-      "status": "propuesta"
-    },
-    {
-      "id": "0c494a4ca85d84d1",
-      "title": "Estuvo perdido durante semanas en el desierto de Arizona y sobrevivió hasta que unos desconocidos lo encontraron",
-      "link": "https://www.clarin.com/estados-unidos/perdido-semanas-desierto-arizona-sobrevivio-desconocidos-encontraron_0_rq32IxdJ0N.html",
-      "summary": "El hombre estaba perdido desde el Día de Acción de Gracias. La escasa cobertura telefónica dificultó el operativo de rescate en el condado de Yavapai.",
-      "source_id": "clarin",
-      "source_name": "Clarín",
-      "category": "Actualidad",
-      "published": "2026-12-31T21:15:54+00:00",
-      "status": "propuesta"
-    },
-    {
-      "id": "fe280878609451b6",
-      "title": "Quiniela de Santa Fe: resultado del sorteo de la Nocturna de hoy, jueves 31 de diciembre",
-      "link": "https://www.clarin.com/loterias-y-quinielas/quiniela-santa-fe-resultado-sorteo-nocturna-hoy-jueves-31-diciembre_0_nf77aGtljx.html",
-      "summary": "Conocé los números ganadores, cuáles salieron hoy a la cabeza y todo lo que necesitás saber.",
-      "source_id": "clarin",
-      "source_name": "Clarín",
-      "category": "Actualidad",
-      "published": "2026-12-31T21:12:13+00:00",
-      "status": "propuesta"
-    },
-    {
-      "id": "a547d7faa9ab2cc3",
-      "title": "Quiniela de Córdoba: resultado del sorteo de la Nocturna de hoy, jueves 31 de diciembre",
-      "link": "https://www.clarin.com/loterias-y-quinielas/quiniela-cordoba-resultado-sorteo-nocturna-hoy-jueves-31-diciembre_0_OaxrMfHJk2.html",
-      "summary": "Conocé los números ganadores, cuáles salieron hoy a la cabeza y todo lo que necesitás saber.",
-      "source_id": "clarin",
-      "source_name": "Clarín",
-      "category": "Actualidad",
-      "published": "2026-12-31T21:12:12+00:00",
-      "status": "propuesta"
-    },
-    {
-      "id": "cb1c7454adf9486f",
-      "title": "Él se jubiló después de 28 años como policía y ella dejó la docencia: se mudaron a una cabaña aislada y sus vidas cambiaron para siempre",
-      "link": "https://www.clarin.com/estados-unidos/jubilo-despues-28-anos-policia-dejo-docencia-mudaron-cabana-aislada-vidas-cambiaron-siempre_0_0rTppgue5m.html",
-      "summary": "Él era policía y ella maestra: abandonaron sus carreras para vivir en una cabaña en medio de la nada.",
-      "source_id": "clarin",
-      "source_name": "Clarín",
-      "category": "Actualidad",
-      "published": "2026-12-31T21:09:54+00:00",
-      "status": "propuesta"
-    },
-    {
-      "id": "af2d4cd99d8e1cba",
-      "title": "Quiniela de la Provincia: resultado del sorteo de la Nocturna de hoy, jueves 31 de diciembre",
-      "link": "https://www.clarin.com/loterias-y-quinielas/quiniela-provincia-resultado-sorteo-nocturna-hoy-jueves-31-diciembre_0_hjNvYo4iHx.html",
-      "summary": "Conocé qué números salieron hoy a la cabeza y todo lo que necesitás saber. A cruzar los dedos.",
-      "source_id": "clarin",
-      "source_name": "Clarín",
-      "category": "Actualidad",
-      "published": "2026-12-31T21:07:08+00:00",
-      "status": "propuesta"
-    },
-    {
-      "id": "6767f75a3551e76c",
-      "title": "Quiniela Nacional: resultado del sorteo de la Nocturna de hoy, jueves 31 de diciembre",
-      "link": "https://www.clarin.com/loterias-y-quinielas/quiniela-nacional-resultado-sorteo-nocturna-hoy-jueves-31-diciembre_0_psc9nxrinK.html",
-      "summary": "Conocé los números ganadores, cuáles salieron hoy a la cabeza y todo lo que necesitás saber.",
-      "source_id": "clarin",
-      "source_name": "Clarín",
-      "category": "Actualidad",
-      "published": "2026-12-31T21:07:07+00:00",
       "status": "propuesta"
     },
     {
@@ -150,28 +249,6 @@
       "status": "propuesta"
     },
     {
-      "id": "d999c977440f4c68",
-      "title": "Año Nuevo 2027: las fiestas y celebraciones alrededor del mundo, en imágenes",
-      "link": "https://elpais.com/internacional/2026-12-31/ano-nuevo-las-celebraciones-y-fiestas-alrededor-del-mundo-en-imagenes.html",
-      "summary": "El nuevo año ha comenzado en Oceanía y Asia entre fuegos artificiales, drones y abrazos.",
-      "source_id": "elpais",
-      "source_name": "El País",
-      "category": "General",
-      "published": "2026-12-31T19:48:09+00:00",
-      "status": "propuesta"
-    },
-    {
-      "id": "0b8c7c6202918943",
-      "title": "Qué ver esta Nochevieja en TV: las Campanadas y quién da las uvas en cada cadena",
-      "link": "https://elpais.com/television/2026-12-31/que-ver-esta-nochevieja-guia-de-tv-hora-de-las-campanadas-y-quien-da-las-uvas-en-cada-cadena.html",
-      "summary": "TVE apostará por la vuelta de ‘La casa de la música’ y un ecléctico grupo, mientras que Atresmedia mantiene sus clásicos. También vuelve José Mota o ‘Cachitos’...",
-      "source_id": "elpais",
-      "source_name": "El País",
-      "category": "General",
-      "published": "2026-12-31T19:44:52+00:00",
-      "status": "propuesta"
-    },
-    {
       "id": "0e995836a2ba6168",
       "title": "Qué es el agua gris y cómo un pueblo la está usando para evitar los peores efectos de la sequía",
       "link": "https://www.bbc.com/mundo/articles/cm3wgzxj38wdo?at_medium=RSS&at_campaign=rss",
@@ -180,17 +257,6 @@
       "source_name": "BBC Mundo",
       "category": "Internacional",
       "published": "2026-12-31T17:59:52+00:00",
-      "status": "propuesta"
-    },
-    {
-      "id": "d9242f526b39faa0",
-      "title": "Prisión para la detenida por la muerte de la pianista Rosa Capilla tras un robo violento",
-      "link": "https://www.20minutos.es/cataluna/barcelona/prision-para-detenida-por-muerte-pianista-rosa-capilla-tras-un-robo-violento_7079564_0.html",
-      "summary": "La acusada ha recibido prisión provisional, comunicada y sin fianza y está imputada por delitos de robo con violencia y estafa continuada.",
-      "source_id": "20minutos",
-      "source_name": "20minutos",
-      "category": "General",
-      "published": "2026-12-31T17:32:51+00:00",
       "status": "propuesta"
     },
     {
@@ -205,17 +271,6 @@
       "status": "propuesta"
     },
     {
-      "id": "eb2278009600ebfe",
-      "title": "La historia de 1.500 millones de personas: cómo es el museo más grande del mundo que inaugura India",
-      "link": "https://www.bbc.com/mundo/articles/c6d914vv78dyo?at_medium=RSS&at_campaign=rss",
-      "summary": "En 2027 se inaugurará la primera fase del ambicioso museo \"civilizacional\" de India. El arquitecto revela cómo narrará los 5.000 años de historia del país.",
-      "source_id": "bbc-mundo",
-      "source_name": "BBC Mundo",
-      "category": "Internacional",
-      "published": "2026-12-31T16:18:13+00:00",
-      "status": "propuesta"
-    },
-    {
       "id": "7b02abf7ea4d622b",
       "title": "El 2027 arranca con diez CCAA en aviso por olas, nieve y viento, con nivel naranja en el Cantábrico y Galicia",
       "link": "https://www.europapress.es/sociedad/noticia-2027-arranca-diez-ccaa-aviso-olas-nieve-viento-nivel-naranja-cantabrico-galicia-20261231162957.html",
@@ -227,17 +282,6 @@
       "status": "propuesta"
     },
     {
-      "id": "3d9ab87ab40d3367",
-      "title": "Llamar locos a sus clientes: la última polémica de la industria del lujo protagonizada por el jefe de Gucci",
-      "link": "https://elpais.com/smoda/2026-12-31/llamar-locos-a-sus-clientes-la-ultima-polemica-de-la-industria-del-lujo.html",
-      "summary": "El conglomerado de empresas de alta gama Kering cae en bolsa tras las controvertidas declaraciones de su consejero delegado, Luca de Meo, que ahonda en el estigma de vanidad y la falta de juicio que menoscaba su propio negocio: la moda",
-      "source_id": "elpais",
-      "source_name": "El País",
-      "category": "General",
-      "published": "2026-12-31T15:23:28+00:00",
-      "status": "propuesta"
-    },
-    {
       "id": "629dabeade259b81",
       "title": "De un increíble eclipse solar a un robot atleta que se desploma: 15 de las imágenes más impactantes de 2026",
       "link": "https://www.bbc.com/mundo/articles/cm700zjyz64wo?at_medium=RSS&at_campaign=rss",
@@ -246,28 +290,6 @@
       "source_name": "BBC Mundo",
       "category": "Internacional",
       "published": "2026-12-31T14:38:28+00:00",
-      "status": "propuesta"
-    },
-    {
-      "id": "e7cf49abb2d62995",
-      "title": "Portugal y España serán 'rivales' y competirán por separado por albergar la gigafactoría europea de IA",
-      "link": "https://www.20minutos.es/nacional/portugal-espana-competiran-finalmente-por-separado-por-una-gigafactoria-europea-ia_7079531_0.html",
-      "summary": "El proyecto de candidatura conjunta anunciado por ambos países en la cumbre hispanoportuguesa celebrada en La Rábida (Huelva) no prosperó.",
-      "source_id": "20minutos",
-      "source_name": "20minutos",
-      "category": "General",
-      "published": "2026-12-31T14:26:19+00:00",
-      "status": "propuesta"
-    },
-    {
-      "id": "bea5d01d525d559f",
-      "title": "Así serán las Campanadas para recibir el año: los presentadores de cada TV",
-      "link": "https://www.20minutos.es/television/asi-seran-las-campanadas-para-recibir-2027-estos-son-los-presentadores-que-daran-las-uvas-cada-cadena_7069915_0.html",
-      "summary": "De la Puerta del Sol a Elche, pasando por Santiago: las Campanadas ya tienen famosos para darlas y desde dónde hacerlo",
-      "source_id": "20minutos",
-      "source_name": "20minutos",
-      "category": "General",
-      "published": "2026-12-31T13:15:08+00:00",
       "status": "propuesta"
     },
     {
@@ -370,17 +392,6 @@
       "status": "propuesta"
     },
     {
-      "id": "2041f283dc7644ed",
-      "title": "Trump veta la compra de coches chinos en EEUU para los próximos quince años",
-      "link": "https://www.20minutos.es/lainformacion/economia-y-finanzas/trump-veta-coches-chinos-proximos-15-anos_7079374_0.html",
-      "summary": "La nueva Ley de Seguridad de Vehículos Conectados impide también la importación y fabricación de marcas con más de un 25% de capital chino.",
-      "source_id": "20minutos",
-      "source_name": "20minutos",
-      "category": "General",
-      "published": "2026-12-31T08:51:20+00:00",
-      "status": "propuesta"
-    },
-    {
       "id": "853bac063368d0cb",
       "title": "Feijóo abrirá el día 7 de enero una ronda de contactos con los grupos en busca de \"puntos de encuentro\" antes de la investidura",
       "link": "https://www.20minutos.es/nacional/feijoo-abrira-jueves-7-enero-una-ronda-contactos-con-todos-los-grupos-para-su-investidura-dejara-fuera-bildu_7079370_0.html",
@@ -414,28 +425,6 @@
       "status": "propuesta"
     },
     {
-      "id": "5739397e502facf0",
-      "title": "Si quiere sacar brillo a sus ahorros, mire lo que hacen los maoríes en Nueva Zelanda: “Hemos pasado de gestionar cada uno su dinero a una empresa multimillonaria”",
-      "link": "https://elpais.com/economia/negocios/2026-12-31/si-quiere-sacar-brillo-a-sus-ahorros-mire-lo-que-hacen-los-maories-en-nueva-zelanda-hemos-pasado-de-gestionar-cada-uno-su-dinero-a-una-empresa-multimillonaria.html",
-      "summary": "Estas tribus han multiplicado el valor de las indemnizaciones concedidas por el Estado gracias a una estrategia de inversión basada en el largo plazo que ha batido con creces al mercado",
-      "source_id": "elpais",
-      "source_name": "El País",
-      "category": "General",
-      "published": "2026-12-31T04:30:01+00:00",
-      "status": "propuesta"
-    },
-    {
-      "id": "d1239491d33c875a",
-      "title": "¿A qué edad me puedo jubilar en 2027? El retiro a los 66 años y diez meses llega a su fin",
-      "link": "https://elpais.com/economia/2026-12-31/a-que-edad-me-puedo-jubilar-en-2027-el-retiro-a-los-66-anos-y-diez-meses-llega-a-su-fin.html",
-      "summary": "La edad legal de jubilación con más de 38 años y medio cotizados se mantiene en los 65 años",
-      "source_id": "elpais",
-      "source_name": "El País",
-      "category": "General",
-      "published": "2026-12-31T04:30:01+00:00",
-      "status": "propuesta"
-    },
-    {
       "id": "e621b77589a8b056",
       "title": "Luz, agua, gas, teléfono, correos, transporte, gasolinas... todo lo que nos subirá de precio en 2027",
       "link": "https://www.20minutos.es/lainformacion/economia-y-finanzas/luz-agua-gas-telefono-correos-transporte-gasolinas-todo-que-nos-subira-precio-2027_7079078_0.html",
@@ -444,6 +433,17 @@
       "source_name": "20minutos",
       "category": "General",
       "published": "2026-12-31T04:00:00+00:00",
+      "status": "propuesta"
+    },
+    {
+      "id": "572c56544e20afcf",
+      "title": "Estados Unidos enviará a terceros países a los cubanos que ya no pueden ser deportados a su país",
+      "link": "https://elpais.com/us/migracion/2026-12-30/estados-unidos-enviara-a-terceros-paises-a-los-cubanos-que-ya-no-pueden-ser-deportados-a-su-pais.html",
+      "summary": "El Gobierno cubano interrumpe la llegada de vuelos con sus ciudadanos expulsados en respuesta al ataque de Washington en La Habana",
+      "source_id": "elpais",
+      "source_name": "El País",
+      "category": "General",
+      "published": "2026-12-30T21:11:33+00:00",
       "status": "propuesta"
     },
     {
